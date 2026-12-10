@@ -1,0 +1,960 @@
+{
+  "company_id": "SZ002294",
+  "code": "002294",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:38+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ002294",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ002294"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "SECURITY_NAME_ABBR": "信立泰",
+          "ORG_CODE": "10112525",
+          "ORG_NAME": "深圳信立泰药业股份有限公司",
+          "ORG_NAME_EN": "SHENZHEN SALUBRIS PHARMACEUTICALS CO., LTD.",
+          "FORMERNAME": null,
+          "STR_CODEA": "002294",
+          "STR_NAMEA": "信立泰",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "医药生物-化学制药-化学制剂",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-医药制造业",
+          "PRESIDENT": "颜杰",
+          "LEGAL_PERSON": "叶宇翔",
+          "SECRETARY": "杨健锋",
+          "CHAIRMAN": "叶宇翔",
+          "SECPRESENT": null,
+          "INDEDIRECTORS": "朱厚佳,陈有海,陈丛",
+          "ORG_TEL": "0755-83867888",
+          "ORG_EMAIL": "investor@salubris.cn",
+          "ORG_FAX": "0755-83867338",
+          "ORG_WEB": "www.salubris.com",
+          "ADDRESS": "深圳市福田区深南大道6009号车公庙绿景广场主楼(B座)37层",
+          "REG_ADDRESS": "深圳市福田区福保街道福保社区红柳道2号289数字半岛4层A区",
+          "PROVINCE": "广东",
+          "ADDRESS_POSTCODE": "518040",
+          "REG_CAPITAL": 111481.6535,
+          "REG_NUM": "91440300708453259J",
+          "EMP_NUM": 4087,
+          "TATOLNUMBER": 12,
+          "LAW_FIRM": "北京市金杜(深圳)律师事务所,佳利(香港)律师事务所,金杜律师事务所",
+          "ACCOUNTFIRM_NAME": "安永会计师事务所,大信会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    深圳信立泰药业股份有限公司(以下简称“信立泰”)成立于1998年,2009年在深交所上市(股票代码:002294),是一家立足中国、面向全球、研产销一体化的创新驱动型医药企业。信立泰坚持“为人类健康提供卓越的医药产品”的神圣使命,以优质创新产品和循证医学推广为核心竞争力,努力打造成为以心脑血管为主的慢病领域龙头企业。信立泰先后承担“十一五”“十二五”“十三五”国家重大专项及国家、省、市的重大科技项目,荣获“国家技术创新示范企业”“中国医药研发产品线最佳工业企业”等荣誉。",
+          "BUSINESS_SCOPE": "货物及技术进出口业务(不含进口分销业务);自有物业租赁。药品的研发、技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广;市场推广、营销。(以上项目不涉及外商投资准入特别管理措施,项目涉及应取得许可审批的,须凭相关审批可经营)。(除依法须经批准的项目外,凭营业执照依法自主开展经营活动)。以下项目涉及应取得许可审批的,须凭相关审批文件方可经营:开发研究、生产化学原料药、粉针剂、片剂、胶囊。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "FOUND_DATE": "1998-11-03 00:00:00",
+          "LISTING_DATE": "2009-09-10 00:00:00",
+          "AFTER_ISSUE_PE": 41.77,
+          "ONLINE_ISSUE_DATE": "2009-09-02 00:00:00",
+          "ISSUE_WAY": "网下询价配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 28500000,
+          "ISSUE_PRICE": 41.98,
+          "DEC_SUMISSUEFEE": 55756300,
+          "TOTAL_FUNDS": 1196430000,
+          "NET_RAISE_FUNDS": 1140673700,
+          "OPEN_PRICE": 63.5,
+          "CLOSE_PRICE": 66.35,
+          "TURNOVERRATE": 84.8566,
+          "HIGH_PRICE": 68.66,
+          "OFFLINE_VAP_RATIO": 0.3803549,
+          "ONLINE_ISSUE_LWR": 0.66133413
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 83193,
+          "TOTAL_NUM_RATIO": -2.8233,
+          "AVG_FREE_SHARES": 13397,
+          "AVG_FREESHARES_RATIO": 2.905292512591,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 30.66,
+          "AVG_HOLD_AMT": 410762.750060221,
+          "HOLD_RATIO_TOTAL": 65.55400015,
+          "FREEHOLD_RATIO_TOTAL": 65.56875107
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 85610,
+          "TOTAL_NUM_RATIO": -2.6761,
+          "AVG_FREE_SHARES": 13019,
+          "AVG_FREESHARES_RATIO": 2.749678775844,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 31.04,
+          "AVG_HOLD_AMT": 404113.076106062,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-08-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 87964,
+          "TOTAL_NUM_RATIO": -0.7358,
+          "AVG_FREE_SHARES": 12670,
+          "AVG_FREESHARES_RATIO": 0.741212314129,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 31.91,
+          "AVG_HOLD_AMT": 404322.139008685,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-07-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 88616,
+          "TOTAL_NUM_RATIO": 19.5655,
+          "AVG_FREE_SHARES": 12577,
+          "AVG_FREESHARES_RATIO": -16.363862056514,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 33.28,
+          "AVG_HOLD_AMT": 418578.447391893,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 74115,
+          "TOTAL_NUM_RATIO": 191.9983,
+          "AVG_FREE_SHARES": 15038,
+          "AVG_FREESHARES_RATIO": -65.753221345207,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 31.89,
+          "AVG_HOLD_AMT": 479572.304136005,
+          "HOLD_RATIO_TOTAL": 66.24597033,
+          "FREEHOLD_RATIO_TOTAL": 66.26087696
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 25382,
+          "TOTAL_NUM_RATIO": -3.9579,
+          "AVG_FREE_SHARES": 43911,
+          "AVG_FREESHARES_RATIO": 4.121030651643,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 60.3396257846,
+          "AVG_HOLD_AMT": 2649613.08890463,
+          "HOLD_RATIO_TOTAL": 67.78429017,
+          "FREEHOLD_RATIO_TOTAL": 67.79954296
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 26428,
+          "TOTAL_NUM_RATIO": 4.923,
+          "AVG_FREE_SHARES": 42173,
+          "AVG_FREESHARES_RATIO": -4.691993340397,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 48.765755303,
+          "AVG_HOLD_AMT": 2056630.84421387,
+          "HOLD_RATIO_TOTAL": 68.28430518,
+          "FREEHOLD_RATIO_TOTAL": 68.29967048
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 25188,
+          "TOTAL_NUM_RATIO": 4.867,
+          "AVG_FREE_SHARES": 44249,
+          "AVG_FREESHARES_RATIO": -4.641098936001,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 60.35,
+          "AVG_HOLD_AMT": 2670479.67951405,
+          "HOLD_RATIO_TOTAL": 68.63133134,
+          "FREEHOLD_RATIO_TOTAL": 68.64677473
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 24019,
+          "TOTAL_NUM_RATIO": -0.7889,
+          "AVG_FREE_SHARES": 46403,
+          "AVG_FREESHARES_RATIO": 0.795203796994,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 47.33,
+          "AVG_HOLD_AMT": 2196277.79195137,
+          "HOLD_RATIO_TOTAL": 69.28417464,
+          "FREEHOLD_RATIO_TOTAL": 69.29976493
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2025-06-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 24210,
+          "TOTAL_NUM_RATIO": 9.5079,
+          "AVG_FREE_SHARES": 46037,
+          "AVG_FREESHARES_RATIO": -8.682362660058,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 46.92,
+          "AVG_HOLD_AMT": 2160075.35452788,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2026-06-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2021-07-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2021-06-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2020-09-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2017-06-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2017-06-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2017-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2016-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2016-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2016-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "END_DATE": "2015-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "HOLDER_NAME": "叶澄海,廖清清,叶宇翔,叶宇筠,陈志明",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "信立泰药业有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 635279380,
+          "FREE_HOLDNUM_RATIO": 56.99792838419,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 19613137,
+          "FREE_HOLDNUM_RATIO": 1.759711102406,
+          "HOLD_NUM_CHANGE": "2656163",
+          "CHANGE_RATIO": 15.66413324
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "深圳市润复投资发展有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 14991452,
+          "FREE_HOLDNUM_RATIO": 1.34504870514,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "深圳信立泰药业股份有限公司-第三期员工持股计划",
+          "HOLDER_TYPE": "员工持股计划",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 11728848,
+          "FREE_HOLDNUM_RATIO": 1.052324472318,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "全国社保基金一一四组合",
+          "HOLDER_TYPE": "全国社保基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 10504200,
+          "FREE_HOLDNUM_RATIO": 0.942447776808,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "王国华",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 9962713,
+          "FREE_HOLDNUM_RATIO": 0.893864998556,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "上海银行股份有限公司-银华中证创新药产业交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 8637632,
+          "FREE_HOLDNUM_RATIO": 0.774977349564,
+          "HOLD_NUM_CHANGE": "-565490",
+          "CHANGE_RATIO": -6.1445453
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "基本养老保险基金二零零九组合",
+          "HOLDER_TYPE": "基本养老基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 8047400,
+          "FREE_HOLDNUM_RATIO": 0.722021119085,
+          "HOLD_NUM_CHANGE": "493900",
+          "CHANGE_RATIO": 6.53869067
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "罗欢笑",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6271575,
+          "FREE_HOLDNUM_RATIO": 0.562692248418,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国银行股份有限公司-广发中证创新药产业交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5770496,
+          "FREE_HOLDNUM_RATIO": 0.51773491806,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 730806833,
+          "LIMITED_SHARES": 250799,
+          "OTHER_UNLIMITED_SHARES": 383758903,
+          "HOLD_NUM_RATIO": 65.55,
+          "LIMITED_SHARES_RATIO": 0.02,
+          "UNLIMITED_SHARES_RATIO": 34.42
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "信立泰药业有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 635279380,
+          "HOLD_NUM_RATIO": 56.99,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 19613137,
+          "HOLD_NUM_RATIO": 1.76,
+          "HOLD_NUM_CHANGE": "2656163",
+          "CHANGE_RATIO": 15.66413324
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "深圳市润复投资发展有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 14991452,
+          "HOLD_NUM_RATIO": 1.34,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "深圳信立泰药业股份有限公司-第三期员工持股计划",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 11728848,
+          "HOLD_NUM_RATIO": 1.05,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "全国社保基金一一四组合",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 10504200,
+          "HOLD_NUM_RATIO": 0.94,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "王国华",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 9962713,
+          "HOLD_NUM_RATIO": 0.89,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "上海银行股份有限公司-银华中证创新药产业交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 8637632,
+          "HOLD_NUM_RATIO": 0.77,
+          "HOLD_NUM_CHANGE": "-565490",
+          "CHANGE_RATIO": -6.1445453
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "基本养老保险基金二零零九组合",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 8047400,
+          "HOLD_NUM_RATIO": 0.72,
+          "HOLD_NUM_CHANGE": "493900",
+          "CHANGE_RATIO": 6.53869067
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "罗欢笑",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6271575,
+          "HOLD_NUM_RATIO": 0.56,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国银行股份有限公司-广发中证创新药产业交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5770496,
+          "HOLD_NUM_RATIO": 0.52,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 13,
+          "TOTAL_FREE_SHARES": 714589345,
+          "TOTAL_SHARES_RATIO": 64.11370115,
+          "ALL_SHARES_RATIO": 64.09927755
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 14415028,
+          "TOTAL_SHARES_RATIO": 1.29333135,
+          "ALL_SHARES_RATIO": 1.29304037
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "03",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 10504200,
+          "TOTAL_SHARES_RATIO": 0.94244778,
+          "ALL_SHARES_RATIO": 0.94223576
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "04",
+          "TOTAL_ORG_NUM": 2,
+          "TOTAL_FREE_SHARES": 9900,
+          "TOTAL_SHARES_RATIO": 0.00088824,
+          "ALL_SHARES_RATIO": 0.00088804
+        },
+        {
+          "SECUCODE": "002294.SZ",
+          "SECURITY_CODE": "002294",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 689660217,
+          "TOTAL_SHARES_RATIO": 61.87703378,
+          "ALL_SHARES_RATIO": 61.86311338
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159992",
+          "HOLDER_NAME": "银华中证创新药产业ETF",
+          "TOTAL_SHARES": 8637632,
+          "HOLD_VALUE": 264829797.12,
+          "TOTALSHARES_RATIO": 0.774803,
+          "FREESHARES_RATIO": 0.77497735,
+          "FREE_MARKET_CAP": 264829797.12,
+          "FREE_SHARES": 8637632,
+          "SECURITY_CODE": "002294",
+          "FUND_CODE": "159992",
+          "FUND_DERIVECODE": "159992.SZ",
+          "NETVALUE_RATIO": 1.61
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "515120",
+          "HOLDER_NAME": "广发中证创新药产业ETF",
+          "TOTAL_SHARES": 5770496,
+          "HOLD_VALUE": 176923407.36,
+          "TOTALSHARES_RATIO": 0.51761844,
+          "FREESHARES_RATIO": 0.51773492,
+          "FREE_MARKET_CAP": 176923407.36,
+          "FREE_SHARES": 5770496,
+          "SECURITY_CODE": "002294",
+          "FUND_CODE": "515120",
+          "FUND_DERIVECODE": "515120.SH",
+          "NETVALUE_RATIO": 1.63
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "000656",
+          "HOLDER_NAME": "前海开源沪深300指数A",
+          "TOTAL_SHARES": 5000,
+          "HOLD_VALUE": 153300,
+          "TOTALSHARES_RATIO": 0.0004485,
+          "FREESHARES_RATIO": 0.00044861,
+          "FREE_MARKET_CAP": 153300,
+          "FREE_SHARES": 5000,
+          "SECURITY_CODE": "002294",
+          "FUND_CODE": "000656",
+          "FUND_DERIVECODE": "000656.OF",
+          "NETVALUE_RATIO": 0.05
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "510370",
+          "HOLDER_NAME": "兴业沪深300ETF",
+          "TOTAL_SHARES": 1400,
+          "HOLD_VALUE": 42924,
+          "TOTALSHARES_RATIO": 0.00012558,
+          "FREESHARES_RATIO": 0.00012561,
+          "FREE_MARKET_CAP": 42924,
+          "FREE_SHARES": 1400,
+          "SECURITY_CODE": "002294",
+          "FUND_CODE": "510370",
+          "FUND_DERIVECODE": "510370.SH",
+          "NETVALUE_RATIO": 0.05
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002294.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "019897",
+          "HOLDER_NAME": "富国中证沪港深创新药产业ETF发起式联接A",
+          "TOTAL_SHARES": 500,
+          "HOLD_VALUE": 15330,
+          "TOTALSHARES_RATIO": 4.485e-05,
+          "FREESHARES_RATIO": 4.486e-05,
+          "FREE_MARKET_CAP": 15330,
+          "FREE_SHARES": 500,
+          "SECURITY_CODE": "002294",
+          "FUND_CODE": "019897",
+          "FUND_DERIVECODE": "019897.OF",
+          "NETVALUE_RATIO": 0.01
+        }
+      ]
+    }
+  },
+  "raw_hash": "898d26895be63e04"
+}

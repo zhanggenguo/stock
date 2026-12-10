@@ -1,0 +1,906 @@
+{
+  "company_id": "SH603335",
+  "code": "603335",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:06:53+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH603335",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH603335"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "SECURITY_NAME_ABBR": "迪生力",
+          "ORG_CODE": "10470363",
+          "ORG_NAME": "广东迪生力汽配股份有限公司",
+          "ORG_NAME_EN": "Guangdong Dcenti Auto-Parts Stock Limited Company",
+          "FORMERNAME": null,
+          "STR_CODEA": "603335",
+          "STR_NAMEA": "迪生力",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所主板A股",
+          "EM2016": "交运设备-汽车-汽车零部件",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "制造业-汽车制造业",
+          "PRESIDENT": "赵瑞贞",
+          "LEGAL_PERSON": "赵瑞贞",
+          "SECRETARY": "黄帅宇",
+          "CHAIRMAN": "赵瑞贞",
+          "SECPRESENT": "黄帅宇(代)",
+          "INDEDIRECTORS": "陈进军,姜立标,孙宏彪",
+          "ORG_TEL": "0750-5588101,0750-5588095",
+          "ORG_EMAIL": "dcenti@vip.163.com",
+          "ORG_FAX": "0750-5588074",
+          "ORG_WEB": "www.dcenti.cn",
+          "ADDRESS": "台山市大江镇福安西路2号之四1栋行政楼",
+          "REG_ADDRESS": "台山市大江镇福安西路2号之四1栋行政楼",
+          "PROVINCE": "广东",
+          "ADDRESS_POSTCODE": "529200",
+          "REG_CAPITAL": 42814.46,
+          "REG_NUM": "914407007330904536",
+          "EMP_NUM": 431,
+          "TATOLNUMBER": 13,
+          "LAW_FIRM": "国信信扬(江门)律师事务所",
+          "ACCOUNTFIRM_NAME": "容诚会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    广东迪生力汽配股份有限公司(下称“迪生力”)成立于2001年,是一家集自主研发、自主品牌、生产直达海外销售市场直营批发连锁店的研发产供销一条龙发展模式、横跨中美、覆盖全球的铝合金汽车轮毂高端企业,是国内汽车轮毂配件出口最大的企业之一。2017年6月,迪生力成功在上海证券交易所挂牌上市,股票代码为:603335。",
+          "BUSINESS_SCOPE": "生产和销售各种机动车辆铝合金轮毂、车用灯具、保险杠、减震器等配件(不包括发动机),铝型材、异型材,各种五金制品的电镀,汽车、摩托车用精铸、精锻毛坯制造,轮胎销售,国内贸易,货物或技术进出口(不含限制类,涉及行业许可管理的,按国家有关规定办理)。(依法须经批准的项目,经相关部门批准后方可开展经营活动。)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "FOUND_DATE": "2001-10-26 00:00:00",
+          "LISTING_DATE": "2017-06-20 00:00:00",
+          "AFTER_ISSUE_PE": 18.33,
+          "ONLINE_ISSUE_DATE": "2017-06-09 00:00:00",
+          "ISSUE_WAY": "网上定价发行,网下询价配售,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 63340000,
+          "ISSUE_PRICE": 3.62,
+          "DEC_SUMISSUEFEE": 29153100,
+          "TOTAL_FUNDS": 229290800,
+          "NET_RAISE_FUNDS": 200137660,
+          "OPEN_PRICE": 4.34,
+          "CLOSE_PRICE": 5.21,
+          "TURNOVERRATE": 0.0256,
+          "HIGH_PRICE": 5.21,
+          "OFFLINE_VAP_RATIO": 0.01429335,
+          "ONLINE_ISSUE_LWR": 0.04076067
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 21880,
+          "TOTAL_NUM_RATIO": -30.2385,
+          "AVG_FREE_SHARES": 19567,
+          "AVG_FREESHARES_RATIO": 43.345521023766,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 6.03,
+          "AVG_HOLD_AMT": 117994.147074954,
+          "HOLD_RATIO_TOTAL": 49.61796809,
+          "FREEHOLD_RATIO_TOTAL": 49.61796809
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 31364,
+          "TOTAL_NUM_RATIO": 81.6308,
+          "AVG_FREE_SHARES": 13650,
+          "AVG_FREESHARES_RATIO": -44.943247034817,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 9.05,
+          "AVG_HOLD_AMT": 123540.002231858,
+          "HOLD_RATIO_TOTAL": 52.09753761,
+          "FREEHOLD_RATIO_TOTAL": 52.09753761
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 17268,
+          "TOTAL_NUM_RATIO": -7.9236,
+          "AVG_FREE_SHARES": 24794,
+          "AVG_FREESHARES_RATIO": 8.605513087792,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 6,
+          "AVG_HOLD_AMT": 148764.628214038,
+          "HOLD_RATIO_TOTAL": 51.64700804,
+          "FREEHOLD_RATIO_TOTAL": 51.64700804
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 18754,
+          "TOTAL_NUM_RATIO": -36.0652,
+          "AVG_FREE_SHARES": 22829,
+          "AVG_FREESHARES_RATIO": 56.409299349472,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 5.63,
+          "AVG_HOLD_AMT": 128530.132131812,
+          "HOLD_RATIO_TOTAL": 54.24414368,
+          "FREEHOLD_RATIO_TOTAL": 54.24414368
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 29333,
+          "TOTAL_NUM_RATIO": 3.7125,
+          "AVG_FREE_SHARES": 14596,
+          "AVG_FREESHARES_RATIO": -3.579586131661,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 5.83,
+          "AVG_HOLD_AMT": 85094.7062352981,
+          "HOLD_RATIO_TOTAL": 54.19576517,
+          "FREEHOLD_RATIO_TOTAL": 54.19576517
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 28283,
+          "TOTAL_NUM_RATIO": 28.0759,
+          "AVG_FREE_SHARES": 15137,
+          "AVG_FREESHARES_RATIO": -21.921295477849,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 5.02,
+          "AVG_HOLD_AMT": 75992.1469433935,
+          "HOLD_RATIO_TOTAL": 55.68938205,
+          "FREEHOLD_RATIO_TOTAL": 55.68938205
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 22083,
+          "TOTAL_NUM_RATIO": -10.4538,
+          "AVG_FREE_SHARES": 19387,
+          "AVG_FREESHARES_RATIO": 11.674138477562,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 4.03,
+          "AVG_HOLD_AMT": 78133.5297740343,
+          "HOLD_RATIO_TOTAL": 57.29685298,
+          "FREEHOLD_RATIO_TOTAL": 57.29685298
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 24661,
+          "TOTAL_NUM_RATIO": 8.4095,
+          "AVG_FREE_SHARES": 17361,
+          "AVG_FREESHARES_RATIO": -7.757187461985,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 5.55,
+          "AVG_HOLD_AMT": 96354.6705324196,
+          "HOLD_RATIO_TOTAL": 59.45913647,
+          "FREEHOLD_RATIO_TOTAL": 59.45913647
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 22748,
+          "TOTAL_NUM_RATIO": 3.3014,
+          "AVG_FREE_SHARES": 18821,
+          "AVG_FREESHARES_RATIO": -3.195885352558,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 4.89,
+          "AVG_HOLD_AMT": 92035.6556180763,
+          "HOLD_RATIO_TOTAL": 60.7317439,
+          "FREEHOLD_RATIO_TOTAL": 60.7317439
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 22021,
+          "TOTAL_NUM_RATIO": -4.7864,
+          "AVG_FREE_SHARES": 19442,
+          "AVG_FREESHARES_RATIO": 5.027019663049,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 4.1,
+          "AVG_HOLD_AMT": 79714.4934380818,
+          "HOLD_RATIO_TOTAL": 60.97514391,
+          "FREEHOLD_RATIO_TOTAL": 60.97514391
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2026-06-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2025-05-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2024-12-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2022-02-14 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2020-09-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2019-02-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-12-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-11-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-11-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-09-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2017-06-20 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "END_DATE": "2015-07-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "HOLDER_NAME": "Sindy Yi Min Zhao,赵瑞贞,罗洁",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2025-06-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "江门力鸿投资有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 89373500,
+          "FREE_HOLDNUM_RATIO": 20.874606382984,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "LEXIN INTERNATIONAL INC",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 78669500,
+          "FREE_HOLDNUM_RATIO": 18.374516460093,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "浙江君弘资产管理有限公司-君弘钱江五十一期私募证券投资基金",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 25688600,
+          "FREE_HOLDNUM_RATIO": 5.999982248988,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "鹤山市粤骏投资有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3811124,
+          "FREE_HOLDNUM_RATIO": 0.890148795524,
+          "HOLD_NUM_CHANGE": "-1286500",
+          "CHANGE_RATIO": -25.23724778
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "J.P.Morgan Securities PLC-自有资金",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3192427,
+          "FREE_HOLDNUM_RATIO": 0.745642243298,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "夏广民",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2860000,
+          "FREE_HOLDNUM_RATIO": 0.667998615421,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "TYFUN INTERNATIONAL INC",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2420200,
+          "FREE_HOLDNUM_RATIO": 0.565276310854,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "付璐璐",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2397800,
+          "FREE_HOLDNUM_RATIO": 0.560044433586,
+          "HOLD_NUM_CHANGE": "253600",
+          "CHANGE_RATIO": 11.82725492
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "郭钊",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2100000,
+          "FREE_HOLDNUM_RATIO": 0.490488493841,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "张伟君",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1923500,
+          "FREE_HOLDNUM_RATIO": 0.449264103763,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 212436651,
+          "LIMITED_SHARES": 0,
+          "OTHER_UNLIMITED_SHARES": 215707949,
+          "HOLD_NUM_RATIO": 49.62,
+          "LIMITED_SHARES_RATIO": 0,
+          "UNLIMITED_SHARES_RATIO": 50.38
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "江门力鸿投资有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 89373500,
+          "HOLD_NUM_RATIO": 20.87,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "LEXIN INTERNATIONAL INC",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 78669500,
+          "HOLD_NUM_RATIO": 18.37,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "浙江君弘资产管理有限公司-君弘钱江五十一期私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 25688600,
+          "HOLD_NUM_RATIO": 6,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "鹤山市粤骏投资有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3811124,
+          "HOLD_NUM_RATIO": 0.89,
+          "HOLD_NUM_CHANGE": "-1286500",
+          "CHANGE_RATIO": -25.23724778
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "J.P.Morgan Securities PLC-自有资金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3192427,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "夏广民",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2860000,
+          "HOLD_NUM_RATIO": 0.67,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "TYFUN INTERNATIONAL INC",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2420200,
+          "HOLD_NUM_RATIO": 0.57,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "付璐璐",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2397800,
+          "HOLD_NUM_RATIO": 0.56,
+          "HOLD_NUM_CHANGE": "253600",
+          "CHANGE_RATIO": 11.82725492
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "郭钊",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2100000,
+          "HOLD_NUM_RATIO": 0.49,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "张伟君",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1923500,
+          "HOLD_NUM_RATIO": 0.45,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 203155351,
+          "TOTAL_SHARES_RATIO": 47.45017244,
+          "ALL_SHARES_RATIO": 47.45017244
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 3192427,
+          "TOTAL_SHARES_RATIO": 0.74564224,
+          "ALL_SHARES_RATIO": 0.74564224
+        },
+        {
+          "SECUCODE": "603335.SH",
+          "SECURITY_CODE": "603335",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 199962924,
+          "TOTAL_SHARES_RATIO": 46.7045302,
+          "ALL_SHARES_RATIO": 46.7045302
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00",
+          "HOLDER_CODE": "010584",
+          "HOLDER_NAME": "渤海汇金新动能主题混合A",
+          "TOTAL_SHARES": 2600,
+          "HOLD_VALUE": 23530,
+          "TOTALSHARES_RATIO": 0.00060727,
+          "FREESHARES_RATIO": 0.00060727,
+          "FREE_MARKET_CAP": 23530,
+          "FREE_SHARES": 2600,
+          "SECURITY_CODE": "603335",
+          "FUND_CODE": "010584",
+          "FUND_DERIVECODE": "010584.OF",
+          "NETVALUE_RATIO": 0.04
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00",
+          "HOLDER_CODE": "017733",
+          "HOLDER_NAME": "中金中证1000指数增强发起A",
+          "TOTAL_SHARES": 2100,
+          "HOLD_VALUE": 19005,
+          "TOTALSHARES_RATIO": 0.00049049,
+          "FREESHARES_RATIO": 0.00049049,
+          "FREE_MARKET_CAP": 19005,
+          "FREE_SHARES": 2100,
+          "SECURITY_CODE": "603335",
+          "FUND_CODE": "017733",
+          "FUND_DERIVECODE": "017733.OF",
+          "NETVALUE_RATIO": 0.01
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "603335.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00",
+          "HOLDER_CODE": "015880",
+          "HOLDER_NAME": "中欧小盘成长混合A",
+          "TOTAL_SHARES": 1200,
+          "HOLD_VALUE": 10860,
+          "TOTALSHARES_RATIO": 0.00028028,
+          "FREESHARES_RATIO": 0.00028028,
+          "FREE_MARKET_CAP": 10860,
+          "FREE_SHARES": 1200,
+          "SECURITY_CODE": "603335",
+          "FUND_CODE": "015880",
+          "FUND_DERIVECODE": "015880.OF",
+          "NETVALUE_RATIO": 0
+        }
+      ]
+    }
+  },
+  "raw_hash": "c2bf112e4ae1ad5f"
+}

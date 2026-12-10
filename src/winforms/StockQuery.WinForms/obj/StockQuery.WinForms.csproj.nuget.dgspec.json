@@ -22,7 +22,7 @@
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
-          "net46"
+          "net462"
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
@@ -30,8 +30,8 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net46": {
-            "targetAlias": "net46",
+          "net462": {
+            "targetAlias": "net462",
             "projectReferences": {}
           }
         },
@@ -48,8 +48,8 @@
         "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
-        "net46": {
-          "targetAlias": "net46",
+        "net462": {
+          "targetAlias": "net462",
           "dependencies": {
             "Microsoft.NETFramework.ReferenceAssemblies": {
               "suppressParent": "All",
@@ -57,7 +57,7 @@
               "version": "[1.0.3, )",
               "autoReferenced": true
             },
-            "Microsoft.NETFramework.ReferenceAssemblies.net46": {
+            "Microsoft.NETFramework.ReferenceAssemblies.net462": {
               "suppressParent": "All",
               "target": "Package",
               "version": "[1.0.3, )"
@@ -65,6 +65,10 @@
             "Newtonsoft.Json": {
               "target": "Package",
               "version": "[13.0.3, )"
+            },
+            "ScottPlot.WinForms": {
+              "target": "Package",
+              "version": "[5.1.59, )"
             }
           },
           "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103\\RuntimeIdentifierGraph.json"

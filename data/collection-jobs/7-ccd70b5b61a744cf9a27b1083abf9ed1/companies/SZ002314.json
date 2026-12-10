@@ -1,0 +1,872 @@
+{
+  "company_id": "SZ002314",
+  "code": "002314",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:40+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ002314",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ002314"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "SECURITY_NAME_ABBR": "南山控股",
+          "ORG_CODE": "10143347",
+          "ORG_NAME": "深圳市新南山控股(集团)股份有限公司",
+          "ORG_NAME_EN": "Shenzhen New Nanshan Holding (Group) Co.,Ltd.",
+          "FORMERNAME": "雅致股份",
+          "STR_CODEA": "002314",
+          "STR_NAMEA": "南山控股",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "房地产-房地产开发-房地产开发",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "房地产业-房地产业",
+          "PRESIDENT": "邱文鹤",
+          "LEGAL_PERSON": "舒谦",
+          "SECRETARY": "蒋俊雅",
+          "CHAIRMAN": "舒谦",
+          "SECPRESENT": "刘逊",
+          "INDEDIRECTORS": "宋德星,胡芹,苏灵",
+          "ORG_TEL": "0755-26826070,0755-26853551",
+          "ORG_EMAIL": "nskg@xnskg.cn",
+          "ORG_FAX": "0755-26694227",
+          "ORG_WEB": "www.xnskg.cn",
+          "ADDRESS": "深圳市南山区赤湾六路8号赤湾总部大厦25-26楼",
+          "REG_ADDRESS": "深圳市南山区招商街道赤湾社区赤湾六路8号南山开发集团赤湾总部大厦2501",
+          "PROVINCE": "广东",
+          "ADDRESS_POSTCODE": "518068",
+          "REG_CAPITAL": 270778.2513,
+          "REG_NUM": "91440300728551331M",
+          "EMP_NUM": 3504,
+          "TATOLNUMBER": 12,
+          "LAW_FIRM": "北京市君合(深圳)律师事务所",
+          "ACCOUNTFIRM_NAME": "立信会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    深圳市新南山控股(集团)股份有限公司(简称“南山控股”,证券代码:002314)总部位于改革开放最前沿——深圳蛇口,系一家以现代高端仓储物流为战略性业务,以房地产开发为支撑性业务,以产城综合开发为培育性业务的综合性上市企业集团,同时公司还涉及新能源、制造业及石油后勤服务等业务。南山控股现已投资运营超过90个智慧物流园区和特色产业园区,是中国第一家物流地产A股上市公司及国资规模最大的高端物流园区开发运营商。中国南山开发(集团)股份有限公司(简称:“中国南山集团”)事业始于1982年,因应国家南海石油开发战略而生,经国务院批准,由香港招商局牵头,深圳市供地,联合在港部分央企发起成立,时任招商局集团常务副董事长袁庚同志任首任董事长兼总经理。目前,中国南山集团是国务院、广东省、深圳市三级国资委持股,国有资本占绝对主体地位的大型国有企业集团。",
+          "BUSINESS_SCOPE": "物业租赁,物业管理;供应链管理,物流信息咨询;投资咨询;企业管理咨询,财务咨询;经营码头及港口的货物装卸运输以及堆场、仓库及物业租赁业务,代理海上石油后勤服务;活动房屋、金属结构件、建筑材料、设备的生产(由分支机构经营)、销售、租赁及相关服务(涉及资质证的凭资质证经营);(依法须经批准的项目,经相关部门批准后方可开展经营活动)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "FOUND_DATE": "2001-04-30 00:00:00",
+          "LISTING_DATE": "2009-12-03 00:00:00",
+          "AFTER_ISSUE_PE": 31.74,
+          "ONLINE_ISSUE_DATE": "2009-11-24 00:00:00",
+          "ISSUE_WAY": "网下询价配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 73641000,
+          "ISSUE_PRICE": 16.82,
+          "DEC_SUMISSUEFEE": 60943600,
+          "TOTAL_FUNDS": 1238641620,
+          "NET_RAISE_FUNDS": 1177698000,
+          "OPEN_PRICE": 30.5,
+          "CLOSE_PRICE": 31.97,
+          "TURNOVERRATE": 79.0634,
+          "HIGH_PRICE": 32.16,
+          "OFFLINE_VAP_RATIO": 0.98183275,
+          "ONLINE_ISSUE_LWR": 0.29855789
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-11-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 43666,
+          "TOTAL_NUM_RATIO": 0.2963,
+          "AVG_FREE_SHARES": 30649,
+          "AVG_FREESHARES_RATIO": -0.295424357624,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 1.83,
+          "AVG_HOLD_AMT": 56088.2642701415,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 43537,
+          "TOTAL_NUM_RATIO": -0.3798,
+          "AVG_FREE_SHARES": 30740,
+          "AVG_FREESHARES_RATIO": 0.381284884122,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.03,
+          "AVG_HOLD_AMT": 62402.4813473597,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-10-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 43703,
+          "TOTAL_NUM_RATIO": -0.6276,
+          "AVG_FREE_SHARES": 30623,
+          "AVG_FREESHARES_RATIO": 0.631535592522,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.14,
+          "AVG_HOLD_AMT": 65534.0252605084,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-10-09 00:00:00",
+          "HOLDER_TOTAL_NUM": 43979,
+          "TOTAL_NUM_RATIO": -1.8085,
+          "AVG_FREE_SHARES": 30431,
+          "AVG_FREESHARES_RATIO": 1.841788126151,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.38,
+          "AVG_HOLD_AMT": 72426.2380981832,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 44789,
+          "TOTAL_NUM_RATIO": 0.2103,
+          "AVG_FREE_SHARES": 29880,
+          "AVG_FREESHARES_RATIO": -0.209872959879,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.43,
+          "AVG_HOLD_AMT": 72610.4667668401,
+          "HOLD_RATIO_TOTAL": 71.03780871,
+          "FREEHOLD_RATIO_TOTAL": 41.41820769
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 44695,
+          "TOTAL_NUM_RATIO": -0.2143,
+          "AVG_FREE_SHARES": 29943,
+          "AVG_FREESHARES_RATIO": 0.2147891263,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.24,
+          "AVG_HOLD_AMT": 67073.8750947533,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 44791,
+          "TOTAL_NUM_RATIO": -0.6367,
+          "AVG_FREE_SHARES": 29879,
+          "AVG_FREESHARES_RATIO": 0.640753722846,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.25,
+          "AVG_HOLD_AMT": 67228.9116451966,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-08-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 45078,
+          "TOTAL_NUM_RATIO": -1.1361,
+          "AVG_FREE_SHARES": 29689,
+          "AVG_FREESHARES_RATIO": 1.149119304317,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.21,
+          "AVG_HOLD_AMT": 65613.3112591508,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-08-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 45596,
+          "TOTAL_NUM_RATIO": -1.089,
+          "AVG_FREE_SHARES": 29351,
+          "AVG_FREESHARES_RATIO": 1.100973769629,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.15,
+          "AVG_HOLD_AMT": 63106.7821760681,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-07-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 46098,
+          "TOTAL_NUM_RATIO": 0.1042,
+          "AVG_FREE_SHARES": 29032,
+          "AVG_FREESHARES_RATIO": -0.104125992451,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 2.11,
+          "AVG_HOLD_AMT": 61258.2650774437,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2022-04-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2022-02-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2022-02-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-11-18 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-08-18 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-08-12 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-05-13 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-05-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2021-02-02 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2018-07-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2018-06-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2018-05-31 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "HOLDER_NAME": "中国南山开发(集团)股份有限公司",
+          "HOLD_RATIO": 57.99
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "赤晓企业有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 282880000,
+          "FREE_HOLDNUM_RATIO": 21.136735961372,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "中国南山开发(集团)股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 200903889,
+          "FREE_HOLDNUM_RATIO": 15.011497650615,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 18356901,
+          "FREE_HOLDNUM_RATIO": 1.371623902383,
+          "HOLD_NUM_CHANGE": "5978640",
+          "CHANGE_RATIO": 48.29951477
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "中国工商银行股份有限公司-南方中证全指房地产交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13229700,
+          "FREE_HOLDNUM_RATIO": 0.988520488363,
+          "HOLD_NUM_CHANGE": "4712700",
+          "CHANGE_RATIO": 55.33286368
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "朱军",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7800000,
+          "FREE_HOLDNUM_RATIO": 0.5828144107,
+          "HOLD_NUM_CHANGE": "16400",
+          "CHANGE_RATIO": 0.21069942
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "林贞标",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7180308,
+          "FREE_HOLDNUM_RATIO": 0.536511150726,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "俞志翔",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6618715,
+          "FREE_HOLDNUM_RATIO": 0.494549036194,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "孟宇辰",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6200000,
+          "FREE_HOLDNUM_RATIO": 0.46326273671,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "李宝生",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5924500,
+          "FREE_HOLDNUM_RATIO": 0.442677432845,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "张崇辉",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5219700,
+          "FREE_HOLDNUM_RATIO": 0.390014920452,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 554313713,
+          "LIMITED_SHARES": 1369449099,
+          "OTHER_UNLIMITED_SHARES": 784019701,
+          "HOLD_NUM_RATIO": 20.47,
+          "LIMITED_SHARES_RATIO": 50.57,
+          "UNLIMITED_SHARES_RATIO": 28.95
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中国南山开发(集团)股份有限公司",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 1570139538,
+          "HOLD_NUM_RATIO": 57.99,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "赤晓企业有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 282880000,
+          "HOLD_NUM_RATIO": 10.45,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 18356901,
+          "HOLD_NUM_RATIO": 0.68,
+          "HOLD_NUM_CHANGE": "5978640",
+          "CHANGE_RATIO": 48.29951477
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "中国工商银行股份有限公司-南方中证全指房地产交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13229700,
+          "HOLD_NUM_RATIO": 0.49,
+          "HOLD_NUM_CHANGE": "4712700",
+          "CHANGE_RATIO": 55.33286368
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "朱军",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7800000,
+          "HOLD_NUM_RATIO": 0.29,
+          "HOLD_NUM_CHANGE": "16400",
+          "CHANGE_RATIO": 0.21069942
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "林贞标",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7180308,
+          "HOLD_NUM_RATIO": 0.27,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "俞志翔",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6618715,
+          "HOLD_NUM_RATIO": 0.24,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "孟宇辰",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6200000,
+          "HOLD_NUM_RATIO": 0.23,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "李宝生",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5924500,
+          "HOLD_NUM_RATIO": 0.22,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "张崇辉",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5219700,
+          "HOLD_NUM_RATIO": 0.19,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 1884606139,
+          "TOTAL_SHARES_RATIO": 38.508378,
+          "ALL_SHARES_RATIO": 19.03293516
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 13229700,
+          "TOTAL_SHARES_RATIO": 0.98852049,
+          "ALL_SHARES_RATIO": 0.4885806
+        },
+        {
+          "SECUCODE": "002314.SZ",
+          "SECURITY_CODE": "002314",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 3,
+          "TOTAL_FREE_SHARES": 1871376439,
+          "TOTAL_SHARES_RATIO": 37.51985751,
+          "ALL_SHARES_RATIO": 18.54435456
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002314.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "512200",
+          "HOLDER_NAME": "南方中证房地产ETF",
+          "TOTAL_SHARES": 13229700,
+          "HOLD_VALUE": 32148171,
+          "TOTALSHARES_RATIO": 0.4885806,
+          "FREESHARES_RATIO": 0.98852049,
+          "FREE_MARKET_CAP": 32148171,
+          "FREE_SHARES": 13229700,
+          "SECURITY_CODE": "002314",
+          "FUND_CODE": "512200",
+          "FUND_DERIVECODE": "512200.SH",
+          "NETVALUE_RATIO": 0.6
+        }
+      ]
+    }
+  },
+  "raw_hash": "93e54887b2dc8089"
+}

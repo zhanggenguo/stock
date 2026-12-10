@@ -122,6 +122,12 @@ namespace StockQuery.WinForms
             catch (ApiException ex) { ShowError(ex); }
         }
 
+        private void Collection_Click(object sender, EventArgs e)
+        {
+            using (var form = new CollectionForm(_api))
+                form.ShowDialog(this);
+        }
+
         private void InfoSources_Click(object sender, EventArgs e)
         {
             try

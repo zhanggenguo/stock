@@ -1,10 +1,9 @@
 # -*- coding: utf-8 -*-
-"""第二阶段：最近 N 个交易日市值数据采集器（只抓原始 JSON，不写库）。
+"""第二阶段：日期范围市值数据采集器（只抓原始 JSON，不写库）。
 
 用法（项目根目录）：
-    python src/phase2/fetch_market.py --days 3
-    python src/phase2/fetch_market.py --days 3 --limit 20      # 小样本验证
-    python src/phase2/fetch_market.py --days 3 --skip-existing # 跳过已抓公司
+    python src/phase2/fetch_market.py --start-date 2026-11-23 --end-date 2026-11-25
+    python src/phase2/fetch_market.py --start-date 2026-11-23 --end-date 2026-11-25 --limit 20
 
 数据来源：东财 push2 快照 + 新浪历史日线（东财 push2his 限流时自动回退）。
 输出目录：data/raw/market/，每公司一个 JSON（原始响应 + raw_hash + items）。
@@ -15,6 +14,7 @@ import datetime as dt
 import gzip
 import hashlib
 import json
+import os
 import pathlib
 import random
 import sys
@@ -24,8 +24,9 @@ import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LIST_PATH = ROOT / "data" / "raw" / "security_list.json"
-OUT_DIR = ROOT / "data" / "raw" / "market"
+RAW_DIR = pathlib.Path(os.environ.get("STOCK_ANALYSIS_RAW_DIR", ROOT / "data" / "raw"))
+LIST_PATH = RAW_DIR / "security_list.json"
+OUT_DIR = RAW_DIR / "market"
 
 QUOTE_URL = "https://push2.eastmoney.com/api/qt/ulist.np/get"
 TENCENT_QUOTE_URL = "https://qt.gtimg.cn/q="
@@ -178,13 +179,22 @@ def normalize_em(data):
     return rows
 
 
-def fetch_kline(symbol, datalen, secid_value=None):
+def fetch_kline(symbol, datalen, secid_value=None, start_date=None, end_date=None):
     """新浪为主，东财 push2his 为备。返回 (归一化行, 原始响应, 来源名, URL)。"""
     try:
+        sina_datalen = datalen
+        history_start = start_date - dt.timedelta(days=10) if start_date else None
+        if start_date and end_date:
+            days_back = max(0, (dt.date.today() - history_start).days)
+            sina_datalen = min(1023, max(datalen, int(days_back * 0.72) + 10))
         data, url = get_json(SINA_KLINE_URL, {
-            "symbol": symbol, "scale": 240, "ma": "no", "datalen": datalen,
+            "symbol": symbol, "scale": 240, "ma": "no", "datalen": sina_datalen,
         }, retries=2)
         rows = normalize_sina(data)
+        if history_start or end_date:
+            rows = [r for r in rows if r.get("day") and
+                    (history_start is None or r["day"] >= history_start.isoformat()) and
+                    (end_date is None or r["day"] <= end_date.isoformat())]
         if rows:
             return rows, data, "SINA", url
     except Exception as ex:
@@ -195,19 +205,35 @@ def fetch_kline(symbol, datalen, secid_value=None):
             "fields1": "f1,f2,f3,f4,f5,f6",
             "fields2": "f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61",
             "klt": 101, "fqt": 0,
-            "beg": (dt.date.today() - dt.timedelta(days=90)).strftime("%Y%m%d"),
-            "end": dt.date.today().strftime("%Y%m%d"),
+            "beg": (history_start or (end_date - dt.timedelta(days=90) if end_date else
+                                      dt.date.today() - dt.timedelta(days=90))).strftime("%Y%m%d"),
+            "end": (end_date or dt.date.today()).strftime("%Y%m%d"),
         }, retries=1)
         rows = normalize_em(data)
+        if history_start or end_date:
+            rows = [r for r in rows if r.get("day") and
+                    (history_start is None or r["day"] >= history_start.isoformat()) and
+                    (end_date is None or r["day"] <= end_date.isoformat())]
         if rows:
             return rows, data, "EASTMONEY", url
     raise RuntimeError("日线无数据：%s" % symbol)
 
 
-def recent_trade_dates(days):
-    """用参考股日线确定最近 N 个交易日。"""
-    rows, _, _, _ = fetch_kline(REF_SYMBOLS[0], days + 3)
-    dates = [r["day"] for r in rows if r["day"]]
+def selected_trade_dates(start_date, end_date):
+    """用参考股日线确定所选日期区间内实际存在的交易日。"""
+    rows, _, _, _ = fetch_kline(
+        REF_SYMBOLS[0], 10, start_date=start_date, end_date=end_date)
+    dates = sorted({r["day"] for r in rows if r.get("day") and start_date.isoformat() <= r["day"] <= end_date.isoformat()})
+    if not dates:
+        raise RuntimeError("所选日期范围内没有可用交易日")
+    return dates
+
+
+def recent_trade_dates(days, end_date=None):
+    """保留旧命令行入口，获取截止日之前最近 N 个交易日。"""
+    rows, _, _, _ = fetch_kline(
+        REF_SYMBOLS[0], 1023 if end_date else days + 3, end_date=end_date)
+    dates = sorted({r["day"] for r in rows if r.get("day")})
     if len(dates) < days:
         raise RuntimeError("无法确定最近 %d 个交易日" % days)
     return dates[-days:]
@@ -264,6 +290,7 @@ def build_items(kline_rows, quote, trade_dates, asof, kline_source, kline_url):
     total_shares = round(total_cap / price, 2) if price and total_cap and price > 0 else None
     float_shares = round(float_cap / price, 2) if price and float_cap and price > 0 else None
     latest = trade_dates[-1]
+    has_current_snapshot = latest == asof
     fetched_at = dt.datetime.now().isoformat(timespec="seconds")
 
     items = []
@@ -277,7 +304,7 @@ def build_items(kline_rows, quote, trade_dates, asof, kline_source, kline_url):
         base = prev_close.get(date)
         pct = round((close - base) / base * 100, 4) if base else None
         amplitude = round((r["high"] - r["low"]) / base * 100, 4) if base and r.get("high") and r.get("low") else None
-        is_latest = date == latest
+        is_latest = date == latest and has_current_snapshot
         if is_latest:
             cap_total, cap_float = total_cap, float_cap
             pe = div100(quote.get("f9")) if quote else None
@@ -317,9 +344,11 @@ def build_items(kline_rows, quote, trade_dates, asof, kline_source, kline_url):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="最近 N 个交易日市值采集")
-    parser.add_argument("--days", type=int, default=3, help="回填交易日数量，默认 3")
-    parser.add_argument("--date", default="", help="截止日期 YYYY-MM-DD，默认今天")
+    parser = argparse.ArgumentParser(description="指定日期范围的市值采集")
+    parser.add_argument("--start-date", default="", help="区间开始日期 YYYY-MM-DD")
+    parser.add_argument("--end-date", default="", help="区间结束日期 YYYY-MM-DD")
+    parser.add_argument("--days", type=int, default=3, help="兼容旧调用，回填截止日之前最近 N 个交易日")
+    parser.add_argument("--date", default="", help="兼容旧调用，指定最近交易日的截止日期")
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--batch-size", type=int, default=50)
     parser.add_argument("--throttle", type=float, default=0.05,
@@ -335,10 +364,26 @@ def main():
     if args.limit:
         rows = rows[:args.limit]
 
-    asof = dt.date.fromisoformat(args.date) if args.date else dt.date.today()
+    if bool(args.start_date) != bool(args.end_date):
+        parser.error("--start-date 和 --end-date 必须同时提供")
+    if args.start_date:
+        start_date = dt.date.fromisoformat(args.start_date)
+        end_date = dt.date.fromisoformat(args.end_date)
+        if start_date > end_date:
+            parser.error("开始日期不能晚于结束日期")
+        if end_date > dt.date.today():
+            parser.error("结束日期不能晚于今天")
+        trade_dates = selected_trade_dates(start_date, end_date)
+    else:
+        cutoff_date = dt.date.fromisoformat(args.date) if args.date else dt.date.today()
+        if cutoff_date > dt.date.today():
+            parser.error("截止日期不能晚于今天")
+        trade_dates = recent_trade_dates(args.days, cutoff_date if args.date else None)
+        start_date = dt.date.fromisoformat(trade_dates[0])
+        end_date = dt.date.fromisoformat(trade_dates[-1])
+    asof = dt.date.today()
     global _throttle
     _throttle = args.throttle
-    trade_dates = recent_trade_dates(args.days)
     log("交易日：" + ", ".join(trade_dates))
 
     quotes, quote_lines = fetch_quotes(rows, args.batch_size)
@@ -357,7 +402,7 @@ def main():
             return
         try:
             kline_rows, kline_raw, source, kline_url = fetch_kline(
-                sina_symbol(row), args.days + 3, secid(row))
+                sina_symbol(row), 10, secid(row), start_date, end_date)
             kline_sources[source] = kline_sources.get(source, 0) + 1
             quote = quotes.get(row["code"])
             raw = {"kline": kline_raw, "quote": quote,

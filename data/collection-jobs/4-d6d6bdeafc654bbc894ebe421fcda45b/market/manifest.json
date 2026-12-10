@@ -1,0 +1,18 @@
+{
+  "task": "market_cap_daily",
+  "source": "TENCENT+SINA",
+  "trade_dates": [
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
+  ],
+  "fetched_at": "2026-11-30T20:45:02",
+  "total": 5223,
+  "ok": 5220,
+  "fail": 3,
+  "skip": 0,
+  "kline_sources": {
+    "SINA": 5220
+  },
+  "elapsed_seconds": 264.5
+}

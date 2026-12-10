@@ -1,0 +1,403 @@
+{
+  "company_id": "SZ001381",
+  "code": "001381",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:14+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ001381",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ001381"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "SECURITY_NAME_ABBR": "皇冠新材",
+          "ORG_CODE": "10000619247",
+          "ORG_NAME": "皇冠新材料科技股份有限公司",
+          "ORG_NAME_EN": "Crown New Materials Technology Co., Ltd.",
+          "FORMERNAME": null,
+          "STR_CODEA": "001381",
+          "STR_NAMEA": "皇冠新材",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "基础化工-化学新材料-化学新材料",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-橡胶和塑料制品业",
+          "PRESIDENT": "麦惠权",
+          "LEGAL_PERSON": "麦惠权",
+          "SECRETARY": "李茂群",
+          "CHAIRMAN": "麦惠权",
+          "SECPRESENT": "陈世开",
+          "INDEDIRECTORS": "谭燕,匡同春,陈怡西",
+          "ORG_TEL": "0760-87558820",
+          "ORG_EMAIL": "ir@crown.com.cn",
+          "ORG_FAX": "0760-87558828",
+          "ORG_WEB": "www.crown.com.cn",
+          "ADDRESS": null,
+          "REG_ADDRESS": "中山市横栏镇茂辉工业区乐丰六路10号之1",
+          "PROVINCE": "广东",
+          "ADDRESS_POSTCODE": null,
+          "REG_CAPITAL": 46898,
+          "REG_NUM": "91442000722949189Q",
+          "EMP_NUM": 3489,
+          "TATOLNUMBER": 11,
+          "LAW_FIRM": "上海市锦天城律师事务所",
+          "ACCOUNTFIRM_NAME": "容诚会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    皇冠新材料科技股份有限公司创始团队90年代初进入胶粘新材料领域,2000年创立公司。\n    皇冠新材专注于研发、生产和销售工业级胶粘材料、电子级胶粘材料及功能性薄膜材料,为汽车、消费电子、绿色能源、家电、万物互联、工业制造、居家生活等行业提供粘接解决方案。\n    拥有广东中山、广东江门、江苏苏州、浙江湖州和越南五个生产基地。\n    掌握核心技术和精密涂布工艺,国内外设立16个销售机构,产品远销30多个国家和地区。\n    皇冠新材致力于成为功能性复合新材料行业的先行者,打造国际品牌。",
+          "BUSINESS_SCOPE": "一般项目:新材料技术研发;电子专用材料研发;电子专用材料制造;合成材料制造(不含危险化学品);专用化学产品制造(不含危险化学品);生物基材料制造;电子专用材料销售;合成材料销售;专用化学产品销售(不含危险化学品);橡胶制品制造;塑料制品制造;橡胶制品销售;塑料制品销售;生物基材料销售;货物进出口;技术进出口;互联网销售(除销售需要许可的商品)。(除依法须经批准的项目外,凭营业执照依法自主开展经营活动)许可项目:危险化学品生产;危险化学品经营;包装装潢印刷品印刷。(依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准)【上述经营范围涉及:货物或技术进出口(国家禁止或涉及行政审批的货物和技术进出口除外)】",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "FOUND_DATE": "2000-06-01 00:00:00",
+          "LISTING_DATE": "2026-11-03 00:00:00",
+          "AFTER_ISSUE_PE": 25.87,
+          "ONLINE_ISSUE_DATE": "2026-10-19 00:00:00",
+          "ISSUE_WAY": "战略配售,网下询价配售,网上定价发行,市值申购,高管员工参与配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 56304768,
+          "ISSUE_PRICE": 16.98,
+          "DEC_SUMISSUEFEE": 94632500,
+          "TOTAL_FUNDS": 956054960.64,
+          "NET_RAISE_FUNDS": 861422500,
+          "OPEN_PRICE": 56,
+          "CLOSE_PRICE": 84.55,
+          "TURNOVERRATE": 87.3278,
+          "HIGH_PRICE": 150.58,
+          "OFFLINE_VAP_RATIO": 0.00836299,
+          "ONLINE_ISSUE_LWR": 0.02250838
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_TOTAL_NUM": 72474,
+          "TOTAL_NUM_RATIO": 278646.1538,
+          "AVG_FREE_SHARES": 608,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 84.55,
+          "AVG_HOLD_AMT": 51444.9557986312,
+          "HOLD_RATIO_TOTAL": 81.72512474,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 26,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-07-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 26,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-07-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 26,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-07-02 00:00:00",
+          "HOLDER_TOTAL_NUM": 26,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-06-08 00:00:00",
+          "HOLDER_TOTAL_NUM": 26,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-03-23 00:00:00",
+          "HOLDER_TOTAL_NUM": 26,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2025-11-28 00:00:00",
+          "HOLDER_TOTAL_NUM": 26,
+          "TOTAL_NUM_RATIO": null,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [],
+      "sdgd_date": [
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2026-11-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2026-07-18 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2026-07-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2026-07-02 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2026-06-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2026-03-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "END_DATE": "2025-11-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "HOLDER_NAME": "麦惠霞,麦惠权",
+          "HOLD_RATIO": 56.76
+        }
+      ],
+      "jgcc_date": [],
+      "sdgdcgbd": [],
+      "jjcg_date": [],
+      "xsjj": [
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "LIFT_DATE": "2027-05-06 00:00:00",
+          "LIFT_NUM": 1383031,
+          "LIFT_TYPE": "首发机构配售股份",
+          "TOTAL_SHARES_RATIO": 0.29,
+          "UNLIMITED_A_SHARES_RATIO": 3.14
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "LIFT_DATE": "2027-11-03 00:00:00",
+          "LIFT_NUM": 60590148,
+          "LIFT_TYPE": "首发原股东限售股份,首发战略配售股份",
+          "TOTAL_SHARES_RATIO": 12.92,
+          "UNLIMITED_A_SHARES_RATIO": 137.4
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "LIFT_DATE": "2029-11-05 00:00:00",
+          "LIFT_NUM": 362909580,
+          "LIFT_TYPE": "首发原股东限售股份,首发战略配售股份",
+          "TOTAL_SHARES_RATIO": 77.38,
+          "UNLIMITED_A_SHARES_RATIO": 822.98
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "麦惠霞",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 159250000,
+          "HOLD_NUM_RATIO": 33.96,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "麦惠权",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 106945652,
+          "HOLD_NUM_RATIO": 22.8,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "广东融亿投资有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 80000000,
+          "HOLD_NUM_RATIO": 17.06,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "珠海富瑧投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 7950000,
+          "HOLD_NUM_RATIO": 1.7,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "永安浦积壹号创业投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 5699934,
+          "HOLD_NUM_RATIO": 1.22,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "广东粤财新兴产业股权投资基金合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 5670294,
+          "HOLD_NUM_RATIO": 1.21,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "珠海华瑧投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 5575000,
+          "HOLD_NUM_RATIO": 1.19,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "深圳市红土一号私募股权投资基金合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 5471937,
+          "HOLD_NUM_RATIO": 1.17,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "深圳市创新资本投资有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 3647958,
+          "HOLD_NUM_RATIO": 0.78,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001381.SZ",
+          "SECURITY_CODE": "001381",
+          "END_DATE": "2026-11-03 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "深圳市达晨创程私募股权投资基金企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 3063715,
+          "HOLD_NUM_RATIO": 0.65,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ]
+    }
+  },
+  "raw_hash": "57513f832e437568"
+}

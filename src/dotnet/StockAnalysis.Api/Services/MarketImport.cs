@@ -73,12 +73,6 @@ public sealed class MarketImport(Db db, ILogger<MarketImport> logger)
                         RawHash = S(root, "raw_hash"),
                         FetchedAt = S(item, "fetched_at") ?? S(root, "fetched_at") ?? "",
                     });
-                    result.Written++;
-                    if (batch.Count >= 500)
-                    {
-                        await UpsertBatchAsync(conn, batch);
-                        batch.Clear();
-                    }
                 }
             }
             catch (Exception ex)
@@ -86,12 +80,33 @@ public sealed class MarketImport(Db db, ILogger<MarketImport> logger)
                 result.Errors.Add($"{Path.GetFileName(file)}: {ex.Message}");
                 logger.LogWarning(ex, "市值原始文件解析失败 {File}", file);
             }
+            if (batch.Count >= 500 && !await WriteBatchAsync())
+                return result;
         }
-        if (batch.Count > 0) await UpsertBatchAsync(conn, batch);
+        if (batch.Count > 0) await WriteBatchAsync();
         return result;
+
+        async Task<bool> WriteBatchAsync()
+        {
+            ct.ThrowIfCancellationRequested();
+            try
+            {
+                await UpsertBatchAsync(conn, batch, ct);
+                result.Written += batch.Count;
+                batch.Clear();
+                return true;
+            }
+            catch (Exception ex) when (ex is not OperationCanceledException)
+            {
+                logger.LogError(ex, "行情记录入库失败");
+                result.WriteFailed = true;
+                result.Errors.Add("行情记录入库失败：" + ex.Message);
+                return false;
+            }
+        }
     }
 
-    private static async Task UpsertBatchAsync(MySqlConnector.MySqlConnection conn, IEnumerable<MarketCap> rows)
+    private static async Task UpsertBatchAsync(MySqlConnector.MySqlConnection conn, IEnumerable<MarketCap> rows, CancellationToken ct)
     {
         const string sql = """
             INSERT INTO fact_market_cap_daily (
@@ -115,7 +130,9 @@ public sealed class MarketImport(Db db, ILogger<MarketImport> logger)
               quality_flag=VALUES(quality_flag), source=VALUES(source),
               source_url=VALUES(source_url), raw_hash=VALUES(raw_hash), fetched_at=VALUES(fetched_at)
             """;
-        await conn.ExecuteAsync(sql, rows);
+        await using var transaction = await conn.BeginTransactionAsync(ct);
+        await conn.ExecuteAsync(new CommandDefinition(sql, rows, transaction, cancellationToken: ct));
+        await transaction.CommitAsync(ct);
     }
 
     private static string? S(JsonElement e, string name) =>

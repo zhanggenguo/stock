@@ -1,0 +1,913 @@
+{
+  "company_id": "SZ000632",
+  "code": "000632",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:08:45+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ000632",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ000632"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "SECURITY_NAME_ABBR": "ST三木",
+          "ORG_CODE": "10005570",
+          "ORG_NAME": "福建三木集团股份有限公司",
+          "ORG_NAME_EN": "Fujian Sanmu Group Co.,Ltd.",
+          "FORMERNAME": "三木集团→*ST三木→G*ST三木→*ST三木→三木集团→ST三木",
+          "STR_CODEA": "000632",
+          "STR_NAMEA": "ST三木",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所风险警示板A股",
+          "EM2016": "综合-综合-综合",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "批发和零售业-批发业",
+          "PRESIDENT": "林向辉",
+          "LEGAL_PERSON": "林向辉",
+          "SECRETARY": "吴森阳",
+          "CHAIRMAN": "林向辉",
+          "SECPRESENT": "江信建",
+          "INDEDIRECTORS": "卢少辉,江洪,张钟林",
+          "ORG_TEL": "0591-38170632,0591-83341508",
+          "ORG_EMAIL": "zqsw@san-mu.com",
+          "ORG_FAX": "0591-38173315",
+          "ORG_WEB": "www.san-mu.com",
+          "ADDRESS": "福建省福州市台江区群众东路93号三木大厦17层",
+          "REG_ADDRESS": "福建省福州市马尾区开发区君竹路162号",
+          "PROVINCE": "福建",
+          "ADDRESS_POSTCODE": "350005",
+          "REG_CAPITAL": 46551.957,
+          "REG_NUM": "9135000015458140XD",
+          "EMP_NUM": 477,
+          "TATOLNUMBER": 9,
+          "LAW_FIRM": "福建天衡联合(福州)律师事务所",
+          "ACCOUNTFIRM_NAME": "华兴会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    福建三木集团股份有限公司成立于1984年10月,1996年11月公司股票在深圳证券交易所上市(股票代码:000632)。三木集团是福建省内推行现代企业制度的先行者,公司率先实现股份制改革,率先实现企业兼并重组,率先实现法人股协议转让、股票上市,率先组建企业集团,在现代企业管理与运营方面积累了丰富的经验。经过40年的发展,三木集团逐渐成为以房地产开发、商业旅游资产运营和进出口贸易为主营业务的综合类企业集团,地产业务涉及福建、上海、山东、湖南等多个省市,贸易合作伙伴遍及世界一百多个国家和地区,集团的外贸进出口总额连续多年名列福建省前茅。三木集团战略目标是:培养企业核心竞争力,提高专业化运营能力,成为海峡西岸经济区具有影响力的上市公司,成为值得信赖的企业长青树。",
+          "BUSINESS_SCOPE": "一般项目:以自有资金从事投资活动;土地整治服务;土地使用权租赁;土地调查评估服务;房地产评估;房地产经纪;房地产咨询;非居住房地产租赁;建筑材料销售;家用电器销售;电器辅件销售;家用电器制造;家用电器安装服务;家用电器零配件销售;金属材料制造;金属材料销售;化工产品销售(不含许可类化工产品);针纺织品及原料销售;针纺织品销售;金银制品销售;服装制造;货物进出口;技术进出口;进出口代理;石油制品销售(不含危险化学品)。(除依法须经批准的项目外,凭营业执照依法自主开展经营活动)许可项目:建设工程施工;房地产开发经营。(依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "FOUND_DATE": "1992-10-24 00:00:00",
+          "LISTING_DATE": "1996-11-21 00:00:00",
+          "AFTER_ISSUE_PE": 15.8,
+          "ONLINE_ISSUE_DATE": "1996-11-05 00:00:00",
+          "ISSUE_WAY": "其他发行方式",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 16200000,
+          "ISSUE_PRICE": 5,
+          "DEC_SUMISSUEFEE": 3845400,
+          "TOTAL_FUNDS": 81000000,
+          "NET_RAISE_FUNDS": 70104600,
+          "OPEN_PRICE": 16.08,
+          "CLOSE_PRICE": 18,
+          "TURNOVERRATE": 79.4204,
+          "HIGH_PRICE": 18.2,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": 5.302
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 32019,
+          "TOTAL_NUM_RATIO": -1.7943,
+          "AVG_FREE_SHARES": 14537,
+          "AVG_FREESHARES_RATIO": 1.827040194884,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.8,
+          "AVG_HOLD_AMT": 55243.1400980668,
+          "HOLD_RATIO_TOTAL": 27.60100956,
+          "FREEHOLD_RATIO_TOTAL": 27.60326065
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-08-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 32604,
+          "TOTAL_NUM_RATIO": -5.0138,
+          "AVG_FREE_SHARES": 14276,
+          "AVG_FREESHARES_RATIO": 5.278493436388,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.7,
+          "AVG_HOLD_AMT": 52824.2529198871,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-07-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 34325,
+          "TOTAL_NUM_RATIO": -1.625,
+          "AVG_FREE_SHARES": 13561,
+          "AVG_FREESHARES_RATIO": 1.651857246905,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.37,
+          "AVG_HOLD_AMT": 45700.5975883467,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 34892,
+          "TOTAL_NUM_RATIO": -3.7382,
+          "AVG_FREE_SHARES": 13340,
+          "AVG_FREESHARES_RATIO": 3.883411670297,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.05,
+          "AVG_HOLD_AMT": 40688.9515734266,
+          "HOLD_RATIO_TOTAL": 26.61125675,
+          "FREEHOLD_RATIO_TOTAL": 26.61342713
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-06-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 36247,
+          "TOTAL_NUM_RATIO": -1.0861,
+          "AVG_FREE_SHARES": 12841,
+          "AVG_FREESHARES_RATIO": 1.098021905261,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.33,
+          "AVG_HOLD_AMT": 42763.6424526168,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-06-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 36645,
+          "TOTAL_NUM_RATIO": -16.5547,
+          "AVG_FREE_SHARES": 12702,
+          "AVG_FREESHARES_RATIO": 19.838995770228,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.65,
+          "AVG_HOLD_AMT": 46363.9749461045,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-05-08 00:00:00",
+          "HOLDER_TOTAL_NUM": 43915,
+          "TOTAL_NUM_RATIO": -12.1524,
+          "AVG_FREE_SHARES": 10599,
+          "AVG_FREESHARES_RATIO": 13.833542069908,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.63,
+          "AVG_HOLD_AMT": 38476.5622174656,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-04-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 49990,
+          "TOTAL_NUM_RATIO": -6.0639,
+          "AVG_FREE_SHARES": 9311,
+          "AVG_FREESHARES_RATIO": 6.455291058212,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.9,
+          "AVG_HOLD_AMT": 36314.8282336467,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-04-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 53217,
+          "TOTAL_NUM_RATIO": -4.3324,
+          "AVG_FREE_SHARES": 8746,
+          "AVG_FREESHARES_RATIO": 4.528628069978,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 4.51,
+          "AVG_HOLD_AMT": 39448.3349880677,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-04-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 55627,
+          "TOTAL_NUM_RATIO": -2.6002,
+          "AVG_FREE_SHARES": 8367,
+          "AVG_FREESHARES_RATIO": 2.669566936919,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 4.35,
+          "AVG_HOLD_AMT": 36400.3988368957,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-03-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-02-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2025-02-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-12-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-08-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-08-09 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-08-02 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2021-12-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2020-02-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-07-02 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-06-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-06-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-05-31 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "HOLDER_NAME": "福州经济技术开发区财政局",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2025-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2024-12-31 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "福建三联投资有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 84086401,
+          "FREE_HOLDNUM_RATIO": 18.06438748946,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "福州开发区国有资产营运有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 15874200,
+          "FREE_HOLDNUM_RATIO": 3.410274390091,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "海南长禾科技发展有限责任公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4414699,
+          "FREE_HOLDNUM_RATIO": 0.948415349413,
+          "HOLD_NUM_CHANGE": "1305299",
+          "CHANGE_RATIO": 41.97912781
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "邵兰君",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3880000,
+          "FREE_HOLDNUM_RATIO": 0.833545289435,
+          "HOLD_NUM_CHANGE": "500000",
+          "CHANGE_RATIO": 14.79289941
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "齐建伟",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3830000,
+          "FREE_HOLDNUM_RATIO": 0.822803726427,
+          "HOLD_NUM_CHANGE": "-50000",
+          "CHANGE_RATIO": -1.28865979
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "海南恩昀泽科创投资有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3509101,
+          "FREE_HOLDNUM_RATIO": 0.753864589872,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "钟华良",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3441300,
+          "FREE_HOLDNUM_RATIO": 0.739298815601,
+          "HOLD_NUM_CHANGE": "870600",
+          "CHANGE_RATIO": 33.86626211
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "池广磊",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3200000,
+          "FREE_HOLDNUM_RATIO": 0.687460032524,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "杨杰",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3133800,
+          "FREE_HOLDNUM_RATIO": 0.673238203101,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "赵静明",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3118600,
+          "FREE_HOLDNUM_RATIO": 0.669972767946,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 128488101,
+          "LIMITED_SHARES": 37964,
+          "OTHER_UNLIMITED_SHARES": 336993505,
+          "HOLD_NUM_RATIO": 27.6,
+          "LIMITED_SHARES_RATIO": 0.01,
+          "UNLIMITED_SHARES_RATIO": 72.39
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "福建三联投资有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 84086401,
+          "HOLD_NUM_RATIO": 18.06,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "福州开发区国有资产营运有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 15874200,
+          "HOLD_NUM_RATIO": 3.41,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "海南长禾科技发展有限责任公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4414699,
+          "HOLD_NUM_RATIO": 0.95,
+          "HOLD_NUM_CHANGE": "1305299",
+          "CHANGE_RATIO": 41.97912781
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "邵兰君",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3880000,
+          "HOLD_NUM_RATIO": 0.83,
+          "HOLD_NUM_CHANGE": "500000",
+          "CHANGE_RATIO": 14.79289941
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "齐建伟",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3830000,
+          "HOLD_NUM_RATIO": 0.82,
+          "HOLD_NUM_CHANGE": "-50000",
+          "CHANGE_RATIO": -1.28865979
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "海南恩昀泽科创投资有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3509101,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "钟华良",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3441300,
+          "HOLD_NUM_RATIO": 0.74,
+          "HOLD_NUM_CHANGE": "870600",
+          "CHANGE_RATIO": 33.86626211
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "池广磊",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3200000,
+          "HOLD_NUM_RATIO": 0.69,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "杨杰",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3133800,
+          "HOLD_NUM_RATIO": 0.67,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "赵静明",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3118600,
+          "HOLD_NUM_RATIO": 0.67,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 107884401,
+          "TOTAL_SHARES_RATIO": 23.17694182,
+          "ALL_SHARES_RATIO": 23.17505169
+        },
+        {
+          "SECUCODE": "000632.SZ",
+          "SECURITY_CODE": "000632",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 107884401,
+          "TOTAL_SHARES_RATIO": 23.17694182,
+          "ALL_SHARES_RATIO": 23.17505169
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00",
+          "HOLDER_CODE": "320016",
+          "HOLDER_NAME": "诺安多策略混合A",
+          "TOTAL_SHARES": 3077000,
+          "HOLD_VALUE": 15385000,
+          "TOTALSHARES_RATIO": 0.66098188,
+          "FREESHARES_RATIO": 0.66103579,
+          "FREE_MARKET_CAP": 15385000,
+          "FREE_SHARES": 3077000,
+          "SECURITY_CODE": "000632",
+          "FUND_CODE": "320016",
+          "FUND_DERIVECODE": "320016.OF",
+          "NETVALUE_RATIO": 0.61
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00",
+          "HOLDER_CODE": "165531",
+          "HOLDER_NAME": "中信保诚多策略混合(LOF)A",
+          "TOTAL_SHARES": 1669900,
+          "HOLD_VALUE": 8349500,
+          "TOTALSHARES_RATIO": 0.35871746,
+          "FREESHARES_RATIO": 0.35874672,
+          "FREE_MARKET_CAP": 8349500,
+          "FREE_SHARES": 1669900,
+          "SECURITY_CODE": "000632",
+          "FUND_CODE": "165531",
+          "FUND_DERIVECODE": "165531.SZ",
+          "NETVALUE_RATIO": 0.77
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00",
+          "HOLDER_CODE": "009730",
+          "HOLDER_NAME": "中信保诚安鑫回报债券A",
+          "TOTAL_SHARES": 149200,
+          "HOLD_VALUE": 746000,
+          "TOTALSHARES_RATIO": 0.03205021,
+          "FREESHARES_RATIO": 0.03205282,
+          "FREE_MARKET_CAP": 746000,
+          "FREE_SHARES": 149200,
+          "SECURITY_CODE": "000632",
+          "FUND_CODE": "009730",
+          "FUND_DERIVECODE": "009730.OF",
+          "NETVALUE_RATIO": 0.03
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000632.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00",
+          "HOLDER_CODE": "023386",
+          "HOLDER_NAME": "国泰聚智量化选股混合发起A",
+          "TOTAL_SHARES": 17000,
+          "HOLD_VALUE": 85000,
+          "TOTALSHARES_RATIO": 0.00365183,
+          "FREESHARES_RATIO": 0.00365213,
+          "FREE_MARKET_CAP": 85000,
+          "FREE_SHARES": 17000,
+          "SECURITY_CODE": "000632",
+          "FUND_CODE": "023386",
+          "FUND_DERIVECODE": "023386.OF",
+          "NETVALUE_RATIO": 0.37
+        }
+      ]
+    }
+  },
+  "raw_hash": "a23f04ce500b7a23"
+}

@@ -16,12 +16,13 @@ rels = [
     "src/winforms/StockQuery.WinForms/DetailForm.Designer.cs",
     "src/winforms/StockQuery.WinForms/InfoSourceForm.cs",
     "src/winforms/StockQuery.WinForms/InfoSourceForm.Designer.cs",
+    "src/winforms/StockQuery.WinForms/CollectionForm.cs",
 ]
 data = {r: (root / r).read_text(encoding="utf-8") for r in rels}
 
 head = '''#!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""从基准内容重建 WinForms 项目（Framework 4.6）。
+"""从基准内容重建 WinForms 项目（Framework 4.6.2）。
 
 用法（项目根目录）：
     python tools/rebuild_winforms.py

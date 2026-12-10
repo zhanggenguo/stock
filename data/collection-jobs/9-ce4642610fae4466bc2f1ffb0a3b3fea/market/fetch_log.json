@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-01T16:39:06",
+  "total": 5223,
+  "ok": 5221,
+  "fail": 2,
+  "failures": [
+    {
+      "company_id": "SH688827",
+      "reason": "请求失败 https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.688827&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%: Remote end closed connection without response"
+    },
+    {
+      "company_id": "SZ001381",
+      "reason": "请求失败 https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.001381&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%: Remote end closed connection without response"
+    }
+  ]
+}

@@ -1,0 +1,950 @@
+{
+  "company_id": "SZ002104",
+  "code": "002104",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:24+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ002104",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ002104"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "SECURITY_NAME_ABBR": "恒宝股份",
+          "ORG_CODE": "10076412",
+          "ORG_NAME": "恒宝股份有限公司",
+          "ORG_NAME_EN": "HengBao Co.,Ltd.",
+          "FORMERNAME": null,
+          "STR_CODEA": "002104",
+          "STR_NAMEA": "恒宝股份",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "信息技术-通信设备-通信终端设备",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-计算机、通信和其他电子设备制造业",
+          "PRESIDENT": "钱京",
+          "LEGAL_PERSON": "钱京",
+          "SECRETARY": "王坚",
+          "CHAIRMAN": "钱京",
+          "SECPRESENT": null,
+          "INDEDIRECTORS": "王佩,丰旭惠,黄薇",
+          "ORG_TEL": "0511-86645666,0511-86644324",
+          "ORG_EMAIL": "ir@hengbao.com",
+          "ORG_FAX": "0511-86644324",
+          "ORG_WEB": "www.hengbao.com",
+          "ADDRESS": "江苏省丹阳市横塘工业区",
+          "REG_ADDRESS": "江苏省丹阳市横塘工业区",
+          "PROVINCE": "江苏",
+          "ADDRESS_POSTCODE": "212355",
+          "REG_CAPITAL": 70835.0154,
+          "REG_NUM": "91320000253710940L",
+          "EMP_NUM": 978,
+          "TATOLNUMBER": 10,
+          "LAW_FIRM": "上海市锦天城律师事务所",
+          "ACCOUNTFIRM_NAME": "中兴华会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    恒宝股份有限公司成立于1996年,2007年在深圳证券交易所主板上市(股票代码002104)。是中国金融科技、物联网、数字安全及数字化服务领域的领军企业,致力于为银行、通信、政府公共服务部门、防务、交通和先进制造等领域提供金融科技、物联网和数字安全及数字化服务整套解决方案,从安全设备到支付安全、身份与隐私保护、移动支付解决方案、云认证访问服务、智能设备远程管理、数字化服务、数据安全和区块链技术等,公司以雄厚的技术实力和多年在金融、物联网和数字安全领域独特的经验助力客户为数十亿用户设备提供服务。目前,公司的客户遍布海内外。一方面,在国内取得了国家十大部委等政府机关的信赖,并与100多家银行、三大通信运营商建立了稳健的合作;另一方面,为助力“一带一路”建设,与银联国际达成了多项战略合作,先后在柬埔寨、缅甸、澳大利亚等地区,首发恒宝银联卡,是银联海外新兴支付业务布局中,参与项目最多、合作最紧密的企业,也是国内入围银行智能卡及数据安全解决方案等服务提供商最全的企业之一。",
+          "BUSINESS_SCOPE": "智能卡、磁条卡、票证、票据、密码信封、智能标签、智能终端、商用密码产品及其相关系统软件、读写机具的研发、生产、销售及检测咨询等技术服务;计算机软硬件、网络设备、办公自动化设备、移动支付、物联网、网络信息安全产品的开发、生产、销售及系统集成和技术服务;半导体模块封装的生产、检测及技术咨询;自营和代理各类商品和技术的进出口,道路货物运输。(依法须经批准的项目,在相关部门批准后方可开展经营活动)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "FOUND_DATE": "1996-09-24 00:00:00",
+          "LISTING_DATE": "2007-01-10 00:00:00",
+          "AFTER_ISSUE_PE": 24.79,
+          "ONLINE_ISSUE_DATE": "2006-12-25 00:00:00",
+          "ISSUE_WAY": "网下询价配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 28800000,
+          "ISSUE_PRICE": 8.43,
+          "DEC_SUMISSUEFEE": 18987100,
+          "TOTAL_FUNDS": 242784000,
+          "NET_RAISE_FUNDS": 223796900,
+          "OPEN_PRICE": 14.8,
+          "CLOSE_PRICE": 13.8,
+          "TURNOVERRATE": 53.8024,
+          "HIGH_PRICE": 14.95,
+          "OFFLINE_VAP_RATIO": 2.11936,
+          "ONLINE_ISSUE_LWR": 0.67754483
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 150530,
+          "TOTAL_NUM_RATIO": 10.0116,
+          "AVG_FREE_SHARES": 4036,
+          "AVG_FREESHARES_RATIO": -9.100511525942,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 10.12,
+          "AVG_HOLD_AMT": 40849.8708398326,
+          "HOLD_RATIO_TOTAL": 23.85232516,
+          "FREEHOLD_RATIO_TOTAL": 11.24004954
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 136831,
+          "TOTAL_NUM_RATIO": -18.2357,
+          "AVG_FREE_SHARES": 4440,
+          "AVG_FREESHARES_RATIO": 23.91790652591,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 10.2772351293,
+          "AVG_HOLD_AMT": 45637.834449754,
+          "HOLD_RATIO_TOTAL": 24.38062066,
+          "FREEHOLD_RATIO_TOTAL": 11.85592325
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 167348,
+          "TOTAL_NUM_RATIO": -24.9934,
+          "AVG_FREE_SHARES": 3583,
+          "AVG_FREESHARES_RATIO": 33.324026865461,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 15.3610274823,
+          "AVG_HOLD_AMT": 55047.1620950402,
+          "HOLD_RATIO_TOTAL": 23.59358801,
+          "FREEHOLD_RATIO_TOTAL": 11.08288038
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 223111,
+          "TOTAL_NUM_RATIO": -3.1918,
+          "AVG_FREE_SHARES": 2687,
+          "AVG_FREESHARES_RATIO": 3.296251907955,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 21.5413240683,
+          "AVG_HOLD_AMT": 57900.0101634139,
+          "HOLD_RATIO_TOTAL": 25.0261648,
+          "FREEHOLD_RATIO_TOTAL": 11.56033896
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 230467,
+          "TOTAL_NUM_RATIO": -1.617,
+          "AVG_FREE_SHARES": 2602,
+          "AVG_FREESHARES_RATIO": 1.64616170646,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 21.3020867811,
+          "AVG_HOLD_AMT": 55429.8663904165,
+          "HOLD_RATIO_TOTAL": 22.51890282,
+          "FREEHOLD_RATIO_TOTAL": 8.59861174
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 234255,
+          "TOTAL_NUM_RATIO": 221.0732,
+          "AVG_FREE_SHARES": 2559,
+          "AVG_FREESHARES_RATIO": -68.835657850226,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 19.8467266173,
+          "AVG_HOLD_AMT": 50806.5360280437,
+          "HOLD_RATIO_TOTAL": 25.46658852,
+          "FREEHOLD_RATIO_TOTAL": 12.0799624
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 72960,
+          "TOTAL_NUM_RATIO": 1.5406,
+          "AVG_FREE_SHARES": 8214,
+          "AVG_FREESHARES_RATIO": -1.358803460353,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.6786186852,
+          "AVG_HOLD_AMT": 54860.4521716316,
+          "HOLD_RATIO_TOTAL": 28.58251558,
+          "FREEHOLD_RATIO_TOTAL": 15.75247584
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 71853,
+          "TOTAL_NUM_RATIO": -14.1992,
+          "AVG_FREE_SHARES": 8327,
+          "AVG_FREESHARES_RATIO": 17.143341927829,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.6984365448,
+          "AVG_HOLD_AMT": 55781.199702681,
+          "HOLD_RATIO_TOTAL": 30.14210623,
+          "FREEHOLD_RATIO_TOTAL": 17.57337016
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 83744,
+          "TOTAL_NUM_RATIO": 0.0311,
+          "AVG_FREE_SHARES": 7108,
+          "AVG_FREESHARES_RATIO": -0.031047000382,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.7182544044,
+          "AVG_HOLD_AMT": 47758.7816065245,
+          "HOLD_RATIO_TOTAL": 25.14605178,
+          "FREEHOLD_RATIO_TOTAL": 11.59951029
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 83718,
+          "TOTAL_NUM_RATIO": -3.338,
+          "AVG_FREE_SHARES": 7111,
+          "AVG_FREESHARES_RATIO": 3.448090129028,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 5.099847192,
+          "AVG_HOLD_AMT": 36265.0944628038,
+          "HOLD_RATIO_TOTAL": 24.09871056,
+          "FREEHOLD_RATIO_TOTAL": 10.3611802
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-04-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-04-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-13 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-04 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-06-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-05-30 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-05-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-04-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2018-06-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2018-06-20 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "HOLDER_NAME": "钱京",
+          "HOLD_RATIO": 17.95
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "钱京",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 26478170,
+          "FREE_HOLDNUM_RATIO": 4.357673919997,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "中国工商银行股份有限公司-国泰中证全指通信设备交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13597630,
+          "FREE_HOLDNUM_RATIO": 2.237844897316,
+          "HOLD_NUM_CHANGE": "252946",
+          "CHANGE_RATIO": 1.89548138
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国建设银行股份有限公司-华宝中证金融科技主题交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 9178102,
+          "FREE_HOLDNUM_RATIO": 1.510496220867,
+          "HOLD_NUM_CHANGE": "492047",
+          "CHANGE_RATIO": 5.66479259
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7248910,
+          "FREE_HOLDNUM_RATIO": 1.192997327814,
+          "HOLD_NUM_CHANGE": "-4222829",
+          "CHANGE_RATIO": -36.8107137
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "高盛公司有限责任公司",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2888451,
+          "FREE_HOLDNUM_RATIO": 0.47536999694,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "华泰证券股份有限公司-富国中证通信设备主题交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1936844,
+          "FREE_HOLDNUM_RATIO": 0.31875822936,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "石建洪",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1844908,
+          "FREE_HOLDNUM_RATIO": 0.303627761148,
+          "HOLD_NUM_CHANGE": "-8700",
+          "CHANGE_RATIO": -0.4693549
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中国建设银行股份有限公司-博时中证金融科技主题交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1711000,
+          "FREE_HOLDNUM_RATIO": 0.28158970492,
+          "HOLD_NUM_CHANGE": "27500",
+          "CHANGE_RATIO": 1.63350163
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "刘东杰",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1706600,
+          "FREE_HOLDNUM_RATIO": 0.280865570085,
+          "HOLD_NUM_CHANGE": "-4600",
+          "CHANGE_RATIO": -0.2688172
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "招商银行股份有限公司-南方中证1000交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1706359,
+          "FREE_HOLDNUM_RATIO": 0.280825907246,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 68296974,
+          "LIMITED_SHARES": 100728508,
+          "OTHER_UNLIMITED_SHARES": 539324672,
+          "HOLD_NUM_RATIO": 9.64,
+          "LIMITED_SHARES_RATIO": 14.22,
+          "UNLIMITED_SHARES_RATIO": 76.14
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "钱京",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 127139178,
+          "HOLD_NUM_RATIO": 17.95,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "中国工商银行股份有限公司-国泰中证全指通信设备交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13597630,
+          "HOLD_NUM_RATIO": 1.92,
+          "HOLD_NUM_CHANGE": "252946",
+          "CHANGE_RATIO": 1.89548138
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国建设银行股份有限公司-华宝中证金融科技主题交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 9178102,
+          "HOLD_NUM_RATIO": 1.3,
+          "HOLD_NUM_CHANGE": "492047",
+          "CHANGE_RATIO": 5.66479259
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7248910,
+          "HOLD_NUM_RATIO": 1.02,
+          "HOLD_NUM_CHANGE": "-4222829",
+          "CHANGE_RATIO": -36.8107137
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "高盛公司有限责任公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2888451,
+          "HOLD_NUM_RATIO": 0.41,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "华泰证券股份有限公司-富国中证通信设备主题交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1936844,
+          "HOLD_NUM_RATIO": 0.27,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "石建洪",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1844908,
+          "HOLD_NUM_RATIO": 0.26,
+          "HOLD_NUM_CHANGE": "-8700",
+          "CHANGE_RATIO": -0.4693549
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中国建设银行股份有限公司-博时中证金融科技主题交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1711000,
+          "HOLD_NUM_RATIO": 0.24,
+          "HOLD_NUM_CHANGE": "27500",
+          "CHANGE_RATIO": 1.63350163
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "刘东杰",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1706600,
+          "HOLD_NUM_RATIO": 0.24,
+          "HOLD_NUM_CHANGE": "-4600",
+          "CHANGE_RATIO": -0.2688172
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "招商银行股份有限公司-南方中证1000交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1706359,
+          "HOLD_NUM_RATIO": 0.24,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 7,
+          "TOTAL_FREE_SHARES": 38267296,
+          "TOTAL_SHARES_RATIO": 6.29788229,
+          "ALL_SHARES_RATIO": 5.40231351
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 28129935,
+          "TOTAL_SHARES_RATIO": 4.62951496,
+          "ALL_SHARES_RATIO": 3.97119065
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 2888451,
+          "TOTAL_SHARES_RATIO": 0.47537,
+          "ALL_SHARES_RATIO": 0.40777163
+        },
+        {
+          "SECUCODE": "002104.SZ",
+          "SECURITY_CODE": "002104",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 7248910,
+          "TOTAL_SHARES_RATIO": 1.19299733,
+          "ALL_SHARES_RATIO": 1.02335123
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "515880",
+          "HOLDER_NAME": "国泰中证全指通信设备ETF",
+          "TOTAL_SHARES": 13597630,
+          "HOLD_VALUE": 137608015.6,
+          "TOTALSHARES_RATIO": 1.91961983,
+          "FREESHARES_RATIO": 2.2378449,
+          "FREE_MARKET_CAP": 137608015.6,
+          "FREE_SHARES": 13597630,
+          "SECURITY_CODE": "002104",
+          "FUND_CODE": "515880",
+          "FUND_DERIVECODE": "515880.SH",
+          "NETVALUE_RATIO": 0.33
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159851",
+          "HOLDER_NAME": "华宝中证金融科技主题ETF",
+          "TOTAL_SHARES": 9178102,
+          "HOLD_VALUE": 92882392.24,
+          "TOTALSHARES_RATIO": 1.29570128,
+          "FREESHARES_RATIO": 1.51049622,
+          "FREE_MARKET_CAP": 92882392.24,
+          "FREE_SHARES": 9178102,
+          "SECURITY_CODE": "002104",
+          "FUND_CODE": "159851",
+          "FUND_DERIVECODE": "159851.SZ",
+          "NETVALUE_RATIO": 1.52
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159583",
+          "HOLDER_NAME": "富国中证通信设备主题ETF",
+          "TOTAL_SHARES": 1936844,
+          "HOLD_VALUE": 19600861.28,
+          "TOTALSHARES_RATIO": 0.27343031,
+          "FREESHARES_RATIO": 0.31875823,
+          "FREE_MARKET_CAP": 19600861.28,
+          "FREE_SHARES": 1936844,
+          "SECURITY_CODE": "002104",
+          "FUND_CODE": "159583",
+          "FUND_DERIVECODE": "159583.SZ",
+          "NETVALUE_RATIO": 0.42
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516860",
+          "HOLDER_NAME": "博时金融科技ETF",
+          "TOTAL_SHARES": 1711000,
+          "HOLD_VALUE": 17315320,
+          "TOTALSHARES_RATIO": 0.24154721,
+          "FREESHARES_RATIO": 0.2815897,
+          "FREE_MARKET_CAP": 17315320,
+          "FREE_SHARES": 1711000,
+          "SECURITY_CODE": "002104",
+          "FUND_CODE": "516860",
+          "FUND_DERIVECODE": "516860.SH",
+          "NETVALUE_RATIO": 1.46
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002104.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "512100",
+          "HOLDER_NAME": "南方中证1000ETF",
+          "TOTAL_SHARES": 1706359,
+          "HOLD_VALUE": 17268353.08,
+          "TOTALSHARES_RATIO": 0.24089202,
+          "FREESHARES_RATIO": 0.28082591,
+          "FREE_MARKET_CAP": 17268353.08,
+          "FREE_SHARES": 1706359,
+          "SECURITY_CODE": "002104",
+          "FUND_CODE": "512100",
+          "FUND_DERIVECODE": "512100.SH",
+          "NETVALUE_RATIO": 0.08
+        }
+      ]
+    }
+  },
+  "raw_hash": "5c7e813f1406a8b6"
+}

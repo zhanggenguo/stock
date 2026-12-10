@@ -1,0 +1,940 @@
+{
+  "company_id": "SH600221",
+  "code": "600221",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:05:14+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH600221",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH600221"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "SECURITY_NAME_ABBR": "海航控股",
+          "ORG_CODE": "10002430",
+          "ORG_NAME": "海南航空控股股份有限公司",
+          "ORG_NAME_EN": "Hainan Airlines Holding Co.,Ltd.",
+          "FORMERNAME": "海南航空→G海航→海南航空→海航控股→*ST海航→ST海航",
+          "STR_CODEA": "600221",
+          "STR_NAMEA": "海航控股",
+          "STR_CODEB": "900945",
+          "STR_NAMEB": "海控B股",
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所主板A股",
+          "EM2016": "交通运输-航空机场-航空",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "交通运输、仓储和邮政业-航空运输业",
+          "PRESIDENT": "祝涛",
+          "LEGAL_PERSON": "王科",
+          "SECRETARY": "葛兴峰",
+          "CHAIRMAN": "王科",
+          "SECPRESENT": "张京鹏",
+          "INDEDIRECTORS": "张晓辉,吴成昌,戴新民",
+          "ORG_TEL": "0898-65801619",
+          "ORG_EMAIL": "presidentmailbox@hnair.com",
+          "ORG_FAX": "0898-65802996",
+          "ORG_WEB": "www.hnair.com",
+          "ADDRESS": "海南省海口市国兴大道7号海航大厦,海南省海口市美兰区美兰机场路9号海南航空海口美兰基地",
+          "REG_ADDRESS": "海南省海口市美兰区美兰机场路9号海南航空海口美兰基地21号楼综合办公楼",
+          "PROVINCE": "海南",
+          "ADDRESS_POSTCODE": "570203,571126",
+          "REG_CAPITAL": 4321563.2535,
+          "REG_NUM": "914600006200251612",
+          "EMP_NUM": 35527,
+          "TATOLNUMBER": 15,
+          "LAW_FIRM": "上海市锦天城(深圳)律师事务所",
+          "ACCOUNTFIRM_NAME": "天职国际会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    海南航空控股股份有限公司(以下简称“新海航海南航空”)于1993年1月成立,起步于中国最大的经济特区和自由贸易港——海南省,致力于为旅客提供全方位无缝隙的航空服务,打造安全舒适的旅行体验。 公司积极响应国家倡议,融入“一带一路”建设,专注打造国际国内高效互动的、品质型、规模化的卓越型世界级航空网络。积极落实加快建设交通强国战略目标,在海口、北京、广州、深圳等23个城市建立航空营运基地/分公司。  1993年至今,新海航海南航空安全运营33年,一直保持良好的运行记录。2024年2月,公司实现连续安全飞行1,000万小时,被中国民用航空局授予“飞行安全钻石一星奖”。  作为中国内地第一家也是唯一一家SKYTRAX五星航空公司,新海航海南航空自2011年起以高品质的服务及优质的产品连续第十四次获得“SKYTRAX五星航空”荣誉称号,并在“SKYTRAX全球最佳航空公司”排名中位列第十,同时揽获“中国最佳航空公司(Best Air lines in China)、中国最佳航空员工服务(BestAirlinesStaffServiceinChina)以及全球最佳商务舱舒适用品(Best Business Class Comfort Amenities)”多项全球或区域第一殊荣。这是对新海航海南航空杰出服务的最高水平认可,也代表了广大旅客对公司优质服务品质的褒奖。  不期而遇,相伴相惜。",
+          "BUSINESS_SCOPE": "国际、国内(含港澳)航空客货邮运输业务;与航空运输相关的服务业务;航空旅游;机上供应品;航空器材;航空地面设备及零配件的生产;候机楼服务和经营;保险兼业代理服务(限人身意外险)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "FOUND_DATE": "1995-12-29 00:00:00",
+          "LISTING_DATE": "1999-11-25 00:00:00",
+          "AFTER_ISSUE_PE": null,
+          "ONLINE_ISSUE_DATE": "1999-10-11 00:00:00",
+          "ISSUE_WAY": "网上定价发行,定向配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 205000000,
+          "ISSUE_PRICE": 4.6,
+          "DEC_SUMISSUEFEE": null,
+          "TOTAL_FUNDS": 943000000,
+          "NET_RAISE_FUNDS": 921572710,
+          "OPEN_PRICE": 6.3,
+          "CLOSE_PRICE": 6,
+          "TURNOVERRATE": 45.382,
+          "HIGH_PRICE": 6.39,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": 0.5669
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 527991,
+          "TOTAL_NUM_RATIO": 0.5349,
+          "AVG_FREE_SHARES": 81847,
+          "AVG_FREESHARES_RATIO": -0.532016644223,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.22,
+          "AVG_HOLD_AMT": 99854.4536340582,
+          "HOLD_RATIO_TOTAL": 51.28905144,
+          "FREEHOLD_RATIO_TOTAL": 51.28984805
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 525182,
+          "TOTAL_NUM_RATIO": -5.2789,
+          "AVG_FREE_SHARES": 82285,
+          "AVG_FREESHARES_RATIO": 5.573115605638,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.35,
+          "AVG_HOLD_AMT": 111085.676588783,
+          "HOLD_RATIO_TOTAL": 51.28905144,
+          "FREEHOLD_RATIO_TOTAL": 51.28984805
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 554451,
+          "TOTAL_NUM_RATIO": -7.1621,
+          "AVG_FREE_SHARES": 77941,
+          "AVG_FREESHARES_RATIO": 7.714658283599,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.45,
+          "AVG_HOLD_AMT": 113015.746992521,
+          "HOLD_RATIO_TOTAL": 51.45987653,
+          "FREEHOLD_RATIO_TOTAL": 51.46067578
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 597225,
+          "TOTAL_NUM_RATIO": 6.7176,
+          "AVG_FREE_SHARES": 72359,
+          "AVG_FREESHARES_RATIO": 21.817353574952,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.81,
+          "AVG_HOLD_AMT": 130970.87365122,
+          "HOLD_RATIO_TOTAL": 52.06874151,
+          "FREEHOLD_RATIO_TOTAL": 52.06955022
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 559631,
+          "TOTAL_NUM_RATIO": -4.0854,
+          "AVG_FREE_SHARES": 59400,
+          "AVG_FREESHARES_RATIO": 4.259413792302,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.62,
+          "AVG_HOLD_AMT": 96228.1205901031,
+          "HOLD_RATIO_TOTAL": 52.84818982,
+          "FREEHOLD_RATIO_TOTAL": 38.70342822
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 583468,
+          "TOTAL_NUM_RATIO": -5.7107,
+          "AVG_FREE_SHARES": 56973,
+          "AVG_FREESHARES_RATIO": 6.056544660547,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.34,
+          "AVG_HOLD_AMT": 76344.2809163827,
+          "HOLD_RATIO_TOTAL": 52.74753262,
+          "FREEHOLD_RATIO_TOTAL": 38.57257122
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 618806,
+          "TOTAL_NUM_RATIO": -14.5266,
+          "AVG_FREE_SHARES": 53719,
+          "AVG_FREESHARES_RATIO": 16.995471924965,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.4,
+          "AVG_HOLD_AMT": 75207.6939803428,
+          "HOLD_RATIO_TOTAL": 52.76375486,
+          "FREEHOLD_RATIO_TOTAL": 38.59366055
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 723975,
+          "TOTAL_NUM_RATIO": 85.3732,
+          "AVG_FREE_SHARES": 45916,
+          "AVG_FREESHARES_RATIO": -46.054767084499,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.7,
+          "AVG_HOLD_AMT": 78057.4041901999,
+          "HOLD_RATIO_TOTAL": 52.74753262,
+          "FREEHOLD_RATIO_TOTAL": 38.57257122
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 390550,
+          "TOTAL_NUM_RATIO": 1.1599,
+          "AVG_FREE_SHARES": 85116,
+          "AVG_FREESHARES_RATIO": -1.146588144924,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.29,
+          "AVG_HOLD_AMT": 109799.868761541,
+          "HOLD_RATIO_TOTAL": 54.03691979,
+          "FREEHOLD_RATIO_TOTAL": 40.24880839
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 386072,
+          "TOTAL_NUM_RATIO": -0.3886,
+          "AVG_FREE_SHARES": 86103,
+          "AVG_FREESHARES_RATIO": 0.390082678879,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 1.02,
+          "AVG_HOLD_AMT": 87825.4976252098,
+          "HOLD_RATIO_TOTAL": 53.88056843,
+          "FREEHOLD_RATIO_TOTAL": 40.04554751
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2022-12-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2022-12-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2022-09-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2021-12-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-12-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-06-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-05-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2020-03-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-12-25 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-12-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-10-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-09-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2019-01-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2018-01-09 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "HOLDER_NAME": "方威",
+          "HOLD_RATIO": 0.23
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "海南瀚巍投资有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 10546866453,
+          "FREE_HOLDNUM_RATIO": 24.405590395514,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "海南方大航空发展有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4200000000,
+          "FREE_HOLDNUM_RATIO": 9.718856317935,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "大新华航空有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3305200000,
+          "FREE_HOLDNUM_RATIO": 7.648277119533,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "海南航空控股股份有限公司破产企业财产处置专用账户",
+          "HOLDER_TYPE": "证券账户",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 826088765,
+          "FREE_HOLDNUM_RATIO": 1.911580479261,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "海南幸运国旅包机有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 662000000,
+          "FREE_HOLDNUM_RATIO": 1.531876876779,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "海航集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 593941394,
+          "FREE_HOLDNUM_RATIO": 1.374388349895,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中银金融资产投资有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 531349764,
+          "FREE_HOLDNUM_RATIO": 1.229550478782,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "海口海航商务服务有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 517671098,
+          "FREE_HOLDNUM_RATIO": 1.19789786224,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "中国进出口银行海南省分行",
+          "HOLDER_TYPE": "金融",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 514150867,
+          "FREE_HOLDNUM_RATIO": 1.189752000504,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "北京农村商业银行股份有限公司",
+          "HOLDER_TYPE": "金融",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 467619661,
+          "FREE_HOLDNUM_RATIO": 1.082078165881,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 22164888002,
+          "LIMITED_SHARES": 671200,
+          "OTHER_UNLIMITED_SHARES": 21050073333,
+          "HOLD_NUM_RATIO": 51.29,
+          "LIMITED_SHARES_RATIO": 0,
+          "UNLIMITED_SHARES_RATIO": 48.71
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "海南瀚巍投资有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 10546866453,
+          "HOLD_NUM_RATIO": 24.41,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "海南方大航空发展有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4200000000,
+          "HOLD_NUM_RATIO": 9.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "大新华航空有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3305200000,
+          "HOLD_NUM_RATIO": 7.65,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "海南航空控股股份有限公司破产企业财产处置专用账户",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 826088765,
+          "HOLD_NUM_RATIO": 1.91,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "海南幸运国旅包机有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 662000000,
+          "HOLD_NUM_RATIO": 1.53,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "海航集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 593941394,
+          "HOLD_NUM_RATIO": 1.37,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中银金融资产投资有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 531349764,
+          "HOLD_NUM_RATIO": 1.23,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "海口海航商务服务有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 517671098,
+          "HOLD_NUM_RATIO": 1.2,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "中国进出口银行海南省分行",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 514150867,
+          "HOLD_NUM_RATIO": 1.19,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "北京农村商业银行股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 467619661,
+          "HOLD_NUM_RATIO": 1.08,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 15,
+          "TOTAL_FREE_SHARES": 22342490328,
+          "TOTAL_SHARES_RATIO": 52.14662576,
+          "ALL_SHARES_RATIO": 51.70001921
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 177602326,
+          "TOTAL_SHARES_RATIO": 0.4145179,
+          "ALL_SHARES_RATIO": 0.41096778
+        },
+        {
+          "SECUCODE": "600221.SH",
+          "SECURITY_CODE": "600221",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 10,
+          "TOTAL_FREE_SHARES": 22164888002,
+          "TOTAL_SHARES_RATIO": 51.73210786,
+          "ALL_SHARES_RATIO": 51.28905143
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159766",
+          "HOLDER_NAME": "富国中证旅游主题ETF",
+          "TOTAL_SHARES": 142371300,
+          "HOLD_VALUE": 173692986,
+          "TOTALSHARES_RATIO": 0.32944398,
+          "FREESHARES_RATIO": 0.33228986,
+          "FREE_MARKET_CAP": 173692986,
+          "FREE_SHARES": 142371300,
+          "SECURITY_CODE": "600221",
+          "FUND_CODE": "159766",
+          "FUND_DERIVECODE": "159766.SZ",
+          "NETVALUE_RATIO": 5.86
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "562510",
+          "HOLDER_NAME": "华夏中证旅游主题ETF",
+          "TOTAL_SHARES": 30165126,
+          "HOLD_VALUE": 36801453.72,
+          "TOTALSHARES_RATIO": 0.06980142,
+          "FREESHARES_RATIO": 0.0704044,
+          "FREE_MARKET_CAP": 36801453.72,
+          "FREE_SHARES": 30165126,
+          "SECURITY_CODE": "600221",
+          "FUND_CODE": "562510",
+          "FUND_DERIVECODE": "562510.SH",
+          "NETVALUE_RATIO": 5.82
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159662",
+          "HOLDER_NAME": "南方国证交通运输行业ETF",
+          "TOTAL_SHARES": 2116100,
+          "HOLD_VALUE": 2581642,
+          "TOTALSHARES_RATIO": 0.00489661,
+          "FREESHARES_RATIO": 0.00493891,
+          "FREE_MARKET_CAP": 2581642,
+          "FREE_SHARES": 2116100,
+          "SECURITY_CODE": "600221",
+          "FUND_CODE": "159662",
+          "FUND_DERIVECODE": "159662.SZ",
+          "NETVALUE_RATIO": 3.23
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159666",
+          "HOLDER_NAME": "华夏中证全指运输ETF",
+          "TOTAL_SHARES": 1849200,
+          "HOLD_VALUE": 2256024,
+          "TOTALSHARES_RATIO": 0.00427901,
+          "FREESHARES_RATIO": 0.00431597,
+          "FREE_MARKET_CAP": 2256024,
+          "FREE_SHARES": 1849200,
+          "SECURITY_CODE": "600221",
+          "FUND_CODE": "159666",
+          "FUND_DERIVECODE": "159666.SZ",
+          "NETVALUE_RATIO": 2.73
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600221.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "561320",
+          "HOLDER_NAME": "国泰中证内地运输主题ETF",
+          "TOTAL_SHARES": 1100600,
+          "HOLD_VALUE": 1342732,
+          "TOTALSHARES_RATIO": 0.00254676,
+          "FREESHARES_RATIO": 0.00256876,
+          "FREE_MARKET_CAP": 1342732,
+          "FREE_SHARES": 1100600,
+          "SECURITY_CODE": "600221",
+          "FUND_CODE": "561320",
+          "FUND_DERIVECODE": "561320.SH",
+          "NETVALUE_RATIO": 3.55
+        }
+      ]
+    }
+  },
+  "raw_hash": "92f1180065de86ca"
+}

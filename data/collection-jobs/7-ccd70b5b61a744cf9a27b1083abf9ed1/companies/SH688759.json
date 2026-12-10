@@ -1,0 +1,735 @@
+{
+  "company_id": "SH688759",
+  "code": "688759",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:08:24+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688759",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH688759"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "SECURITY_NAME_ABBR": "必贝特",
+          "ORG_CODE": "10000296863",
+          "ORG_NAME": "广州必贝特医药股份有限公司",
+          "ORG_NAME_EN": "BeBetter Med Inc.",
+          "FORMERNAME": null,
+          "STR_CODEA": "688759",
+          "STR_NAMEA": "必贝特",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所科创板A股",
+          "EM2016": "医药生物-生物医药-生物医药",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "制造业-医药制造业",
+          "PRESIDENT": "钱长庚",
+          "LEGAL_PERSON": "钱长庚",
+          "SECRETARY": "张天翼",
+          "CHAIRMAN": "钱长庚",
+          "SECPRESENT": "邹静",
+          "INDEDIRECTORS": "刘桂良,田勇泉,李培育(Li Peiyu)",
+          "ORG_TEL": "020-32038086",
+          "ORG_EMAIL": "ir@bebettermed.com",
+          "ORG_FAX": "020-32038086",
+          "ORG_WEB": "www.bebettermed.cn",
+          "ADDRESS": "广州市高新技术产业开发区科学城崖鹰石路25号A-3栋第七层、第八层",
+          "REG_ADDRESS": "广州市高新技术产业开发区科学城崖鹰石路25号A-3栋第八层802房",
+          "PROVINCE": "广东",
+          "ADDRESS_POSTCODE": "510663",
+          "REG_CAPITAL": 45003.6657,
+          "REG_NUM": "91440101589519277H",
+          "EMP_NUM": 160,
+          "TATOLNUMBER": 13,
+          "LAW_FIRM": "湖南启元律师事务所",
+          "ACCOUNTFIRM_NAME": "中审众环会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    广州必贝特医药股份有限公司成立于2012年,是一家在科创板上市的生物医药企业(股票代码:688759)。公司专注于开创性研究与差异化技术路径,聚焦于小分子药物及寡核苷酸偶联物的开发,致力于持续研发全球首创(First-in-Class)药物,满足尚未被满足的临床需求。",
+          "BUSINESS_SCOPE": "生物技术开发服务;药品研发;技术进出口;化学工程研究服务;货物进出口(专营专控商品除外);生物技术推广服务;生物技术咨询、交流服务;生物技术转让服务。",
+          "EXPAND_NAME_ABBR": "必贝特"
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "FOUND_DATE": "2012-01-19 00:00:00",
+          "LISTING_DATE": "2025-10-28 00:00:00",
+          "AFTER_ISSUE_PE": null,
+          "ONLINE_ISSUE_DATE": "2025-10-17 00:00:00",
+          "ISSUE_WAY": "战略配售,网下询价配售,网上定价发行,市值申购,保荐机构参与配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 90000000,
+          "ISSUE_PRICE": 17.78,
+          "DEC_SUMISSUEFEE": 109056900,
+          "TOTAL_FUNDS": 1600200000,
+          "NET_RAISE_FUNDS": 1491143100,
+          "OPEN_PRICE": 48.9,
+          "CLOSE_PRICE": 31.01,
+          "TURNOVERRATE": 73.2519,
+          "HIGH_PRICE": 48.91,
+          "OFFLINE_VAP_RATIO": 0.03206403,
+          "ONLINE_ISSUE_LWR": 0.04772481
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-11-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 12810,
+          "TOTAL_NUM_RATIO": -0.187,
+          "AVG_FREE_SHARES": 18694,
+          "AVG_FREESHARES_RATIO": 0.187353629977,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 13.55,
+          "AVG_HOLD_AMT": 253312.646596409,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-11-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 12834,
+          "TOTAL_NUM_RATIO": -1.8882,
+          "AVG_FREE_SHARES": 18659,
+          "AVG_FREESHARES_RATIO": 1.924575346735,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 16.27,
+          "AVG_HOLD_AMT": 303593.329395356,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 13081,
+          "TOTAL_NUM_RATIO": 11.9374,
+          "AVG_FREE_SHARES": 18307,
+          "AVG_FREESHARES_RATIO": 197.138650654044,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 15.15,
+          "AVG_HOLD_AMT": 277356.529294396,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-10-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 11686,
+          "TOTAL_NUM_RATIO": -1.8478,
+          "AVG_FREE_SHARES": 6161,
+          "AVG_FREESHARES_RATIO": 1.88259455759,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 18.24,
+          "AVG_HOLD_AMT": 112380.626390553,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-10-09 00:00:00",
+          "HOLDER_TOTAL_NUM": 11906,
+          "TOTAL_NUM_RATIO": 1.6477,
+          "AVG_FREE_SHARES": 6047,
+          "AVG_FREESHARES_RATIO": -1.621031412733,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 20.05,
+          "AVG_HOLD_AMT": 121249.790021838,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 11713,
+          "TOTAL_NUM_RATIO": 4.7674,
+          "AVG_FREE_SHARES": 6147,
+          "AVG_FREESHARES_RATIO": -4.550499445061,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 21.69,
+          "AVG_HOLD_AMT": 133328.779988047,
+          "HOLD_RATIO_TOTAL": 54.82158446,
+          "FREEHOLD_RATIO_TOTAL": 15.17819444
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 11180,
+          "TOTAL_NUM_RATIO": 0.6029,
+          "AVG_FREE_SHARES": 6440,
+          "AVG_FREESHARES_RATIO": -0.599284436494,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 22.45,
+          "AVG_HOLD_AMT": 144579.606440072,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 11113,
+          "TOTAL_NUM_RATIO": 3.8307,
+          "AVG_FREE_SHARES": 6478,
+          "AVG_FREESHARES_RATIO": -3.689372806623,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 21.13,
+          "AVG_HOLD_AMT": 136899.127148385,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-08-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 10703,
+          "TOTAL_NUM_RATIO": 0.1497,
+          "AVG_FREE_SHARES": 6727,
+          "AVG_FREESHARES_RATIO": -0.149490796973,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 24.7,
+          "AVG_HOLD_AMT": 166159.02083528,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-08-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 10687,
+          "TOTAL_NUM_RATIO": -2.9072,
+          "AVG_FREE_SHARES": 6737,
+          "AVG_FREESHARES_RATIO": 2.994292130626,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 27.18,
+          "AVG_HOLD_AMT": 183115.935248433,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2025-10-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2025-10-09 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2025-08-04 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2023-06-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2023-01-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "END_DATE": "2022-06-29 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "HOLDER_NAME": "钱长庚",
+          "HOLD_RATIO": 12.23
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        }
+      ],
+      "xsjj": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "LIFT_DATE": "2027-10-28 00:00:00",
+          "LIFT_NUM": 3374578,
+          "LIFT_TYPE": "首发战略配售股份",
+          "TOTAL_SHARES_RATIO": 0.75,
+          "UNLIMITED_A_SHARES_RATIO": 1.41
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "LIFT_DATE": "2028-10-30 00:00:00",
+          "LIFT_NUM": 207183481,
+          "LIFT_TYPE": "首发原股东限售股份",
+          "TOTAL_SHARES_RATIO": 46.04,
+          "UNLIMITED_A_SHARES_RATIO": 86.51
+        }
+      ],
+      "sdltgd": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中国工商银行股份有限公司-博时天颐债券型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2279017,
+          "FREE_HOLDNUM_RATIO": 3.165301388889,
+          "HOLD_NUM_CHANGE": "1518099",
+          "CHANGE_RATIO": 199.50888269
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "贾根群",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2057596,
+          "FREE_HOLDNUM_RATIO": 2.857772222222,
+          "HOLD_NUM_CHANGE": "770972",
+          "CHANGE_RATIO": 59.92209068
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "陈曦",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1300411,
+          "FREE_HOLDNUM_RATIO": 1.806126388889,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "朱国莲",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1062747,
+          "FREE_HOLDNUM_RATIO": 1.4760375,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "陈炳奎",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 852244,
+          "FREE_HOLDNUM_RATIO": 1.183672222222,
+          "HOLD_NUM_CHANGE": "50000",
+          "CHANGE_RATIO": 6.23251779
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "易方达泰和增长股票型养老金产品-中国工商银行股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 748869,
+          "FREE_HOLDNUM_RATIO": 1.040095833333,
+          "HOLD_NUM_CHANGE": "12552",
+          "CHANGE_RATIO": 1.70470056
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "李中卫",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 675718,
+          "FREE_HOLDNUM_RATIO": 0.938497222222,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "国泰海通证券股份有限公司-国泰上证科创板创新药交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 666346,
+          "FREE_HOLDNUM_RATIO": 0.925480555556,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "中信证券资产管理(香港)有限公司-客户资金",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 661789,
+          "FREE_HOLDNUM_RATIO": 0.919151388889,
+          "HOLD_NUM_CHANGE": "65842",
+          "CHANGE_RATIO": 11.04829792
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "胡亚东",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 623563,
+          "FREE_HOLDNUM_RATIO": 0.866059722222,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 10928300,
+          "LIMITED_SHARES": 378036657,
+          "OTHER_UNLIMITED_SHARES": 61071700,
+          "HOLD_NUM_RATIO": 2.43,
+          "LIMITED_SHARES_RATIO": 84,
+          "UNLIMITED_SHARES_RATIO": 13.57
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "钱长庚",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 55027895,
+          "HOLD_NUM_RATIO": 12.23,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "蔡雄",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 40095146,
+          "HOLD_NUM_RATIO": 8.91,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "熊燕",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 32215822,
+          "HOLD_NUM_RATIO": 7.16,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "广州药擎投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 30926958,
+          "HOLD_NUM_RATIO": 6.87,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "王亚农",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 16753330,
+          "HOLD_NUM_RATIO": 3.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "吴纯",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 16000916,
+          "HOLD_NUM_RATIO": 3.56,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "戈平",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 13376257,
+          "HOLD_NUM_RATIO": 2.97,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "深圳瑞享源基金管理有限公司-深圳瑞享源壹号投资中心(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 13098525,
+          "HOLD_NUM_RATIO": 2.91,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "广州越秀产业投资基金管理股份有限公司-广州越秀新兴产业二期投资基金合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 10478765,
+          "HOLD_NUM_RATIO": 2.33,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "盈科创新资产管理有限公司-淄博盈科吉运创业投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 9371806,
+          "HOLD_NUM_RATIO": 2.08,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "盈科创新资产管理有限公司-青岛盈科价值创业投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 9371806,
+          "HOLD_NUM_RATIO": 2.08,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 4360821,
+          "TOTAL_SHARES_RATIO": 6.05669584,
+          "ALL_SHARES_RATIO": 0.9689924
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 3,
+          "TOTAL_FREE_SHARES": 2950163,
+          "TOTAL_SHARES_RATIO": 4.09744862,
+          "ALL_SHARES_RATIO": 0.65553838
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 661789,
+          "TOTAL_SHARES_RATIO": 0.91915139,
+          "ALL_SHARES_RATIO": 0.14705224
+        },
+        {
+          "SECUCODE": "688759.SH",
+          "SECURITY_CODE": "688759",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 748869,
+          "TOTAL_SHARES_RATIO": 1.04009583,
+          "ALL_SHARES_RATIO": 0.16640178
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "050023",
+          "HOLDER_NAME": "博时天颐债券A",
+          "TOTAL_SHARES": 2279017,
+          "HOLD_VALUE": 49431878.73,
+          "TOTALSHARES_RATIO": 0.50640697,
+          "FREESHARES_RATIO": 3.16530139,
+          "FREE_MARKET_CAP": 49431878.73,
+          "FREE_SHARES": 2279017,
+          "SECURITY_CODE": "688759",
+          "FUND_CODE": "050023",
+          "FUND_DERIVECODE": "050023.OF",
+          "NETVALUE_RATIO": 1.51
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "589720",
+          "HOLDER_NAME": "国泰上证科创板创新药ETF",
+          "TOTAL_SHARES": 666346,
+          "HOLD_VALUE": 14453044.74,
+          "TOTALSHARES_RATIO": 0.14806483,
+          "FREESHARES_RATIO": 0.92548056,
+          "FREE_MARKET_CAP": 14453044.74,
+          "FREE_SHARES": 666346,
+          "SECURITY_CODE": "688759",
+          "FUND_CODE": "589720",
+          "FUND_DERIVECODE": "589720.SH",
+          "NETVALUE_RATIO": 0.34
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688759.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "026690",
+          "HOLDER_NAME": "华泰柏瑞中证全指指数增强A",
+          "TOTAL_SHARES": 4800,
+          "HOLD_VALUE": 104112,
+          "TOTALSHARES_RATIO": 0.00106658,
+          "FREESHARES_RATIO": 0.00666667,
+          "FREE_MARKET_CAP": 104112,
+          "FREE_SHARES": 4800,
+          "SECURITY_CODE": "688759",
+          "FUND_CODE": "026690",
+          "FUND_DERIVECODE": "026690.OF",
+          "NETVALUE_RATIO": 0.12
+        }
+      ]
+    }
+  },
+  "raw_hash": "75865da781efdc02"
+}

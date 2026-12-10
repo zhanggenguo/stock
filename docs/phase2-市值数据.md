@@ -147,13 +147,13 @@ CREATE TABLE IF NOT EXISTS fact_market_cap_daily (
 data/raw/security_list.json（第一阶段已有）
         │  取 code + market 生成 secid
         ▼
-python src/phase2/fetch_market.py
-        │  ① 单股 kline 取最近 3 个交易日（每公司 1 次，8 并发 + 限速）
+python src/phase2/fetch_market.py --start-date YYYY-MM-DD --end-date YYYY-MM-DD
+        │  ① 单股 kline 取所选范围内交易日及前一日（每公司 1 次，8 并发 + 限速）
         │  ② 分批 qt.gtimg.cn 取最新交易日快照（每批 ~50 个代码）
         │  ③ 由最新市值 ÷ 现价反算股本，historical 两日按收盘价 × 股本计算
         ▼
 data/raw/market/manifest.json          （交易日列表、任务元信息）
-data/raw/market/{company_id}.json      （3 天 items + 原始响应 + raw_hash）
+data/raw/market/{company_id}.json      （所选范围 items + 原始响应 + raw_hash）
         ▼
 POST /api/market/import                （可选 ?tradeDate= 过滤某一天）
         │  解析/校验/字段缩放/UPSERT
@@ -164,9 +164,10 @@ fact_market_cap_daily
 **Python 采集器**（`src/phase2/fetch_market.py`）
 
 - 只抓原始 JSON，不写库（沿用第一阶段职责划分）；
-- 参数：`--days 3`（默认 3，回填最近 N 个交易日）、`--date YYYY-MM-DD`（截止日，默认今天）、`--workers 8`、`--batch-size 50`、`--limit`、`--skip-existing`；
-- 失败重试 2 次，记录 `data/raw/market/{date}/fetch_log.json`；
-- 非交易日检测：用单股 `f86` 或 kline 最新日期校验，不一致则跳过当日任务。
+- 参数：`--start-date YYYY-MM-DD`、`--end-date YYYY-MM-DD`（闭区间，结束日期不能晚于今天）、`--workers 8`、`--batch-size 50`、`--limit`；
+- 失败重试 2 次，记录 `data/raw/market/fetch_log.json`；
+- 交易日由参考股历史日线在所选闭区间内确定，非交易日期不会生成记录。
+- `--days N` 与 `--date YYYY-MM-DD` 继续作为旧命令行调用方式，默认最近 3 个交易日。
 
 **.NET 10 API 新增接口**
 
@@ -177,15 +178,15 @@ fact_market_cap_daily
 | `GET /api/market/stats?tradeDate=` | 当日覆盖公司数、总市值分位、缺失字段统计 |
 | `GET /api/market/status` | 已入库交易日列表与最新交易日 |
 
+WinForms 采集管理提交股价任务时发送 `startDate` 和 `endDate`，服务端将范围写入采集任务记录。若闭区间内已有数据库记录，界面先列出对应交易日，用户确认后沿用 `(company_id, trade_date)` 幂等 UPSERT 更新数据。
+
 新增文件：`Models/MarketCap.cs`、`Services/MarketImport.cs`、`Services/MarketQuery.cs`；`Program.cs` 注册路由；迁移 V004 由既有 `MigrationRunner` 自动执行。
 
-## 7. 最近 3 个交易日回填策略（本阶段先做）
+## 7. 股价回填与日期范围
 
-- 用新浪日线取最近 3 个交易日的未复权收盘价、最高/最低、成交量；涨跌幅与振幅用相邻收盘价/高低价自行计算；新浪不提供历史成交额与换手率，历史两天留 NULL；
-- 股本用**当前**快照的 `总市值 ÷ 现价` 反算，写入 `shares_asof = 采集日期`；
-- 3 天均置 `quality_flag = 'BACKFILLED_SHARES'`：最新一天的市值/PE/PB/换手率/量额取腾讯快照接口原值，历史两天由「历史收盘价 × 当前股本」计算；
-- PE/PB 只有最新一天能从接口取到，历史两天留 NULL；不做财报口径的 PE 还原；
-- 之后的每日增量走同一条流程，只是只取最新一天，同样保留质量标记，避免不同来源口径混淆。
+- 用新浪或东财日线取所选闭区间内未复权收盘价、最高/最低、成交量，并多取区间前行情以计算首日涨跌幅和振幅；
+- 股本用采集时点快照反算并标记 `shares_asof`，历史市值按收盘价和该时点股本回算；PE/PB 留空，记录 `quality_flag = 'BACKFILLED_SHARES'`；
+- 日期范围包含今天且今天有交易行情时，今日行情、估值和交易快照取腾讯数据，范围内之前日期依照上条回算。
 
 ## 8. 风险与限制
 
@@ -219,7 +220,7 @@ fact_market_cap_daily
 **运行命令**：
 
 ```bash
-python src/phase2/fetch_market.py --days 3
+python src/phase2/fetch_market.py --start-date 2026-11-23 --end-date 2026-11-25
 curl -X POST http://127.0.0.1:5000/api/market/import
 curl http://127.0.0.1:5000/api/market/status
 curl "http://127.0.0.1:5000/api/market/daily?companyId=SZ002594&limit=3"
@@ -227,7 +228,7 @@ curl "http://127.0.0.1:5000/api/market/daily?companyId=SZ002594&limit=3"
 
 ## 10. 变更规则
 
-1. V004 一旦 `applied`，**禁止修改**；新增字段一律新增 V005；
+1. 已应用迁移禁止修改；新增字段通过新的 V 版本脚本升级；
 2. 任何字段口径变化（单位、缩放、复权方式）必须先更新本文档，再改采集与导入；
 3. 实施过程按项目约定留痕：`docs/winforms/02-开发日志.md` 追加时间线，`README.md` 更新阶段状态，工作记忆追加结论。
 

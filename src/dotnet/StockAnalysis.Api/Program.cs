@@ -14,6 +14,8 @@ builder.Services.AddSingleton<IndustryQuery>();
 builder.Services.AddSingleton<MarketImport>();
 builder.Services.AddSingleton<MarketQuery>();
 builder.Services.AddSingleton<InfoSourceService>();
+builder.Services.AddSingleton<CollectionJobs>();
+builder.Services.AddHostedService(sp => sp.GetRequiredService<CollectionJobs>());
 
 var app = builder.Build();
 
@@ -132,6 +134,14 @@ app.MapPost("/api/market/import", async (MarketImport importer, MigrationRunner 
     if (migration.HasError)
         return Results.Json(new { message = "数据库迁移失败", migration }, statusCode: 500);
     var result = await importer.ImportAsync(MarketRawPath(config), tradeDate);
+    if (result.WriteFailed)
+        return Results.Json(new
+        {
+            message = "行情入库失败，已提交的批次保留。",
+            result.Written,
+            errorCount = result.Errors.Count
+        }, statusCode: 500);
+
     return Results.Ok(new
     {
         result.Scanned,
@@ -151,6 +161,28 @@ app.MapGet("/api/market/stats", async (MarketQuery query, string? tradeDate) =>
     Results.Ok(await query.StatsAsync(ParseDate(tradeDate))));
 
 app.MapGet("/api/market/status", async (MarketQuery query) => Results.Ok(await query.StatusAsync()));
+
+app.MapGet("/api/collection/company-runs", async (CollectionJobs jobs) =>
+    Results.Ok(await jobs.CompanyRunsAsync()));
+
+app.MapGet("/api/collection/jobs", async (CollectionJobs jobs, string type) =>
+    type is "company" or "market"
+        ? Results.Ok(await jobs.ListAsync(type))
+        : Results.BadRequest(new { message = "任务类型须为 company 或 market。" }));
+
+app.MapPost("/api/collection/jobs", async (CollectionJobs jobs, CollectionRequest request) =>
+{
+    if (request.Type is not ("company" or "market") ||
+        (request.Type == "market" && (request.StartDate is null || request.EndDate is null ||
+            request.StartDate > request.EndDate || request.EndDate > DateOnly.FromDateTime(DateTime.Today))) ||
+        (request.Type == "company" && (request.StartDate is not null || request.EndDate is not null)))
+        return Results.BadRequest(new { message = "股价采集须提供有效的起止日期，且结束日期不能晚于今天。" });
+
+    var job = await jobs.QueueAsync(request);
+    return job is null
+        ? Results.Conflict(new { message = "已有采集任务在运行，请等待完成。" })
+        : Results.Accepted($"/api/collection/jobs?type={request.Type}", new { job.Id });
+});
 
 // 信息来源目录：完整 CRUD + 文档批量导入。Schema 由 SQL 迁移管理，服务首次使用时自动执行迁移器（幂等）。
 app.MapGet("/api/info-source", async (InfoSourceService service, string? category) =>

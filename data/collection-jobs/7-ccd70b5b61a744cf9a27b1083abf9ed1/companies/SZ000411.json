@@ -1,0 +1,882 @@
+{
+  "company_id": "SZ000411",
+  "code": "000411",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:08:35+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ000411",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ000411"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "SECURITY_NAME_ABBR": "英特集团",
+          "ORG_CODE": "10564780",
+          "ORG_NAME": "浙江英特集团股份有限公司",
+          "ORG_NAME_EN": "ZHEJIANG INT’L GROUP CO.,LTD.",
+          "FORMERNAME": "凯地丝绸→ST凯地→PT凯地→ST凯地→ST英特→英特集团→G英特",
+          "STR_CODEA": "000411",
+          "STR_NAMEA": "英特集团",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "医药生物-医药商业-医药商业",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "批发和零售业-批发业",
+          "PRESIDENT": "汪洋",
+          "LEGAL_PERSON": "汪洋",
+          "SECRETARY": "谭江",
+          "CHAIRMAN": "汪洋",
+          "SECPRESENT": "裘莉",
+          "INDEDIRECTORS": "黄英,余军,陈昊,李耀",
+          "ORG_TEL": "0571-86022582,0571-85068752",
+          "ORG_EMAIL": "tanjiang2009@foxmail.com",
+          "ORG_FAX": "0571-85068752",
+          "ORG_WEB": "www.intmedic.com",
+          "ADDRESS": "浙江省杭州市拱墅区上塘街道臻创巷198号英特药谷运营中心",
+          "REG_ADDRESS": "杭州市拱墅区上塘街道臻创巷198号16层",
+          "PROVINCE": "浙江",
+          "ADDRESS_POSTCODE": "310015",
+          "REG_CAPITAL": 56484.9146,
+          "REG_NUM": "91330000609120272T",
+          "EMP_NUM": 3603,
+          "TATOLNUMBER": 14,
+          "LAW_FIRM": "北京大成(杭州)律师事务所",
+          "ACCOUNTFIRM_NAME": "天健会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    浙江英特集团股份有限公司(以下简称“英特集团”“公司”)是浙江省国资委控股的浙江省国贸集团旗下上市公司(股票代码SZ.000411)。公司前身为成立于1950年的浙江人民医药公司,2001年实现重组上市,2008年中国中化集团入主控股英特集团,2017年公司回归浙江省属,现由浙江省医药健康产业集团控股管理。作为区域性医药流通重点企业,公司下辖药品、器械、新零售、物流、中药五大事业部及英特医贸公司,涵盖医药分销、终端零售、现代物流、电子商务、品牌推广等多种业态,旗下拥有五十余家成员企业,销售网络遍布浙江、辐射华东、面向全国。公司是《财富》中国500强企业、浙江省百强企业、浙江省重点流通企业、浙江省省级医药重点储备单位,承担了浙江省级医药流通储备总量的60%。英特集团以“成为中国领先的医药健康集成服务商”为愿景,以“致力于人类的健康事业”为使命,围绕“内涵式增长、外延式扩张、整合式提升、创新式发展、生态圈协同”战略路径,践行“全产业赋能、全客户覆盖、全品类经销、全生命周期服务”理念,为“健康浙江”“健康中国”建设贡献“英特力量”。",
+          "BUSINESS_SCOPE": "实业投资,投资管理,市场营销策划,医药信息咨询、医疗器械信息咨询、企业管理咨询、商务信息咨询、健康管理咨询,计算机软硬件开发及信息技术服务,会展服务,医药研发,经营进出口业务(具体以公司登记机关核准为准)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "FOUND_DATE": "1995-12-14 00:00:00",
+          "LISTING_DATE": "1996-07-16 00:00:00",
+          "AFTER_ISSUE_PE": null,
+          "ONLINE_ISSUE_DATE": "1996-06-26 00:00:00",
+          "ISSUE_WAY": "网下定价发行",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 10560000,
+          "ISSUE_PRICE": 4.6,
+          "DEC_SUMISSUEFEE": 2112000,
+          "TOTAL_FUNDS": 48576000,
+          "NET_RAISE_FUNDS": 46464000,
+          "OPEN_PRICE": 7.5,
+          "CLOSE_PRICE": 7.25,
+          "TURNOVERRATE": 55.6146,
+          "HIGH_PRICE": 8,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": 1.20589
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-11-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 25255,
+          "TOTAL_NUM_RATIO": -3.4742,
+          "AVG_FREE_SHARES": 22321,
+          "AVG_FREESHARES_RATIO": 3.599287269848,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 8.85,
+          "AVG_HOLD_AMT": 197547.536471986,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-11-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 26164,
+          "TOTAL_NUM_RATIO": -2.2929,
+          "AVG_FREE_SHARES": 21546,
+          "AVG_FREESHARES_RATIO": 2.346735973093,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 9.8,
+          "AVG_HOLD_AMT": 211153.194190491,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 26778,
+          "TOTAL_NUM_RATIO": 10.4247,
+          "AVG_FREE_SHARES": 21052,
+          "AVG_FREESHARES_RATIO": -9.440585555307,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 9.95,
+          "AVG_HOLD_AMT": 209469.436223766,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-10-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 24250,
+          "TOTAL_NUM_RATIO": -3.1124,
+          "AVG_FREE_SHARES": 23246,
+          "AVG_FREESHARES_RATIO": 3.212371134021,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 9.71,
+          "AVG_HOLD_AMT": 225726.842827217,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-10-09 00:00:00",
+          "HOLDER_TOTAL_NUM": 25029,
+          "TOTAL_NUM_RATIO": 1.1968,
+          "AVG_FREE_SHARES": 22523,
+          "AVG_FREESHARES_RATIO": -1.182628151344,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 10.16,
+          "AVG_HOLD_AMT": 228836.833663351,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 24733,
+          "TOTAL_NUM_RATIO": 0.4712,
+          "AVG_FREE_SHARES": 22792,
+          "AVG_FREESHARES_RATIO": -0.469009016294,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 10.02,
+          "AVG_HOLD_AMT": 228384.50971253,
+          "HOLD_RATIO_TOTAL": 70.70260809,
+          "FREEHOLD_RATIO_TOTAL": 70.84222461
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 24617,
+          "TOTAL_NUM_RATIO": -1.4887,
+          "AVG_FREE_SHARES": 22900,
+          "AVG_FREESHARES_RATIO": 1.511150830727,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 9.9,
+          "AVG_HOLD_AMT": 226712.668741114,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 24989,
+          "TOTAL_NUM_RATIO": -2.2837,
+          "AVG_FREE_SHARES": 22559,
+          "AVG_FREESHARES_RATIO": 2.337028292449,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 10.02,
+          "AVG_HOLD_AMT": 226044.822870863,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-08-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 25573,
+          "TOTAL_NUM_RATIO": -1.3159,
+          "AVG_FREE_SHARES": 22044,
+          "AVG_FREESHARES_RATIO": 1.333437609979,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 9.82,
+          "AVG_HOLD_AMT": 216473.894010089,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-08-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 25914,
+          "TOTAL_NUM_RATIO": 2.3945,
+          "AVG_FREE_SHARES": 21754,
+          "AVG_FREESHARES_RATIO": -2.338504283399,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 9.95,
+          "AVG_HOLD_AMT": 216453.367415297,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2024-12-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2023-04-12 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2022-05-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2019-07-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2017-12-22 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2017-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2016-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2016-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2016-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2015-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "END_DATE": "2015-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "HOLDER_NAME": "浙江省人民政府国有资产监督管理委员会",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2025-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2025-03-31 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "浙江省国际贸易集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 150846487,
+          "FREE_HOLDNUM_RATIO": 26.758359254217,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "浙江省医药健康产业集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 122277151,
+          "FREE_HOLDNUM_RATIO": 21.690501383967,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "华润医药商业集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 59745585,
+          "FREE_HOLDNUM_RATIO": 10.598150868991,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "浙江康恩贝制药股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 48899755,
+          "FREE_HOLDNUM_RATIO": 8.674230588699,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "迪佛电信集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5488371,
+          "FREE_HOLDNUM_RATIO": 0.97357125021,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "招商基金管理有限公司-社保基金1903组合",
+          "HOLDER_TYPE": "全国社保基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4876020,
+          "FREE_HOLDNUM_RATIO": 0.864947520394,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "李申林",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2236055,
+          "FREE_HOLDNUM_RATIO": 0.396649363151,
+          "HOLD_NUM_CHANGE": "-268300",
+          "CHANGE_RATIO": -10.71333737
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "苏裕萍",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1851218,
+          "FREE_HOLDNUM_RATIO": 0.328383890716,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1626396,
+          "FREE_HOLDNUM_RATIO": 0.288503161878,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中信银行股份有限公司-易方达国证价值100交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1516040,
+          "FREE_HOLDNUM_RATIO": 0.268927329834,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 399363078,
+          "LIMITED_SHARES": 1113210,
+          "OTHER_UNLIMITED_SHARES": 164372858,
+          "HOLD_NUM_RATIO": 70.7,
+          "LIMITED_SHARES_RATIO": 0.2,
+          "UNLIMITED_SHARES_RATIO": 29.1
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "浙江省国际贸易集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 150846487,
+          "HOLD_NUM_RATIO": 26.71,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "浙江省医药健康产业集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 122277151,
+          "HOLD_NUM_RATIO": 21.65,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "华润医药商业集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 59745585,
+          "HOLD_NUM_RATIO": 10.58,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "浙江康恩贝制药股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 48899755,
+          "HOLD_NUM_RATIO": 8.66,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "迪佛电信集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5488371,
+          "HOLD_NUM_RATIO": 0.97,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "招商基金管理有限公司-社保基金1903组合",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4876020,
+          "HOLD_NUM_RATIO": 0.86,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "李申林",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2236055,
+          "HOLD_NUM_RATIO": 0.4,
+          "HOLD_NUM_CHANGE": "-268300",
+          "CHANGE_RATIO": -10.71333737
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "苏裕萍",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1851218,
+          "HOLD_NUM_RATIO": 0.33,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1626396,
+          "HOLD_NUM_RATIO": 0.29,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中信银行股份有限公司-易方达国证价值100交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1516040,
+          "HOLD_NUM_RATIO": 0.27,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 8,
+          "TOTAL_FREE_SHARES": 395275805,
+          "TOTAL_SHARES_RATIO": 70.11719135,
+          "ALL_SHARES_RATIO": 69.97900374
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 1516040,
+          "TOTAL_SHARES_RATIO": 0.26892733,
+          "ALL_SHARES_RATIO": 0.26839733
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "03",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 4876020,
+          "TOTAL_SHARES_RATIO": 0.86494752,
+          "ALL_SHARES_RATIO": 0.86324287
+        },
+        {
+          "SECUCODE": "000411.SZ",
+          "SECURITY_CODE": "000411",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 388883745,
+          "TOTAL_SHARES_RATIO": 68.9833165,
+          "ALL_SHARES_RATIO": 68.84736354
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000411.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159263",
+          "HOLDER_NAME": "易方达国证价值100ETF",
+          "TOTAL_SHARES": 1516040,
+          "HOLD_VALUE": 15190720.8,
+          "TOTALSHARES_RATIO": 0.26839733,
+          "FREESHARES_RATIO": 0.26892733,
+          "FREE_MARKET_CAP": 15190720.8,
+          "FREE_SHARES": 1516040,
+          "SECURITY_CODE": "000411",
+          "FUND_CODE": "159263",
+          "FUND_DERIVECODE": "159263.SZ",
+          "NETVALUE_RATIO": 0.17
+        }
+      ]
+    }
+  },
+  "raw_hash": "507365b19a0c7db7"
+}

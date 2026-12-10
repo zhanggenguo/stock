@@ -1,0 +1,788 @@
+{
+  "company_id": "SZ001311",
+  "code": "001311",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:11+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ001311",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ001311"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "SECURITY_NAME_ABBR": "多利科技",
+          "ORG_CODE": "10000139526",
+          "ORG_NAME": "滁州多利汽车科技股份有限公司",
+          "ORG_NAME_EN": "Chuzhou Duoli Automotive Technology Co.,Ltd.",
+          "FORMERNAME": null,
+          "STR_CODEA": "001311",
+          "STR_NAMEA": "多利科技",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "交运设备-汽车-汽车零部件",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-汽车制造业",
+          "PRESIDENT": "蒋建强",
+          "LEGAL_PERSON": "蒋建强",
+          "SECRETARY": "何世荣",
+          "CHAIRMAN": "邓丽琴",
+          "SECPRESENT": null,
+          "INDEDIRECTORS": "罗亮,史海昇,汤晓建",
+          "ORG_TEL": "0512-82696685",
+          "ORG_EMAIL": "shirong.he@duoli-tech.com",
+          "ORG_FAX": "0512-82606629",
+          "ORG_WEB": "www.shdlgroup.com",
+          "ADDRESS": "江苏省苏州市昆山市巴城镇金凤凰路799号",
+          "REG_ADDRESS": "安徽省滁州市马鞍山东路109号",
+          "PROVINCE": "安徽",
+          "ADDRESS_POSTCODE": "215312",
+          "REG_CAPITAL": 40366.2134,
+          "REG_NUM": "91341100556336108T",
+          "EMP_NUM": 1663,
+          "TATOLNUMBER": 13,
+          "LAW_FIRM": "上海市通力律师事务所",
+          "ACCOUNTFIRM_NAME": "中汇会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    滁州多利汽车科技股份有限公司主营业务为汽车冲压、焊接总成零部件、功能性零部件、冲压模具、热成型及一体化压铸零部件的研发、生产与销售,在国内乘用车、新能源汽车配套领域拥有市场竞争优势,具备较强的生产制造、同步开发以及整体配套方案设计能力,可满足整车制造商在不同阶段的开发需求。公司是上汽大众和上汽通用一级供应商,并成为集模具、检具开发制造、大中小型冲压件、一体化压铸件、总成焊接拼装于一体的汽车零部件生产制造商。公司目前主要客户包括上汽大众、上汽通用、上汽乘用车、上汽大通等知名整车制造商及零跑汽车、蔚来汽车、理想汽车、比亚迪等知名新能源整车制造商。公司的主要产品涵盖汽车冲压零部件、焊接总成零部件、功能性零部件、冲压模具、热成型零部件以及一体化压铸零部件。其中,汽车冲压零部件以白车身冲压件为主;一体化压铸零部件主要包括汽车后地板件、前舱、扭力盒等;汽车冲压模具主要用于配套生产汽车冲压零部件。",
+          "BUSINESS_SCOPE": "一般项目:汽车零部件研发;汽车零部件及配件制造;汽车零配件批发;汽车零配件零售;模具制造;模具销售;电泳加工;技术进出口;货物进出口(除许可业务外,可自主依法经营法律法规非禁止或限制的项目)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "FOUND_DATE": "2010-06-07 00:00:00",
+          "LISTING_DATE": "2023-02-27 00:00:00",
+          "AFTER_ISSUE_PE": 22.99,
+          "ONLINE_ISSUE_DATE": "2023-02-14 00:00:00",
+          "ISSUE_WAY": "网下询价配售,网上定价发行,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 35333334,
+          "ISSUE_PRICE": 61.87,
+          "DEC_SUMISSUEFEE": 159386400,
+          "TOTAL_FUNDS": 2186073374.58,
+          "NET_RAISE_FUNDS": 2026687000,
+          "OPEN_PRICE": 74.24,
+          "CLOSE_PRICE": 89.09,
+          "TURNOVERRATE": 6.6196,
+          "HIGH_PRICE": 89.09,
+          "OFFLINE_VAP_RATIO": 0.03302486,
+          "ONLINE_ISSUE_LWR": 0.0303251
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-11-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 17600,
+          "TOTAL_NUM_RATIO": -1.1236,
+          "AVG_FREE_SHARES": 10333,
+          "AVG_FREESHARES_RATIO": 1.136363636364,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 12.83,
+          "AVG_HOLD_AMT": 132580.327833523,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-11-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 17800,
+          "TOTAL_NUM_RATIO": -3.2609,
+          "AVG_FREE_SHARES": 10217,
+          "AVG_FREESHARES_RATIO": 3.370786516854,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 15.51,
+          "AVG_HOLD_AMT": 158473.589684831,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 18400,
+          "TOTAL_NUM_RATIO": 13.5802,
+          "AVG_FREE_SHARES": 9884,
+          "AVG_FREESHARES_RATIO": -11.95652173913,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 14.74,
+          "AVG_HOLD_AMT": 145695.037818478,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-10-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 16200,
+          "TOTAL_NUM_RATIO": -0.6135,
+          "AVG_FREE_SHARES": 11226,
+          "AVG_FREESHARES_RATIO": 0.617283950617,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 15.5,
+          "AVG_HOLD_AMT": 174013.035771605,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-10-09 00:00:00",
+          "HOLDER_TOTAL_NUM": 16300,
+          "TOTAL_NUM_RATIO": -6.3003,
+          "AVG_FREE_SHARES": 11157,
+          "AVG_FREESHARES_RATIO": 6.723926380368,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 16.42,
+          "AVG_HOLD_AMT": 183210.621679755,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 17396,
+          "TOTAL_NUM_RATIO": 8.725,
+          "AVG_FREE_SHARES": 10454,
+          "AVG_FREESHARES_RATIO": -8.02483329501,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 16.7,
+          "AVG_HOLD_AMT": 174595.148672109,
+          "HOLD_RATIO_TOTAL": 76.24338948,
+          "FREEHOLD_RATIO_TOTAL": 47.87001896
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 16000,
+          "TOTAL_NUM_RATIO": -1.2346,
+          "AVG_FREE_SHARES": 11366,
+          "AVG_FREESHARES_RATIO": 1.25,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 16.69,
+          "AVG_HOLD_AMT": 189714.905588125,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 16200,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": 11226,
+          "AVG_FREESHARES_RATIO": 0,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 16.97,
+          "AVG_HOLD_AMT": 190516.207551235,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-08-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 16200,
+          "TOTAL_NUM_RATIO": -0.6135,
+          "AVG_FREE_SHARES": 11226,
+          "AVG_FREESHARES_RATIO": 0.617283950617,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 17.54,
+          "AVG_HOLD_AMT": 196915.396608642,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-08-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 16300,
+          "TOTAL_NUM_RATIO": -1.8072,
+          "AVG_FREE_SHARES": 11157,
+          "AVG_FREESHARES_RATIO": 1.840490797546,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 17.86,
+          "AVG_HOLD_AMT": 199277.81383681,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-08-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-02-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-02-13 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2023-02-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2022-02-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2021-11-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "END_DATE": "2021-06-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "HOLDER_NAME": "曹达龙",
+          "HOLD_RATIO": 47.41
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "曹达龙",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 47839675,
+          "FREE_HOLDNUM_RATIO": 26.30408023538,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "邓丽琴",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 23563923,
+          "FREE_HOLDNUM_RATIO": 12.956344733787,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "银华基金-工银安盛人寿保险有限公司-银华基金-工银安盛人寿单一资产管理计划",
+          "HOLDER_TYPE": "基金资产管理计划",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5000000,
+          "FREE_HOLDNUM_RATIO": 2.749190941972,
+          "HOLD_NUM_CHANGE": "-5000000",
+          "CHANGE_RATIO": -50
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3290510,
+          "FREE_HOLDNUM_RATIO": 1.809248057294,
+          "HOLD_NUM_CHANGE": "-2890303",
+          "CHANGE_RATIO": -46.76250519
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "邓竹君",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2056392,
+          "FREE_HOLDNUM_RATIO": 1.130682851909,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "赵战兵",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1248373,
+          "FREE_HOLDNUM_RATIO": 0.686403148761,
+          "HOLD_NUM_CHANGE": "-380500",
+          "CHANGE_RATIO": -23.35970944
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国农业银行股份有限公司-鹏华动力增长混合型证券投资基金(LOF)",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1134190,
+          "FREE_HOLDNUM_RATIO": 0.623620974895,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "蒋建强",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1106739,
+          "FREE_HOLDNUM_RATIO": 0.608527366785,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "招商银行股份有限公司-博道远航混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1001380,
+          "FREE_HOLDNUM_RATIO": 0.550596965094,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "兴业证券股份有限公司-博道久航混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 820830,
+          "FREE_HOLDNUM_RATIO": 0.45132368018,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 87062012,
+          "LIMITED_SHARES": 221790445,
+          "OTHER_UNLIMITED_SHARES": 94809677,
+          "HOLD_NUM_RATIO": 21.57,
+          "LIMITED_SHARES_RATIO": 54.94,
+          "UNLIMITED_SHARES_RATIO": 23.49
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "曹达龙",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 191358700,
+          "HOLD_NUM_RATIO": 47.41,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "邓丽琴",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 94252398,
+          "HOLD_NUM_RATIO": 23.35,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "银华基金-工银安盛人寿保险有限公司-银华基金-工银安盛人寿单一资产管理计划",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5000000,
+          "HOLD_NUM_RATIO": 1.24,
+          "HOLD_NUM_CHANGE": "-5000000",
+          "CHANGE_RATIO": -50
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "蒋建强",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 4426955,
+          "HOLD_NUM_RATIO": 1.1,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3290510,
+          "HOLD_NUM_RATIO": 0.82,
+          "HOLD_NUM_CHANGE": "-2890303",
+          "CHANGE_RATIO": -46.76250519
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "曹武",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 2941783,
+          "HOLD_NUM_RATIO": 0.73,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "曹燕霞",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 2056392,
+          "HOLD_NUM_RATIO": 0.51,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "邓竹君",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2056392,
+          "HOLD_NUM_RATIO": 0.51,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "赵战兵",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1248373,
+          "HOLD_NUM_RATIO": 0.31,
+          "HOLD_NUM_CHANGE": "-380500",
+          "CHANGE_RATIO": -23.35970944
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国农业银行股份有限公司-鹏华动力增长混合型证券投资基金(LOF)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1134190,
+          "HOLD_NUM_RATIO": 0.28,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 11246910,
+          "TOTAL_SHARES_RATIO": 6.18398062,
+          "ALL_SHARES_RATIO": 2.78621874
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 7956400,
+          "TOTAL_SHARES_RATIO": 4.37473256,
+          "ALL_SHARES_RATIO": 1.97105434
+        },
+        {
+          "SECUCODE": "001311.SZ",
+          "SECURITY_CODE": "001311",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 3290510,
+          "TOTAL_SHARES_RATIO": 1.80924806,
+          "ALL_SHARES_RATIO": 0.8151644
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "70416037",
+          "HOLDER_NAME": "银华基金-工银安盛人寿保险有限公司-银华基金-工银安盛人寿单一资产管理计划",
+          "TOTAL_SHARES": 5000000,
+          "HOLD_VALUE": 83500000,
+          "TOTALSHARES_RATIO": 1.23865966,
+          "FREESHARES_RATIO": 2.74919094,
+          "FREE_MARKET_CAP": 83500000,
+          "FREE_SHARES": 5000000,
+          "SECURITY_CODE": "001311",
+          "FUND_CODE": null,
+          "FUND_DERIVECODE": null,
+          "NETVALUE_RATIO": null
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "160610",
+          "HOLDER_NAME": "鹏华动力增长混合(LOF)",
+          "TOTAL_SHARES": 1134190,
+          "HOLD_VALUE": 18940973,
+          "TOTALSHARES_RATIO": 0.28097508,
+          "FREESHARES_RATIO": 0.62362097,
+          "FREE_MARKET_CAP": 18940973,
+          "FREE_SHARES": 1134190,
+          "SECURITY_CODE": "001311",
+          "FUND_CODE": "160610",
+          "FUND_DERIVECODE": "160610.SZ",
+          "NETVALUE_RATIO": 1.47
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "007126",
+          "HOLDER_NAME": "博道远航混合A",
+          "TOTAL_SHARES": 1001380,
+          "HOLD_VALUE": 16723046,
+          "TOTALSHARES_RATIO": 0.2480738,
+          "FREESHARES_RATIO": 0.55059697,
+          "FREE_MARKET_CAP": 16723046,
+          "FREE_SHARES": 1001380,
+          "SECURITY_CODE": "001311",
+          "FUND_CODE": "007126",
+          "FUND_DERIVECODE": "007126.OF",
+          "NETVALUE_RATIO": null
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001311.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "008318",
+          "HOLDER_NAME": "博道久航混合A",
+          "TOTAL_SHARES": 820830,
+          "HOLD_VALUE": 13707861,
+          "TOTALSHARES_RATIO": 0.2033458,
+          "FREESHARES_RATIO": 0.45132368,
+          "FREE_MARKET_CAP": 13707861,
+          "FREE_SHARES": 820830,
+          "SECURITY_CODE": "001311",
+          "FUND_CODE": "008318",
+          "FUND_DERIVECODE": "008318.OF",
+          "NETVALUE_RATIO": null
+        }
+      ]
+    }
+  },
+  "raw_hash": "972024c66b9becea"
+}

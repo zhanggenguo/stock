@@ -18,6 +18,7 @@ import concurrent.futures
 import gzip
 import hashlib
 import json
+import os
 import time
 import urllib.parse
 import urllib.request
@@ -25,7 +26,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-RAW_DIR = ROOT / "data" / "raw"
+RAW_DIR = Path(os.environ.get("STOCK_ANALYSIS_RAW_DIR", ROOT / "data" / "raw"))
 COMPANY_DIR = RAW_DIR / "companies"
 LIST_CACHE = RAW_DIR / "security_list.json"
 FETCH_LOG = RAW_DIR / "fetch_log.json"
@@ -203,6 +204,7 @@ def main():
     ap.add_argument("--workers", type=int, default=6, help="并发数（默认 6）")
     ap.add_argument("--skip-existing", action="store_true", help="跳过已有原始文件")
     ap.add_argument("--limit", type=int, help="只处理前 N 家（测试用）")
+    ap.add_argument("--list-only", action="store_true", help="只获取证券清单")
     args = ap.parse_args()
 
     list_source = "缓存"
@@ -221,6 +223,8 @@ def main():
         universe, list_source = fetch_list(args.sample)
         LIST_CACHE.parent.mkdir(parents=True, exist_ok=True)
         LIST_CACHE.write_text(json.dumps(universe, ensure_ascii=False), encoding="utf-8")
+    if args.list_only:
+        return
     if args.sample:
         by_exchange = {}
         for row in universe:

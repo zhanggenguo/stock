@@ -1,0 +1,889 @@
+{
+  "company_id": "SH600744",
+  "code": "600744",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:05:49+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH600744",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH600744"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "SECURITY_NAME_ABBR": "华银电力",
+          "ORG_CODE": "10004054",
+          "ORG_NAME": "大唐华银电力股份有限公司",
+          "ORG_NAME_EN": "Datang Huayin Electric Power Co.,Ltd.",
+          "FORMERNAME": "华银电力→G华银",
+          "STR_CODEA": "600744",
+          "STR_NAMEA": "华银电力",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所主板A股",
+          "EM2016": "公用事业-电力-火电",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "电力、热力、燃气及水生产和供应业-电力、热力生产和供应业",
+          "PRESIDENT": "吴利民",
+          "LEGAL_PERSON": "刘学东",
+          "SECRETARY": "康永军",
+          "CHAIRMAN": "刘学东",
+          "SECPRESENT": "孙超",
+          "INDEDIRECTORS": "王庆文,刘志斌,彭建刚,谢里",
+          "ORG_TEL": "0731-89687188,0731-89687288",
+          "ORG_EMAIL": "hy600744@188.com",
+          "ORG_FAX": "0731-89687004",
+          "ORG_WEB": "www.hypower.com.cn",
+          "ADDRESS": "湖南省长沙市天心区黑石铺路35号华银石昊苑写字楼",
+          "REG_ADDRESS": "长沙市天心区黑石铺路35号华银石昊苑写字楼",
+          "PROVINCE": "湖南",
+          "ADDRESS_POSTCODE": "410007",
+          "REG_CAPITAL": 203112.4274,
+          "REG_NUM": "91430000183774980R",
+          "EMP_NUM": 4080,
+          "TATOLNUMBER": 15,
+          "LAW_FIRM": "北京浩天(长沙)律师事务所",
+          "ACCOUNTFIRM_NAME": "天职国际会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    大唐华银电力股份有限公司原名湖南华银电力股份有限公司,1993年1月16日经湖南省体改委批准,由湖南省电力公司等6家法人单位共同发起,于1993年3月22日正式成立。1996年9月5日,公司股票在上海证券交易所挂牌交易。2003年9月,根据电力体制改革方案,湖南省电力公司将持有的公司33.34%股权划转至中国大唐集团公司(以下简称中国大唐)持有,公司控股股东变更为中国大唐。2006年7月10日,更名为大唐华银电力股份有限公司。自2012年以来,华银电力连续保持“湖南省文明行业”荣誉,多次获评“中国大唐集团有限公司文明单位”称号。2016年获得“全国五一劳动奖状”殊荣,2021年首次获评“湖南省文明标兵单位”。",
+          "BUSINESS_SCOPE": "电力生产。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "FOUND_DATE": "1993-03-22 00:00:00",
+          "LISTING_DATE": "1996-09-05 00:00:00",
+          "AFTER_ISSUE_PE": 13.5,
+          "ONLINE_ISSUE_DATE": "1996-08-22 00:00:00",
+          "ISSUE_WAY": "网下定价发行",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 48000000,
+          "ISSUE_PRICE": 8.1,
+          "DEC_SUMISSUEFEE": 7650000,
+          "TOTAL_FUNDS": 388800000,
+          "NET_RAISE_FUNDS": 381150000,
+          "OPEN_PRICE": 15,
+          "CLOSE_PRICE": 17.07,
+          "TURNOVERRATE": 80.1861,
+          "HIGH_PRICE": 17.9,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": 0.4559
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 224040,
+          "TOTAL_NUM_RATIO": 3.9933,
+          "AVG_FREE_SHARES": 9065,
+          "AVG_FREESHARES_RATIO": -3.839939296554,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.06,
+          "AVG_HOLD_AMT": 54939.3550278522,
+          "HOLD_RATIO_TOTAL": 57.23340555,
+          "FREEHOLD_RATIO_TOTAL": 57.23340555
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 215437,
+          "TOTAL_NUM_RATIO": -14.6575,
+          "AVG_FREE_SHARES": 9427,
+          "AVG_FREESHARES_RATIO": 17.174858543333,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.43,
+          "AVG_HOLD_AMT": 60621.5695624243,
+          "HOLD_RATIO_TOTAL": 56.21975384,
+          "FREEHOLD_RATIO_TOTAL": 56.21975384
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 252438,
+          "TOTAL_NUM_RATIO": 38.3343,
+          "AVG_FREE_SHARES": 8046,
+          "AVG_FREESHARES_RATIO": -27.711358828703,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 7.56,
+          "AVG_HOLD_AMT": 60828.0033570223,
+          "HOLD_RATIO_TOTAL": 57.13779215,
+          "FREEHOLD_RATIO_TOTAL": 57.13779215
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 182484,
+          "TOTAL_NUM_RATIO": -5.5539,
+          "AVG_FREE_SHARES": 11130,
+          "AVG_FREESHARES_RATIO": 5.880515552048,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 5.88,
+          "AVG_HOLD_AMT": 65446.892500822,
+          "HOLD_RATIO_TOTAL": 57.23908187,
+          "FREEHOLD_RATIO_TOTAL": 57.23908187
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 193215,
+          "TOTAL_NUM_RATIO": 13.8394,
+          "AVG_FREE_SHARES": 10512,
+          "AVG_FREESHARES_RATIO": -12.156923634293,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.24,
+          "AVG_HOLD_AMT": 65596.4364555547,
+          "HOLD_RATIO_TOTAL": 57.5337049,
+          "FREEHOLD_RATIO_TOTAL": 57.5337049
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 169726,
+          "TOTAL_NUM_RATIO": 33.3401,
+          "AVG_FREE_SHARES": 11967,
+          "AVG_FREESHARES_RATIO": -25.00382970199,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 4.51,
+          "AVG_HOLD_AMT": 53971.5216038792,
+          "HOLD_RATIO_TOTAL": 56.92111678,
+          "FREEHOLD_RATIO_TOTAL": 56.92111678
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 127288,
+          "TOTAL_NUM_RATIO": -1.6815,
+          "AVG_FREE_SHARES": 15956,
+          "AVG_FREESHARES_RATIO": 1.710294764628,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.21,
+          "AVG_HOLD_AMT": 51221.7091912828,
+          "HOLD_RATIO_TOTAL": 56.8664185,
+          "FREEHOLD_RATIO_TOTAL": 56.8664185
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 129465,
+          "TOTAL_NUM_RATIO": -11.4739,
+          "AVG_FREE_SHARES": 15688,
+          "AVG_FREESHARES_RATIO": 12.961031939134,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.11,
+          "AVG_HOLD_AMT": 48791.5381928707,
+          "HOLD_RATIO_TOTAL": 56.32593607,
+          "FREEHOLD_RATIO_TOTAL": 56.32593607
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 146245,
+          "TOTAL_NUM_RATIO": -8.0642,
+          "AVG_FREE_SHARES": 13888,
+          "AVG_FREESHARES_RATIO": 8.771581934425,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.37,
+          "AVG_HOLD_AMT": 46804.2586302438,
+          "HOLD_RATIO_TOTAL": 57.03608784,
+          "FREEHOLD_RATIO_TOTAL": 57.03608784
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 159073,
+          "TOTAL_NUM_RATIO": 13.7658,
+          "AVG_FREE_SHARES": 12768,
+          "AVG_FREESHARES_RATIO": -12.100104983247,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.22,
+          "AVG_HOLD_AMT": 41114.5836331747,
+          "HOLD_RATIO_TOTAL": 56.74690268,
+          "FREEHOLD_RATIO_TOTAL": 56.74690268
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2026-05-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2025-12-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2022-11-30 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2021-11-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2021-09-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2021-04-12 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2017-12-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2017-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2016-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2016-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "END_DATE": "2016-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "HOLDER_NAME": "国务院国有资产监督管理委员会",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中国大唐集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 608793971,
+          "FREE_HOLDNUM_RATIO": 29.973250716022,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "大唐耒阳电力有限责任公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 344695901,
+          "FREE_HOLDNUM_RATIO": 16.970694772958,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "湖南能源集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 146149400,
+          "FREE_HOLDNUM_RATIO": 7.195492755949,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "方发球",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13600000,
+          "FREE_HOLDNUM_RATIO": 0.669579905774,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 11575421,
+          "FREE_HOLDNUM_RATIO": 0.569902154594,
+          "HOLD_NUM_CHANGE": "-4670733",
+          "CHANGE_RATIO": -28.74977672
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "中国建设银行股份有限公司-广发中证全指电力公用事业交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 10190100,
+          "FREE_HOLDNUM_RATIO": 0.501697514546,
+          "HOLD_NUM_CHANGE": "513700",
+          "CHANGE_RATIO": 5.30879253
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "叶卓斌",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 9800000,
+          "FREE_HOLDNUM_RATIO": 0.48249140269,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "方玉兰",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 8800000,
+          "FREE_HOLDNUM_RATIO": 0.433257586089,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "叶卓民",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6320000,
+          "FREE_HOLDNUM_RATIO": 0.311157720918,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "华泰证券股份有限公司-嘉实国证绿色电力交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2556800,
+          "FREE_HOLDNUM_RATIO": 0.125881022285,
+          "HOLD_NUM_CHANGE": "-982800",
+          "CHANGE_RATIO": -27.76584925
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 1162481593,
+          "LIMITED_SHARES": 0,
+          "OTHER_UNLIMITED_SHARES": 868642681,
+          "HOLD_NUM_RATIO": 57.23,
+          "LIMITED_SHARES_RATIO": 0,
+          "UNLIMITED_SHARES_RATIO": 42.77
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中国大唐集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 608793971,
+          "HOLD_NUM_RATIO": 29.97,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "大唐耒阳电力有限责任公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 344695901,
+          "HOLD_NUM_RATIO": 16.97,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "湖南能源集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 146149400,
+          "HOLD_NUM_RATIO": 7.2,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "方发球",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13600000,
+          "HOLD_NUM_RATIO": 0.67,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 11575421,
+          "HOLD_NUM_RATIO": 0.57,
+          "HOLD_NUM_CHANGE": "-4670733",
+          "CHANGE_RATIO": -28.74977672
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "中国建设银行股份有限公司-广发中证全指电力公用事业交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 10190100,
+          "HOLD_NUM_RATIO": 0.5,
+          "HOLD_NUM_CHANGE": "513700",
+          "CHANGE_RATIO": 5.30879253
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "叶卓斌",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 9800000,
+          "HOLD_NUM_RATIO": 0.48,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "方玉兰",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 8800000,
+          "HOLD_NUM_RATIO": 0.43,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "叶卓民",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6320000,
+          "HOLD_NUM_RATIO": 0.31,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "华泰证券股份有限公司-嘉实国证绿色电力交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2556800,
+          "HOLD_NUM_RATIO": 0.13,
+          "HOLD_NUM_CHANGE": "-982800",
+          "CHANGE_RATIO": -27.76584925
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 1123961593,
+          "TOTAL_SHARES_RATIO": 55.33691893,
+          "ALL_SHARES_RATIO": 55.33691893
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 2,
+          "TOTAL_FREE_SHARES": 12746900,
+          "TOTAL_SHARES_RATIO": 0.62757853,
+          "ALL_SHARES_RATIO": 0.62757853
+        },
+        {
+          "SECUCODE": "600744.SH",
+          "SECURITY_CODE": "600744",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 1111214693,
+          "TOTAL_SHARES_RATIO": 54.7093404,
+          "ALL_SHARES_RATIO": 54.7093404
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159611",
+          "HOLDER_NAME": "广发中证全指电力公用事业ETF",
+          "TOTAL_SHARES": 10190100,
+          "HOLD_VALUE": 61752006,
+          "TOTALSHARES_RATIO": 0.50169751,
+          "FREESHARES_RATIO": 0.50169751,
+          "FREE_MARKET_CAP": 61752006,
+          "FREE_SHARES": 10190100,
+          "SECURITY_CODE": "600744",
+          "FUND_CODE": "159611",
+          "FUND_DERIVECODE": "159611.SZ",
+          "NETVALUE_RATIO": null
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600744.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159625",
+          "HOLDER_NAME": "嘉实国证绿色电力ETF",
+          "TOTAL_SHARES": 2556800,
+          "HOLD_VALUE": 15494208,
+          "TOTALSHARES_RATIO": 0.12588102,
+          "FREESHARES_RATIO": 0.12588102,
+          "FREE_MARKET_CAP": 15494208,
+          "FREE_SHARES": 2556800,
+          "SECURITY_CODE": "600744",
+          "FUND_CODE": "159625",
+          "FUND_DERIVECODE": "159625.SZ",
+          "NETVALUE_RATIO": null
+        }
+      ]
+    }
+  },
+  "raw_hash": "56f3d50b5943b7e2"
+}

@@ -1,0 +1,857 @@
+{
+  "company_id": "SH600032",
+  "code": "600032",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:05:02+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH600032",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH600032"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "SECURITY_NAME_ABBR": "浙江新能",
+          "ORG_CODE": "10015244",
+          "ORG_NAME": "浙江省新能源投资集团股份有限公司",
+          "ORG_NAME_EN": "Zhejiang Provincial New Energy Investment Group Co., Ltd.",
+          "FORMERNAME": null,
+          "STR_CODEA": "600032",
+          "STR_NAMEA": "浙江新能",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所主板A股",
+          "EM2016": "公用事业-电力-新能源发电",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "电力、热力、燃气及水生产和供应业-电力、热力生产和供应业",
+          "PRESIDENT": "陆林海",
+          "LEGAL_PERSON": "张坚群",
+          "SECRETARY": "张利",
+          "CHAIRMAN": "张坚群",
+          "SECPRESENT": "王娟",
+          "INDEDIRECTORS": "熊源泉,杨晓兰,叶肖剑",
+          "ORG_TEL": "0571-86664353",
+          "ORG_EMAIL": "ZJNEPE@163.com",
+          "ORG_FAX": "0571-87901229",
+          "ORG_WEB": null,
+          "ADDRESS": "浙江省杭州市上城区凯旋街道凤起东路8号",
+          "REG_ADDRESS": "浙江省杭州市上城区凯旋街道凤起东路8号",
+          "PROVINCE": "浙江",
+          "ADDRESS_POSTCODE": "310020",
+          "REG_CAPITAL": 240467.5324,
+          "REG_NUM": "9133000074200262XL",
+          "EMP_NUM": 1135,
+          "TATOLNUMBER": 14,
+          "LAW_FIRM": "北京大成(杭州)律师事务所",
+          "ACCOUNTFIRM_NAME": "立信会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    浙江省新能源投资集团股份有限公司的主营业务为水力发电、光伏发电、风力发电等可再生能源项目的投资、开发、建设和运营管理。公司的经营范围是:实业投资,风力发电、水力发电、太阳能发电的开发、运营,工程项目管理,天然水收集和分配,可再生能源技术的技术开发、技术咨询、技术服务,设备维修,检测技术服务,供水服务,供电服务。",
+          "BUSINESS_SCOPE": "实业投资,风力发电、水力发电、太阳能发电的开发、运营,工程项目管理,天然水收集和分配,可再生能源技术的技术开发、技术咨询、技术服务,设备维修,检测技术服务(凭许可证经营),供水服务,供电服务(凭许可证经营)。(依法须经批准的项目,经相关部门批准后方可开展经营活动)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "FOUND_DATE": "2002-08-01 00:00:00",
+          "LISTING_DATE": "2021-05-25 00:00:00",
+          "AFTER_ISSUE_PE": 30.03,
+          "ONLINE_ISSUE_DATE": "2021-05-10 00:00:00",
+          "ISSUE_WAY": "网上定价发行,网下询价配售,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 208000000,
+          "ISSUE_PRICE": 3.51,
+          "DEC_SUMISSUEFEE": 39130600,
+          "TOTAL_FUNDS": 730080000,
+          "NET_RAISE_FUNDS": 690949400,
+          "OPEN_PRICE": 4.21,
+          "CLOSE_PRICE": 5.05,
+          "TURNOVERRATE": 0.6438,
+          "HIGH_PRICE": 5.05,
+          "OFFLINE_VAP_RATIO": 0.0120405,
+          "ONLINE_ISSUE_LWR": 0.07519677
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 82072,
+          "TOTAL_NUM_RATIO": 6.2297,
+          "AVG_FREE_SHARES": 29299,
+          "AVG_FREESHARES_RATIO": -5.864362998343,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 7.7,
+          "AVG_HOLD_AMT": 225606.784223609,
+          "HOLD_RATIO_TOTAL": 82.3667252,
+          "FREEHOLD_RATIO_TOTAL": 82.3667252
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 77259,
+          "TOTAL_NUM_RATIO": -1.8472,
+          "AVG_FREE_SHARES": 31124,
+          "AVG_FREESHARES_RATIO": 1.881981387282,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 7.030084737,
+          "AVG_HOLD_AMT": 218810.381867393,
+          "HOLD_RATIO_TOTAL": 82.32098597,
+          "FREEHOLD_RATIO_TOTAL": 82.32098597
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 78713,
+          "TOTAL_NUM_RATIO": 74.9605,
+          "AVG_FREE_SHARES": 30549,
+          "AVG_FREESHARES_RATIO": -42.844256984234,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 9.9083619705,
+          "AVG_HOLD_AMT": 302699.598944537,
+          "HOLD_RATIO_TOTAL": 83.40712727,
+          "FREEHOLD_RATIO_TOTAL": 83.40712727
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 44989,
+          "TOTAL_NUM_RATIO": -4.4779,
+          "AVG_FREE_SHARES": 53450,
+          "AVG_FREESHARES_RATIO": 4.687812576408,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 7.38505053,
+          "AVG_HOLD_AMT": 394733.129786928,
+          "HOLD_RATIO_TOTAL": 85.19623675,
+          "FREEHOLD_RATIO_TOTAL": 85.19623675
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 47098,
+          "TOTAL_NUM_RATIO": -8.5955,
+          "AVG_FREE_SHARES": 51056,
+          "AVG_FREESHARES_RATIO": 9.403796339547,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 7.36,
+          "AVG_HOLD_AMT": 375778.385167948,
+          "HOLD_RATIO_TOTAL": 85.05260359,
+          "FREEHOLD_RATIO_TOTAL": 85.05260359
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 51527,
+          "TOTAL_NUM_RATIO": 9.8188,
+          "AVG_FREE_SHARES": 46668,
+          "AVG_FREESHARES_RATIO": -8.940943582976,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 7.519787226,
+          "AVG_HOLD_AMT": 350935.369497402,
+          "HOLD_RATIO_TOTAL": 85.03574539,
+          "FREEHOLD_RATIO_TOTAL": 85.03574539
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 46920,
+          "TOTAL_NUM_RATIO": 1.2757,
+          "AVG_FREE_SHARES": 51250,
+          "AVG_FREESHARES_RATIO": -1.259590792839,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 7.5100842684,
+          "AVG_HOLD_AMT": 384895.872152218,
+          "HOLD_RATIO_TOTAL": 85.11683833,
+          "FREEHOLD_RATIO_TOTAL": 85.11683833
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 46329,
+          "TOTAL_NUM_RATIO": -8.2667,
+          "AVG_FREE_SHARES": 51904,
+          "AVG_FREESHARES_RATIO": 9.011634181614,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 7.351140686,
+          "AVG_HOLD_AMT": 381555.971656557,
+          "HOLD_RATIO_TOTAL": 85.58601086,
+          "FREEHOLD_RATIO_TOTAL": 85.58601086
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 50504,
+          "TOTAL_NUM_RATIO": -6.5727,
+          "AVG_FREE_SHARES": 47613,
+          "AVG_FREESHARES_RATIO": 7.035086329796,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 8.2551323109,
+          "AVG_HOLD_AMT": 393056.252264698,
+          "HOLD_RATIO_TOTAL": 85.66325214,
+          "FREEHOLD_RATIO_TOTAL": 85.66325214
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 54057,
+          "TOTAL_NUM_RATIO": -2.1876,
+          "AVG_FREE_SHARES": 44484,
+          "AVG_FREESHARES_RATIO": 361.530026413743,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 7.0981544816,
+          "AVG_HOLD_AMT": 315754.794528804,
+          "HOLD_RATIO_TOTAL": 85.09433259,
+          "FREEHOLD_RATIO_TOTAL": 85.09433259
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-09-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-03-13 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2026-03-09 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2023-04-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2021-05-25 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2021-04-14 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2021-04-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2020-08-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "END_DATE": "2020-01-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "HOLDER_NAME": "浙江省人民政府国有资产监督管理委员会",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [
+        {
+          "END_DATE": "2026-09-11 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "浙江新能能源发展有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 389016500,
+          "HOLD_NUM_RATIO": 16.18,
+          "HOLD_CHANGE": "-378900",
+          "CHANGE_RATIO": -0.09730469,
+          "CHANGE_REASON": "临时公告"
+        }
+      ],
+      "jjcg_date": [
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "浙江省能源集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1440000000,
+          "FREE_HOLDNUM_RATIO": 59.88334415162,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "浙江新能能源发展有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 389016500,
+          "FREE_HOLDNUM_RATIO": 16.177506215388,
+          "HOLD_NUM_CHANGE": "-378900",
+          "CHANGE_RATIO": -0.09730469
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国长江电力股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 102813852,
+          "FREE_HOLDNUM_RATIO": 4.275581446437,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 20922859,
+          "FREE_HOLDNUM_RATIO": 0.870090809814,
+          "HOLD_NUM_CHANGE": "1334880",
+          "CHANGE_RATIO": 6.81479187
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国建设银行股份有限公司-广发中证全指电力公用事业交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7229530,
+          "FREE_HOLDNUM_RATIO": 0.30064474517,
+          "HOLD_NUM_CHANGE": "348500",
+          "CHANGE_RATIO": 5.06464875
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "财通基金-浙江金控投资有限公司-财通基金金控定增1号单一资产管理计划",
+          "HOLDER_TYPE": "基金资产管理计划",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4761905,
+          "FREE_HOLDNUM_RATIO": 0.19802694162,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "国新国同(杭州)股权投资有限公司-杭州微同股权投资合伙企业(有限合伙)",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4607100,
+          "FREE_HOLDNUM_RATIO": 0.191589274195,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中信建投证券股份有限公司-天弘中证光伏产业指数型发起式证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3994200,
+          "FREE_HOLDNUM_RATIO": 0.166101425841,
+          "HOLD_NUM_CHANGE": "180600",
+          "CHANGE_RATIO": 4.73568282
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "浙江广杰投资管理有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3657358,
+          "FREE_HOLDNUM_RATIO": 0.152093630416,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国银行股份有限公司-华泰柏瑞中证光伏产业交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3649012,
+          "FREE_HOLDNUM_RATIO": 0.151746556534,
+          "HOLD_NUM_CHANGE": "-385200",
+          "CHANGE_RATIO": -9.54833311
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 1980652316,
+          "LIMITED_SHARES": null,
+          "OTHER_UNLIMITED_SHARES": 424023008,
+          "HOLD_NUM_RATIO": 82.37,
+          "LIMITED_SHARES_RATIO": null,
+          "UNLIMITED_SHARES_RATIO": 17.63
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "浙江省能源集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1440000000,
+          "HOLD_NUM_RATIO": 59.88,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "浙江新能能源发展有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 389016500,
+          "HOLD_NUM_RATIO": 16.18,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国长江电力股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 102813852,
+          "HOLD_NUM_RATIO": 4.28,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 20922859,
+          "HOLD_NUM_RATIO": 0.87,
+          "HOLD_NUM_CHANGE": "1334880",
+          "CHANGE_RATIO": 6.81479187
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国建设银行股份有限公司-广发中证全指电力公用事业交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7229530,
+          "HOLD_NUM_RATIO": 0.3,
+          "HOLD_NUM_CHANGE": "348500",
+          "CHANGE_RATIO": 5.06464875
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "财通基金-浙江金控投资有限公司-财通基金金控定增1号单一资产管理计划",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4761905,
+          "HOLD_NUM_RATIO": 0.2,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "国新国同(杭州)股权投资有限公司-杭州微同股权投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4607100,
+          "HOLD_NUM_RATIO": 0.19,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中信建投证券股份有限公司-天弘中证光伏产业指数型发起式证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3994200,
+          "HOLD_NUM_RATIO": 0.17,
+          "HOLD_NUM_CHANGE": "180600",
+          "CHANGE_RATIO": 4.73568282
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "浙江广杰投资管理有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3657358,
+          "HOLD_NUM_RATIO": 0.15,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国银行股份有限公司-华泰柏瑞中证光伏产业交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 3649012,
+          "HOLD_NUM_RATIO": 0.15,
+          "HOLD_NUM_CHANGE": "-385200",
+          "CHANGE_RATIO": -9.54833311
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 11,
+          "TOTAL_FREE_SHARES": 1980653016,
+          "TOTAL_SHARES_RATIO": 82.36675432,
+          "ALL_SHARES_RATIO": 82.36675432
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 19635347,
+          "TOTAL_SHARES_RATIO": 0.81654879,
+          "ALL_SHARES_RATIO": 0.81654879
+        },
+        {
+          "SECUCODE": "600032.SH",
+          "SECURITY_CODE": "600032",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 1961017669,
+          "TOTAL_SHARES_RATIO": 81.55020553,
+          "ALL_SHARES_RATIO": 81.55020553
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159611",
+          "HOLDER_NAME": "广发中证全指电力公用事业ETF",
+          "TOTAL_SHARES": 7229530,
+          "HOLD_VALUE": 55667381,
+          "TOTALSHARES_RATIO": 0.30064475,
+          "FREESHARES_RATIO": 0.30064475,
+          "FREE_MARKET_CAP": 55667381,
+          "FREE_SHARES": 7229530,
+          "SECURITY_CODE": "600032",
+          "FUND_CODE": "159611",
+          "FUND_DERIVECODE": "159611.SZ",
+          "NETVALUE_RATIO": 0.62
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "70432823",
+          "HOLDER_NAME": "财通基金-浙江金控投资有限公司-财通基金金控定增1号单一资产管理计划",
+          "TOTAL_SHARES": 4761905,
+          "HOLD_VALUE": 36666668.5,
+          "TOTALSHARES_RATIO": 0.19802694,
+          "FREESHARES_RATIO": 0.19802694,
+          "FREE_MARKET_CAP": 36666668.5,
+          "FREE_SHARES": 4761905,
+          "SECURITY_CODE": "600032",
+          "FUND_CODE": null,
+          "FUND_DERIVECODE": null,
+          "NETVALUE_RATIO": null
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "011102",
+          "HOLDER_NAME": "天弘中证光伏A",
+          "TOTAL_SHARES": 3994200,
+          "HOLD_VALUE": 30755340,
+          "TOTALSHARES_RATIO": 0.16610143,
+          "FREESHARES_RATIO": 0.16610143,
+          "FREE_MARKET_CAP": 30755340,
+          "FREE_SHARES": 3994200,
+          "SECURITY_CODE": "600032",
+          "FUND_CODE": "011102",
+          "FUND_DERIVECODE": "011102.OF",
+          "NETVALUE_RATIO": 2.27
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "515790",
+          "HOLDER_NAME": "华泰柏瑞中证光伏产业ETF",
+          "TOTAL_SHARES": 3649012,
+          "HOLD_VALUE": 28097392.4,
+          "TOTALSHARES_RATIO": 0.15174656,
+          "FREESHARES_RATIO": 0.15174656,
+          "FREE_MARKET_CAP": 28097392.4,
+          "FREE_SHARES": 3649012,
+          "SECURITY_CODE": "600032",
+          "FUND_CODE": "515790",
+          "FUND_DERIVECODE": "515790.SH",
+          "NETVALUE_RATIO": 0.6
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600032.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "017646",
+          "HOLDER_NAME": "易方达中证光伏产业ETF联接发起式A",
+          "TOTAL_SHARES": 700,
+          "HOLD_VALUE": 5390,
+          "TOTALSHARES_RATIO": 2.911e-05,
+          "FREESHARES_RATIO": 2.911e-05,
+          "FREE_MARKET_CAP": 5390,
+          "FREE_SHARES": 700,
+          "SECURITY_CODE": "600032",
+          "FUND_CODE": "017646",
+          "FUND_DERIVECODE": "017646.OF",
+          "NETVALUE_RATIO": 0
+        }
+      ]
+    }
+  },
+  "raw_hash": "58b026ddba02ffab"
+}

@@ -1,0 +1,689 @@
+{
+  "company_id": "SZ001312",
+  "code": "001312",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:11+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ001312",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ001312"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "SECURITY_NAME_ABBR": "福恩股份",
+          "ORG_CODE": "10111179",
+          "ORG_NAME": "杭州福恩股份有限公司",
+          "ORG_NAME_EN": "Hangzhou Fuen Co., Ltd.",
+          "FORMERNAME": null,
+          "STR_CODEA": "001312",
+          "STR_NAMEA": "福恩股份",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "纺织服装-纺织-其他纺织",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-纺织业",
+          "PRESIDENT": "王学林",
+          "LEGAL_PERSON": "王内利",
+          "SECRETARY": "章八一",
+          "CHAIRMAN": "王内利",
+          "SECPRESENT": "孙宗仰",
+          "INDEDIRECTORS": "章国标,张安,胡焕新",
+          "ORG_TEL": "0571-82997733",
+          "ORG_EMAIL": "pr@fuen.com",
+          "ORG_FAX": "0571-82997729",
+          "ORG_WEB": "www.fuen.com",
+          "ADDRESS": "浙江省杭州市萧山区靖江街道福恩路299号",
+          "REG_ADDRESS": "浙江省杭州市萧山区靖江街道福恩路299号",
+          "PROVINCE": "浙江",
+          "ADDRESS_POSTCODE": "311223",
+          "REG_CAPITAL": 23333.3334,
+          "REG_NUM": "913301091434762335",
+          "EMP_NUM": 1501,
+          "TATOLNUMBER": 10,
+          "LAW_FIRM": "国浩律师(杭州)事务所",
+          "ACCOUNTFIRM_NAME": "天健会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    杭州福恩股份有限公司自1997年成立以来,始终秉承“永续时尚,创造纺织新价值”的使命,将绿色、科技与时尚融入每一件产品,致力于为全球客户提供高效、定制化的解决方案。随着企业不断发展,福恩逐步构建纺纱、织造、染整的垂直产业链布局来不断提升产品研发效率与质量稳定性,把绿色环保和可持续发展作为公司的经营理念,倡导绿色生产与绿色消费,积极响应国家政策。在未来,福恩将持续深化数字化转型,深入探索碳减排与资源循环的多元化路径,为中国纺织业注入可持续发展动力。",
+          "BUSINESS_SCOPE": "许可项目:道路货物运输(不含危险货物)(依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以审批结果为准)。一般项目:货物进出口;面料纺织加工;面料印染加工;产业用纺织制成品制造;针织或钩针编织物及其制品制造;纺纱加工;服装制造;产业用纺织制成品销售;针纺织品及原料销售;服装服饰批发;服装服饰零售;医用口罩批发;医用口罩零售;日用口罩(非医用)生产;日用口罩(非医用)销售;第一类医疗器械生产;第一类医疗器械销售;第二类医疗器械销售;医护人员防护用品批发;医护人员防护用品零售;新材料技术推广服务;社会经济咨询服务(除依法须经批准的项目外,凭营业执照依法自主开展经营活动)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "FOUND_DATE": "1997-01-22 00:00:00",
+          "LISTING_DATE": "2026-04-21 00:00:00",
+          "AFTER_ISSUE_PE": 16.83,
+          "ONLINE_ISSUE_DATE": "2026-04-10 00:00:00",
+          "ISSUE_WAY": "网下询价配售,网上定价发行,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 58333334,
+          "ISSUE_PRICE": 18.38,
+          "DEC_SUMISSUEFEE": 89531000,
+          "TOTAL_FUNDS": 1072166678.92,
+          "NET_RAISE_FUNDS": 982635700,
+          "OPEN_PRICE": 36.51,
+          "CLOSE_PRICE": 30.57,
+          "TURNOVERRATE": 71.7191,
+          "HIGH_PRICE": 36.53,
+          "OFFLINE_VAP_RATIO": 0.00750872,
+          "ONLINE_ISSUE_LWR": 0.02283733
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 33232,
+          "TOTAL_NUM_RATIO": -5.222,
+          "AVG_FREE_SHARES": 1720,
+          "AVG_FREESHARES_RATIO": 5.509749638902,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 17.76,
+          "AVG_HOLD_AMT": 30547.856807896,
+          "HOLD_RATIO_TOTAL": 73.02857122,
+          "FREEHOLD_RATIO_TOTAL": 5.18593431
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 35063,
+          "TOTAL_NUM_RATIO": -65.2456,
+          "AVG_FREE_SHARES": 1630,
+          "AVG_FREESHARES_RATIO": 187.733508256567,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 19.15,
+          "AVG_HOLD_AMT": 31218.6393448935,
+          "HOLD_RATIO_TOTAL": 73.02857122,
+          "FREEHOLD_RATIO_TOTAL": 5.60050723
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-04-21 00:00:00",
+          "HOLDER_TOTAL_NUM": 100888,
+          "TOTAL_NUM_RATIO": 775961.5385,
+          "AVG_FREE_SHARES": 566,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 30.2554937001,
+          "AVG_HOLD_AMT": 17141.901500927,
+          "HOLD_RATIO_TOTAL": 73.02857122,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 13,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 97.37142857,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 13,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 97.37142857,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2025-12-26 00:00:00",
+          "HOLDER_TOTAL_NUM": 13,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2025-12-19 00:00:00",
+          "HOLDER_TOTAL_NUM": 13,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2025-12-16 00:00:00",
+          "HOLDER_TOTAL_NUM": 13,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2025-11-17 00:00:00",
+          "HOLDER_TOTAL_NUM": 13,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2025-06-23 00:00:00",
+          "HOLDER_TOTAL_NUM": 13,
+          "TOTAL_NUM_RATIO": null,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2026-04-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2025-12-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2025-12-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2025-12-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2025-11-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "END_DATE": "2025-06-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "HOLDER_NAME": "王内利,王学林,王恩伟",
+          "HOLD_RATIO": 31.8
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "001312.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "001312.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        }
+      ],
+      "xsjj": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "LIFT_DATE": "2027-04-21 00:00:00",
+          "LIFT_NUM": 13800000,
+          "LIFT_TYPE": "首发原股东限售股份",
+          "TOTAL_SHARES_RATIO": 5.91,
+          "UNLIMITED_A_SHARES_RATIO": 23.66
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "LIFT_DATE": "2029-10-22 00:00:00",
+          "LIFT_NUM": 161200000,
+          "LIFT_TYPE": "追加承诺限售股份上市流通",
+          "TOTAL_SHARES_RATIO": 69.09,
+          "UNLIMITED_A_SHARES_RATIO": 276.34
+        }
+      ],
+      "sdltgd": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "栗圣银",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 560000,
+          "FREE_HOLDNUM_RATIO": 0.979701477612,
+          "HOLD_NUM_CHANGE": "10000",
+          "CHANGE_RATIO": 1.81818182
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "袁志华",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 421700,
+          "FREE_HOLDNUM_RATIO": 0.73775020198,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "陈转枝",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 351500,
+          "FREE_HOLDNUM_RATIO": 0.614937623894,
+          "HOLD_NUM_CHANGE": "21500",
+          "CHANGE_RATIO": 6.51515152
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "MERRILL LYNCH INTERNATIONAL",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 312494,
+          "FREE_HOLDNUM_RATIO": 0.546697917044,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "雷涛",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 274600,
+          "FREE_HOLDNUM_RATIO": 0.480403617415,
+          "HOLD_NUM_CHANGE": "-34100",
+          "CHANGE_RATIO": -11.04632329
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "马帅",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 230100,
+          "FREE_HOLDNUM_RATIO": 0.402552339283,
+          "HOLD_NUM_CHANGE": "-1600",
+          "CHANGE_RATIO": -0.69054812
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "陈峰",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 230000,
+          "FREE_HOLDNUM_RATIO": 0.402377392591,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "李文杰",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 222100,
+          "FREE_HOLDNUM_RATIO": 0.388556603889,
+          "HOLD_NUM_CHANGE": "-7900",
+          "CHANGE_RATIO": -3.43478261
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "许来娣",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 181000,
+          "FREE_HOLDNUM_RATIO": 0.3166535133,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "刘宝生",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 180800,
+          "FREE_HOLDNUM_RATIO": 0.316303619915,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 2964294,
+          "LIMITED_SHARES": 176173065,
+          "OTHER_UNLIMITED_SHARES": 54195975,
+          "HOLD_NUM_RATIO": 1.27,
+          "LIMITED_SHARES_RATIO": 75.5,
+          "UNLIMITED_SHARES_RATIO": 23.23
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "湃亚(浙江)科技控股有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 64000000,
+          "HOLD_NUM_RATIO": 27.43,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "王内利",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 48000000,
+          "HOLD_NUM_RATIO": 20.57,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "王学林",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 15000000,
+          "HOLD_NUM_RATIO": 6.43,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "王恩伟",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 11200000,
+          "HOLD_NUM_RATIO": 4.8,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "王内芝",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 8000000,
+          "HOLD_NUM_RATIO": 3.43,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "杭州纷纬股权投资合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 6600000,
+          "HOLD_NUM_RATIO": 2.83,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "陈琼",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 4800000,
+          "HOLD_NUM_RATIO": 2.06,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "浙江正凯投资集团有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 4500000,
+          "HOLD_NUM_RATIO": 1.93,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "XU QING(徐青)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 4500000,
+          "HOLD_NUM_RATIO": 1.93,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "陈卫",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 3800000,
+          "HOLD_NUM_RATIO": 1.63,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 312597,
+          "TOTAL_SHARES_RATIO": 0.54687812,
+          "ALL_SHARES_RATIO": 0.13397015
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 3,
+          "TOTAL_FREE_SHARES": 103,
+          "TOTAL_SHARES_RATIO": 0.0001802,
+          "ALL_SHARES_RATIO": 4.415e-05
+        },
+        {
+          "SECUCODE": "001312.SZ",
+          "SECURITY_CODE": "001312",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 312494,
+          "TOTAL_SHARES_RATIO": 0.54669792,
+          "ALL_SHARES_RATIO": 0.133926
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001312.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516750",
+          "HOLDER_NAME": "富国中证全指建筑材料ETF",
+          "TOTAL_SHARES": 43,
+          "HOLD_VALUE": 763.68,
+          "TOTALSHARES_RATIO": 1.843e-05,
+          "FREESHARES_RATIO": 7.523e-05,
+          "FREE_MARKET_CAP": 763.68,
+          "FREE_SHARES": 43,
+          "SECURITY_CODE": "001312",
+          "FUND_CODE": "516750",
+          "FUND_DERIVECODE": "516750.SH",
+          "NETVALUE_RATIO": 0
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001312.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516250",
+          "HOLDER_NAME": "富国中证工程机械主题ETF",
+          "TOTAL_SHARES": 38,
+          "HOLD_VALUE": 674.88,
+          "TOTALSHARES_RATIO": 1.629e-05,
+          "FREESHARES_RATIO": 6.648e-05,
+          "FREE_MARKET_CAP": 674.88,
+          "FREE_SHARES": 38,
+          "SECURITY_CODE": "001312",
+          "FUND_CODE": "516250",
+          "FUND_DERIVECODE": "516250.SH",
+          "NETVALUE_RATIO": 0
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001312.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159913",
+          "HOLDER_NAME": "交银深证300价值ETF",
+          "TOTAL_SHARES": 22,
+          "HOLD_VALUE": 390.72,
+          "TOTALSHARES_RATIO": 9.43e-06,
+          "FREESHARES_RATIO": 3.849e-05,
+          "FREE_MARKET_CAP": 390.72,
+          "FREE_SHARES": 22,
+          "SECURITY_CODE": "001312",
+          "FUND_CODE": "159913",
+          "FUND_DERIVECODE": "159913.SZ",
+          "NETVALUE_RATIO": 0
+        }
+      ]
+    }
+  },
+  "raw_hash": "f26c2ee4d8d63fc3"
+}

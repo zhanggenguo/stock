@@ -1,0 +1,946 @@
+{
+  "company_id": "SH688129",
+  "code": "688129",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:07:43+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH688129",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH688129"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "SECURITY_NAME_ABBR": "东来技术",
+          "ORG_CODE": "10000015585",
+          "ORG_NAME": "东来涂料技术(上海)股份有限公司",
+          "ORG_NAME_EN": "Donglai Coating Technology(Shanghai) Co., Ltd",
+          "FORMERNAME": null,
+          "STR_CODEA": "688129",
+          "STR_NAMEA": "东来技术",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所科创板A股",
+          "EM2016": "基础化工-化学制品-涂料涂漆",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "制造业-化学原料和化学制品制造业",
+          "PRESIDENT": "朱忠敏",
+          "LEGAL_PERSON": "朱忠敏",
+          "SECRETARY": "邹金彤",
+          "CHAIRMAN": "朱忠敏",
+          "SECPRESENT": "孙奕然",
+          "INDEDIRECTORS": "王健胜,高彦峰,苏涛永",
+          "ORG_TEL": "021-39538548",
+          "ORG_EMAIL": "IR@onwings.com.cn",
+          "ORG_FAX": "021-39538590-860",
+          "ORG_WEB": "www.onwings.com.cn",
+          "ADDRESS": "上海市嘉定工业区新和路1221号",
+          "REG_ADDRESS": "上海市嘉定工业区新和路1221号",
+          "PROVINCE": "上海",
+          "ADDRESS_POSTCODE": "201807",
+          "REG_CAPITAL": 12047.88,
+          "REG_NUM": "91310000773263208R",
+          "EMP_NUM": 699,
+          "TATOLNUMBER": 8,
+          "LAW_FIRM": "北京大成(上海)律师事务所",
+          "ACCOUNTFIRM_NAME": "立信会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    东来涂料技术(上海)股份有限公司,融合产业资本、全球人才、上游资源,为世界市场提供汽车涂料和3C工业涂料的增值服务和涂装解决方案。",
+          "BUSINESS_SCOPE": "从事涂料技术、计算机技术、化工技术领域内的技术开发、技术转让、技术咨询、技术服务,涂料的生产,金属材料、化工产品(除危险化学品、监控化学品、烟花爆竹、民用爆炸物品、易制毒化学品)、汽车零部件、涂料检测设备、汽车美容产品、汽车饰品、机电设备、建材、五金产品的销售,从事货物及技术的进出口业务。【依法须经批准的项目,经相关部门批准后方可开展经营活动】",
+          "EXPAND_NAME_ABBR": "东来涂料技术股份"
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "FOUND_DATE": "2005-04-20 00:00:00",
+          "LISTING_DATE": "2020-10-23 00:00:00",
+          "AFTER_ISSUE_PE": 24.71,
+          "ONLINE_ISSUE_DATE": "2020-10-13 00:00:00",
+          "ISSUE_WAY": "网上定价发行,网下询价配售,市值申购,战略配售,保荐机构参与配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 30000000,
+          "ISSUE_PRICE": 15.22,
+          "DEC_SUMISSUEFEE": 49508571.9,
+          "TOTAL_FUNDS": 456600000,
+          "NET_RAISE_FUNDS": 407091428.1,
+          "OPEN_PRICE": 35,
+          "CLOSE_PRICE": 34,
+          "TURNOVERRATE": 72.2524,
+          "HIGH_PRICE": 38.47,
+          "OFFLINE_VAP_RATIO": 0.03952989,
+          "ONLINE_ISSUE_LWR": 0.02957762
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 4919,
+          "TOTAL_NUM_RATIO": 18.6159,
+          "AVG_FREE_SHARES": 24492,
+          "AVG_FREESHARES_RATIO": -15.69424679813,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 22.61,
+          "AVG_HOLD_AMT": 553776.309819069,
+          "HOLD_RATIO_TOTAL": 75.27585102,
+          "FREEHOLD_RATIO_TOTAL": 75.27585102
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 4147,
+          "TOTAL_NUM_RATIO": -11.6532,
+          "AVG_FREE_SHARES": 29052,
+          "AVG_FREESHARES_RATIO": 13.190258017844,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 25.8657429195,
+          "AVG_HOLD_AMT": 751452.536303317,
+          "HOLD_RATIO_TOTAL": 74.44298167,
+          "FREEHOLD_RATIO_TOTAL": 74.44298167
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 4694,
+          "TOTAL_NUM_RATIO": -0.4243,
+          "AVG_FREE_SHARES": 25666,
+          "AVG_FREESHARES_RATIO": 0.4260758415,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 22.497961959,
+          "AVG_HOLD_AMT": 577445.134057514,
+          "HOLD_RATIO_TOTAL": 72.01190998,
+          "FREEHOLD_RATIO_TOTAL": 72.01190998
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 4714,
+          "TOTAL_NUM_RATIO": 7.5274,
+          "AVG_FREE_SHARES": 25557,
+          "AVG_FREESHARES_RATIO": -7.000424268137,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 19.9795333815,
+          "AVG_HOLD_AMT": 510630.081960768,
+          "HOLD_RATIO_TOTAL": 70.70769546,
+          "FREEHOLD_RATIO_TOTAL": 70.70769546
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 4384,
+          "TOTAL_NUM_RATIO": 3.5427,
+          "AVG_FREE_SHARES": 27481,
+          "AVG_FREESHARES_RATIO": -3.421532846715,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 23.1004095795,
+          "AVG_HOLD_AMT": 634833.400010644,
+          "HOLD_RATIO_TOTAL": 72.7945539,
+          "FREEHOLD_RATIO_TOTAL": 72.7945539
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 4234,
+          "TOTAL_NUM_RATIO": -0.7268,
+          "AVG_FREE_SHARES": 28455,
+          "AVG_FREESHARES_RATIO": 0.732168162494,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 26.86323816,
+          "AVG_HOLD_AMT": 764395.535576525,
+          "HOLD_RATIO_TOTAL": 71.49868857,
+          "FREEHOLD_RATIO_TOTAL": 71.49868857
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 4265,
+          "TOTAL_NUM_RATIO": -2.4474,
+          "AVG_FREE_SHARES": 28248,
+          "AVG_FREESHARES_RATIO": 2.508792497069,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 19.3927766157,
+          "AVG_HOLD_AMT": 547812.064555122,
+          "HOLD_RATIO_TOTAL": 70.56090781,
+          "FREEHOLD_RATIO_TOTAL": 70.56090781
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 4372,
+          "TOTAL_NUM_RATIO": -5.552,
+          "AVG_FREE_SHARES": 27556,
+          "AVG_FREESHARES_RATIO": 5.878316559927,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 16.5914885592,
+          "AVG_HOLD_AMT": 457210.117069109,
+          "HOLD_RATIO_TOTAL": 70.4955544,
+          "FREEHOLD_RATIO_TOTAL": 70.4955544
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 4629,
+          "TOTAL_NUM_RATIO": -9.2887,
+          "AVG_FREE_SHARES": 26026,
+          "AVG_FREESHARES_RATIO": 10.239792611795,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 13.800314934,
+          "AVG_HOLD_AMT": 359180.251214171,
+          "HOLD_RATIO_TOTAL": 69.7846036,
+          "FREEHOLD_RATIO_TOTAL": 69.7846036
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 5103,
+          "TOTAL_NUM_RATIO": -3.4254,
+          "AVG_FREE_SHARES": 23609,
+          "AVG_FREESHARES_RATIO": 3.546933176563,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 12.0361594881,
+          "AVG_HOLD_AMT": 284166.578823222,
+          "HOLD_RATIO_TOTAL": 69.76125011,
+          "FREEHOLD_RATIO_TOTAL": 69.76125011
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-05-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-02-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-01-31 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2026-01-22 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-10-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-09-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-09-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-07-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2024-02-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2022-11-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-10-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-09-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-08-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-08-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-07-29 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "END_DATE": "2020-04-09 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "HOLDER_NAME": "朱忠敏,朱轶颖",
+          "HOLD_RATIO": 17.2
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "上海东来科技有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 53352000,
+          "FREE_HOLDNUM_RATIO": 44.283309594717,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "朱忠敏",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 20718000,
+          "FREE_HOLDNUM_RATIO": 17.196386418191,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "宁波梅山保税港区悦顺投资管理合伙企业(有限合伙)",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4500000,
+          "FREE_HOLDNUM_RATIO": 3.735096963117,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "中国工商银行股份有限公司-国寿安保成长优选股票型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4092921,
+          "FREE_HOLDNUM_RATIO": 3.39721262164,
+          "HOLD_NUM_CHANGE": "97120",
+          "CHANGE_RATIO": 2.43055147
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国农业银行-华夏平稳增长混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1672979,
+          "FREE_HOLDNUM_RATIO": 1.38860861828,
+          "HOLD_NUM_CHANGE": "-158055",
+          "CHANGE_RATIO": -8.63200793
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "上海浦东发展银行股份有限公司-华安品质甄选混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1660594,
+          "FREE_HOLDNUM_RATIO": 1.378328801416,
+          "HOLD_NUM_CHANGE": "304543",
+          "CHANGE_RATIO": 22.45807864
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "东来涂料技术(上海)股份有限公司-2026年员工持股计划",
+          "HOLDER_TYPE": "员工持股计划",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1509250,
+          "FREE_HOLDNUM_RATIO": 1.252710020352,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中国农业银行股份有限公司-华安智能装备主题股票型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1346184,
+          "FREE_HOLDNUM_RATIO": 1.11736172671,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "招商银行股份有限公司-华安产业精选混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 977504,
+          "FREE_HOLDNUM_RATIO": 0.81134938263,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "上海浩鋆投资管理中心(有限合伙)",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 862010,
+          "FREE_HOLDNUM_RATIO": 0.715486874039,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 90691442,
+          "LIMITED_SHARES": null,
+          "OTHER_UNLIMITED_SHARES": 29787358,
+          "HOLD_NUM_RATIO": 75.28,
+          "LIMITED_SHARES_RATIO": null,
+          "UNLIMITED_SHARES_RATIO": 24.72
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "上海东来科技有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 53352000,
+          "HOLD_NUM_RATIO": 44.28,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "朱忠敏",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 20718000,
+          "HOLD_NUM_RATIO": 17.2,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "宁波梅山保税港区悦顺投资管理合伙企业(有限合伙)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4500000,
+          "HOLD_NUM_RATIO": 3.74,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "中国工商银行股份有限公司-国寿安保成长优选股票型证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4092921,
+          "HOLD_NUM_RATIO": 3.4,
+          "HOLD_NUM_CHANGE": "97120",
+          "CHANGE_RATIO": 2.43055147
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国农业银行-华夏平稳增长混合型证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1672979,
+          "HOLD_NUM_RATIO": 1.39,
+          "HOLD_NUM_CHANGE": "-158055",
+          "CHANGE_RATIO": -8.63200793
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "上海浦东发展银行股份有限公司-华安品质甄选混合型证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1660594,
+          "HOLD_NUM_RATIO": 1.38,
+          "HOLD_NUM_CHANGE": "304543",
+          "CHANGE_RATIO": 22.45807864
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "东来涂料技术(上海)股份有限公司-2026年员工持股计划",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1509250,
+          "HOLD_NUM_RATIO": 1.25,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中国农业银行股份有限公司-华安智能装备主题股票型证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1346184,
+          "HOLD_NUM_RATIO": 1.12,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "招商银行股份有限公司-华安产业精选混合型证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 977504,
+          "HOLD_NUM_RATIO": 0.81,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "上海浩鋆投资管理中心(有限合伙)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 862010,
+          "HOLD_NUM_RATIO": 0.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 12,
+          "TOTAL_FREE_SHARES": 70430808,
+          "TOTAL_SHARES_RATIO": 58.45908822,
+          "ALL_SHARES_RATIO": 58.45908822
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 8,
+          "TOTAL_FREE_SHARES": 10207548,
+          "TOTAL_SHARES_RATIO": 8.47248478,
+          "ALL_SHARES_RATIO": 8.47248478
+        },
+        {
+          "SECUCODE": "688129.SH",
+          "SECURITY_CODE": "688129",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 60223260,
+          "TOTAL_SHARES_RATIO": 49.98660344,
+          "ALL_SHARES_RATIO": 49.98660344
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "001521",
+          "HOLDER_NAME": "国寿安保成长优选股票A",
+          "TOTAL_SHARES": 4092921,
+          "HOLD_VALUE": 92540943.81,
+          "TOTALSHARES_RATIO": 3.39721262,
+          "FREESHARES_RATIO": 3.39721262,
+          "FREE_MARKET_CAP": 92540943.81,
+          "FREE_SHARES": 4092921,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "001521",
+          "FUND_DERIVECODE": "001521.OF",
+          "NETVALUE_RATIO": 6.78
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "519029",
+          "HOLDER_NAME": "华夏稳增混合",
+          "TOTAL_SHARES": 1672979,
+          "HOLD_VALUE": 37826055.19,
+          "TOTALSHARES_RATIO": 1.38860862,
+          "FREESHARES_RATIO": 1.38860862,
+          "FREE_MARKET_CAP": 37826055.19,
+          "FREE_SHARES": 1672979,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "519029",
+          "FUND_DERIVECODE": "519029.OF",
+          "NETVALUE_RATIO": 2.89
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "013680",
+          "HOLDER_NAME": "华安品质甄选混合A",
+          "TOTAL_SHARES": 1660594,
+          "HOLD_VALUE": 37546030.34,
+          "TOTALSHARES_RATIO": 1.3783288,
+          "FREESHARES_RATIO": 1.3783288,
+          "FREE_MARKET_CAP": 37546030.34,
+          "FREE_SHARES": 1660594,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "013680",
+          "FUND_DERIVECODE": "013680.OF",
+          "NETVALUE_RATIO": 2.43
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "001072",
+          "HOLDER_NAME": "华安智能装备主题股票A",
+          "TOTAL_SHARES": 1346184,
+          "HOLD_VALUE": 30437220.24,
+          "TOTALSHARES_RATIO": 1.11736173,
+          "FREESHARES_RATIO": 1.11736173,
+          "FREE_MARKET_CAP": 30437220.24,
+          "FREE_SHARES": 1346184,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "001072",
+          "FUND_DERIVECODE": "001072.OF",
+          "NETVALUE_RATIO": 1.74
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "014207",
+          "HOLDER_NAME": "华安产业精选混合A",
+          "TOTAL_SHARES": 977504,
+          "HOLD_VALUE": 22101365.44,
+          "TOTALSHARES_RATIO": 0.81134938,
+          "FREESHARES_RATIO": 0.81134938,
+          "FREE_MARKET_CAP": 22101365.44,
+          "FREE_SHARES": 977504,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "014207",
+          "FUND_DERIVECODE": "014207.OF",
+          "NETVALUE_RATIO": 2.57
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "019824",
+          "HOLDER_NAME": "国寿安保新材料股票发起式A",
+          "TOTAL_SHARES": 298281,
+          "HOLD_VALUE": 6744133.41,
+          "TOTALSHARES_RATIO": 0.24757966,
+          "FREESHARES_RATIO": 0.24757966,
+          "FREE_MARKET_CAP": 6744133.41,
+          "FREE_SHARES": 298281,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "019824",
+          "FUND_DERIVECODE": "019824.OF",
+          "NETVALUE_RATIO": 6.46
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "015135",
+          "HOLDER_NAME": "工银专精特新混合A",
+          "TOTAL_SHARES": 89780,
+          "HOLD_VALUE": 2029925.8,
+          "TOTALSHARES_RATIO": 0.07451933,
+          "FREESHARES_RATIO": 0.07451933,
+          "FREE_MARKET_CAP": 2029925.8,
+          "FREE_SHARES": 89780,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "015135",
+          "FUND_DERIVECODE": "015135.OF",
+          "NETVALUE_RATIO": 3.89
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "688129.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "001004",
+          "HOLDER_NAME": "新华稳健回报灵活配置混合发起",
+          "TOTAL_SHARES": 69305,
+          "HOLD_VALUE": 1566986.05,
+          "TOTALSHARES_RATIO": 0.05752464,
+          "FREESHARES_RATIO": 0.05752464,
+          "FREE_MARKET_CAP": 1566986.05,
+          "FREE_SHARES": 69305,
+          "SECURITY_CODE": "688129",
+          "FUND_CODE": "001004",
+          "FUND_DERIVECODE": "001004.OF",
+          "NETVALUE_RATIO": 3.43
+        }
+      ]
+    }
+  },
+  "raw_hash": "e6b4c579a0d67f09"
+}

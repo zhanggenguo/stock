@@ -52,8 +52,8 @@ curl "http://localhost:5000/api/industry/tree?scheme=EM"           # 三级行�
 curl -G --data-urlencode "industryId=EM/金融" http://localhost:5000/api/company            # 一级筛选（含子行业）
 curl -G --data-urlencode "industryId=EM/金融/银行/股份制与城商行" http://localhost:5000/api/company  # 三级细分筛选
 
-# 7. 第二阶段：最近 3 个交易日市值回填（腾讯快照 + 新浪日线）
-python src/phase2/fetch_market.py --days 3                         # 采集原始 JSON 到 data/raw/market
+# 7. 第二阶段：指定日期范围采集市值（腾讯快照 + 新浪日线）
+python src/phase2/fetch_market.py --start-date 2026-11-23 --end-date 2026-11-25  # 采集原始 JSON
 curl -X POST http://localhost:5000/api/market/import               # 入库（幂等 UPSERT）
 curl http://localhost:5000/api/market/status                       # 已入库交易日与行数
 curl "http://localhost:5000/api/market/daily?companyId=SZ002594&limit=3"  # 单公司日序列
@@ -89,6 +89,14 @@ curl -X DELETE http://localhost:5000/api/info-source/1
 - 完整留痕：[开发日志](docs/winforms/02-开发日志.md) · [复现手册](docs/winforms/03-复现手册.md)
 - 实测：编译 0 错误 0 警告；API 联调通过（5108 家、详情 35 字段、行业树 374 节点、市值 3 日 14985 行、信息来源 CRUD 全链路）；客户端源码无数据库凭据与 SQL
 - 运行前先启动 API（端口 5000），WinForms 在 `src/winforms/StockQuery.WinForms/appsettings.json` 配置地址
+
+## 采集管理
+
+WinForms 主界面右上角的「采集管理」提供「基础信息」和「股价行情」两个页签。基础信息显示最近采集时间、入库公司数和采集批次。股价行情按数据库实际入库结果显示交易日及记录数，可选择起止日期。开始前会提示范围内已入库的交易日，确认后重新采集并按公司和交易日更新记录。
+
+API 启动后自动应用 V007 和 V008，并标记上次服务中断的任务。服务端需能调用 Python 3。将 Python 安装目录加入 PATH，或在启动 API 前用环境变量 `Collection__PythonExecutable` 指定 Python 的绝对路径。API 在项目目录内启动时会自动找到采集脚本，从独立发布目录启动时可通过 `Collection__ProjectRoot` 指定包含 `src/phase1` 和 `src/phase2` 的项目根目录。
+
+每个手动任务的原始文件保存在项目根目录的 `data/collection-jobs/<任务 ID>-<唯一后缀>/`。有效结果自动入库，基础信息入库后同步重建 EM 行业映射。关闭采集管理窗口后，后台任务继续运行。升级时请同时重新编译并启动 API 和 WinForms。
 
 ## 免责声明
 

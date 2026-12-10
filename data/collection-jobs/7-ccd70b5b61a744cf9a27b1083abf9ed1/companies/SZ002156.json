@@ -1,0 +1,1735 @@
+{
+  "company_id": "SZ002156",
+  "code": "002156",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:28+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ002156",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ002156"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "SECURITY_NAME_ABBR": "通富微电",
+          "ORG_CODE": "10093408",
+          "ORG_NAME": "通富微电子股份有限公司",
+          "ORG_NAME_EN": "TONGFU MICROELECTRONICS CO.,LTD",
+          "FORMERNAME": null,
+          "STR_CODEA": "002156",
+          "STR_NAMEA": "通富微电",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "电子设备-半导体-集成电路",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-计算机、通信和其他电子设备制造业",
+          "PRESIDENT": "石磊",
+          "LEGAL_PERSON": "石磊",
+          "SECRETARY": "蒋澍",
+          "CHAIRMAN": "石磊",
+          "SECPRESENT": "丁燕",
+          "INDEDIRECTORS": "沈小燕,王建文,时龙兴",
+          "ORG_TEL": "0513-85058919",
+          "ORG_EMAIL": "tfme_stock@tfme.com",
+          "ORG_FAX": "0513-85058929",
+          "ORG_WEB": "www.tfme.com",
+          "ADDRESS": "江苏省南通市崇川开发区崇川路288号",
+          "REG_ADDRESS": "江苏省南通市崇川开发区崇川路288号",
+          "PROVINCE": "江苏",
+          "ADDRESS_POSTCODE": "226006",
+          "REG_CAPITAL": 159379.7706,
+          "REG_NUM": "91320000608319749X",
+          "EMP_NUM": 25446,
+          "TATOLNUMBER": 12,
+          "LAW_FIRM": "北京市大成(南通)律师事务所",
+          "ACCOUNTFIRM_NAME": "致同会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    通富微电子股份有限公司(证券代码:002156)是集成电路封装测试服务提供商,是中国集成电路封装测试的企业,为全球客户提供设计仿真和封装测试一站式服务。通富微电的产品、技术、服务全方位涵盖网络通讯、移动终端、家用电器、人工智能和汽车电子等领域。通富微电总部位于江苏南通,拥有全球化的制造和服务基地,在南通、合肥、厦门、苏州、马来西亚槟城拥有七大生产基地,为全球客户提供快速和便捷的服务,在全球拥有18000多名员工。通富微电将与客户携手,在国家政策支持和市场拉动下,在系统厂家的需求牵引、产业链的协同发展、国家产业基金支持下,不断向着国际级集成电路封测企业的目标迈进。",
+          "BUSINESS_SCOPE": "研究开发、生产、销售集成电路等半导体产品,提供相关的技术服务;自营和代理上述商品的进出口业务。(依法须经批准的项目,经相关部门批准后方可开展经营活动)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "FOUND_DATE": "1994-02-04 00:00:00",
+          "LISTING_DATE": "2007-08-16 00:00:00",
+          "AFTER_ISSUE_PE": 26.36,
+          "ONLINE_ISSUE_DATE": "2007-08-01 00:00:00",
+          "ISSUE_WAY": "网下询价配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 67000000,
+          "ISSUE_PRICE": 8.82,
+          "DEC_SUMISSUEFEE": 26595200,
+          "TOTAL_FUNDS": 590940000,
+          "NET_RAISE_FUNDS": 564344800,
+          "OPEN_PRICE": 28.03,
+          "CLOSE_PRICE": 31.4,
+          "TURNOVERRATE": 65.851,
+          "HIGH_PRICE": 35.97,
+          "OFFLINE_VAP_RATIO": 0.529979,
+          "ONLINE_ISSUE_LWR": 0.31624219
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 463874,
+          "TOTAL_NUM_RATIO": -17.3579,
+          "AVG_FREE_SHARES": 3271,
+          "AVG_FREESHARES_RATIO": 21.003763953143,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 56.9,
+          "AVG_HOLD_AMT": 186134.664654195,
+          "HOLD_RATIO_TOTAL": 31.11928278,
+          "FREEHOLD_RATIO_TOTAL": 31.59371432
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 561305,
+          "TOTAL_NUM_RATIO": 60.0149,
+          "AVG_FREE_SHARES": 2703,
+          "AVG_FREESHARES_RATIO": -37.50581234801,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 75.87,
+          "AVG_HOLD_AMT": 205109.699865741,
+          "HOLD_RATIO_TOTAL": 31.14365252,
+          "FREEHOLD_RATIO_TOTAL": 31.14662209
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 350783,
+          "TOTAL_NUM_RATIO": 24.4648,
+          "AVG_FREE_SHARES": 4325,
+          "AVG_FREESHARES_RATIO": -19.656026660357,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 41.2837695019,
+          "AVG_HOLD_AMT": 178589.46346657,
+          "HOLD_RATIO_TOTAL": 35.24676466,
+          "FREEHOLD_RATIO_TOTAL": 35.25012546
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 281833,
+          "TOTAL_NUM_RATIO": -19.6327,
+          "AVG_FREE_SHARES": 5384,
+          "AVG_FREESHARES_RATIO": 24.428651009641,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 37.657829911,
+          "AVG_HOLD_AMT": 202758.22091148,
+          "HOLD_RATIO_TOTAL": 38.90987477,
+          "FREEHOLD_RATIO_TOTAL": 38.91358485
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 350681,
+          "TOTAL_NUM_RATIO": 27.0464,
+          "AVG_FREE_SHARES": 4327,
+          "AVG_FREESHARES_RATIO": -21.288578508673,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 40.1250670431,
+          "AVG_HOLD_AMT": 173627.519433477,
+          "HOLD_RATIO_TOTAL": 36.43423782,
+          "FREEHOLD_RATIO_TOTAL": 36.43771184
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 276026,
+          "TOTAL_NUM_RATIO": -6.4566,
+          "AVG_FREE_SHARES": 5497,
+          "AVG_FREESHARES_RATIO": 6.902248338925,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 25.5913422366,
+          "AVG_HOLD_AMT": 140688.337840968,
+          "HOLD_RATIO_TOTAL": 38.03308549,
+          "FREEHOLD_RATIO_TOTAL": 38.03671197
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 295078,
+          "TOTAL_NUM_RATIO": -10.4802,
+          "AVG_FREE_SHARES": 5142,
+          "AVG_FREESHARES_RATIO": 11.707074061774,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 26.6941501497,
+          "AVG_HOLD_AMT": 137275.898098347,
+          "HOLD_RATIO_TOTAL": 38.01107721,
+          "FREEHOLD_RATIO_TOTAL": 38.01470159
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 329623,
+          "TOTAL_NUM_RATIO": 42.2328,
+          "AVG_FREE_SHARES": 4603,
+          "AVG_FREESHARES_RATIO": -29.691368199769,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 29.4662733255,
+          "AVG_HOLD_AMT": 135650.916143107,
+          "HOLD_RATIO_TOTAL": 39.02980635,
+          "FREEHOLD_RATIO_TOTAL": 39.03352787
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 231749,
+          "TOTAL_NUM_RATIO": -1.8678,
+          "AVG_FREE_SHARES": 6547,
+          "AVG_FREESHARES_RATIO": 1.903352333775,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 22.8251437029,
+          "AVG_HOLD_AMT": 149452.227373256,
+          "HOLD_RATIO_TOTAL": 42.99083708,
+          "FREEHOLD_RATIO_TOTAL": 42.99575656
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 236160,
+          "TOTAL_NUM_RATIO": 70.5915,
+          "AVG_FREE_SHARES": 6425,
+          "AVG_FREESHARES_RATIO": -41.361431094674,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 22.3265603979,
+          "AVG_HOLD_AMT": 143457.157568966,
+          "HOLD_RATIO_TOTAL": 43.65975008,
+          "FREEHOLD_RATIO_TOTAL": 43.6647461
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-09-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-06-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-05-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2026-01-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-08-20 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-08-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-06-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-01-22 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-01-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2025-01-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2024-11-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2023-11-14 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2023-11-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2023-05-29 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2022-11-04 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2022-10-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-11-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-11-02 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-06-22 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-06-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2020-11-12 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2020-11-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2020-09-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2020-09-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "END_DATE": "2020-08-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "HOLDER_NAME": "石明达",
+          "HOLD_RATIO": 0.0041
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "LIFT_DATE": "2027-03-16 00:00:00",
+          "LIFT_NUM": 76200794,
+          "LIFT_TYPE": "定向增发机构配售股份",
+          "TOTAL_SHARES_RATIO": 4.78,
+          "UNLIMITED_A_SHARES_RATIO": 5.02
+        }
+      ],
+      "sdltgd": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "南通华达微电子集团股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 285344715,
+          "FREE_HOLDNUM_RATIO": 18.80419764544,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "国家集成电路产业投资基金股份有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 74280645,
+          "FREE_HOLDNUM_RATIO": 4.89508954042,
+          "HOLD_NUM_CHANGE": "-1599100",
+          "CHANGE_RATIO": -2.10741351
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 52295782,
+          "FREE_HOLDNUM_RATIO": 3.446288538236,
+          "HOLD_NUM_CHANGE": "-6761252",
+          "CHANGE_RATIO": -11.44868196
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "苏州园丰资本管理有限公司-苏州工业园区产业投资基金(有限合伙)",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 14637347,
+          "FREE_HOLDNUM_RATIO": 0.964600188908,
+          "HOLD_NUM_CHANGE": "-540018",
+          "CHANGE_RATIO": -3.55804845
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国光大银行股份有限公司-兴全商业模式优选混合型证券投资基金(LOF)",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 11481684,
+          "FREE_HOLDNUM_RATIO": 0.756642208139,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "中国建设银行股份有限公司-华夏国证半导体芯片交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 10452313,
+          "FREE_HOLDNUM_RATIO": 0.688806728045,
+          "HOLD_NUM_CHANGE": "1125836",
+          "CHANGE_RATIO": 12.07139631
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+          "HOLDER_TYPE": "保险产品",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 10034447,
+          "FREE_HOLDNUM_RATIO": 0.661269386576,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "招商银行股份有限公司-兴全合润混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 8318821,
+          "FREE_HOLDNUM_RATIO": 0.548209747852,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "阿布达比投资局-自有资金",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6380766,
+          "FREE_HOLDNUM_RATIO": 0.420492052896,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国人寿保险股份有限公司-分红-个人分红-005L-FH002沪",
+          "HOLDER_TYPE": "保险产品",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6193000,
+          "FREE_HOLDNUM_RATIO": 0.408118286046,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 479419520,
+          "LIMITED_SHARES": 76345484,
+          "OTHER_UNLIMITED_SHARES": 1038032702,
+          "HOLD_NUM_RATIO": 30.08,
+          "LIMITED_SHARES_RATIO": 4.79,
+          "UNLIMITED_SHARES_RATIO": 65.13
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "南通华达微电子集团股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 285344715,
+          "HOLD_NUM_RATIO": 17.9,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "国家集成电路产业投资基金股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 74280645,
+          "HOLD_NUM_RATIO": 4.66,
+          "HOLD_NUM_CHANGE": "-1599100",
+          "CHANGE_RATIO": -2.10741351
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 52295782,
+          "HOLD_NUM_RATIO": 3.28,
+          "HOLD_NUM_CHANGE": "-6761252",
+          "CHANGE_RATIO": -11.44868196
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "中国光大银行股份有限公司-兴全商业模式优选混合型证券投资基金(LOF)",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 17801655,
+          "HOLD_NUM_RATIO": 1.12,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "招商银行股份有限公司-兴全合润混合型证券投资基金",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 15722215,
+          "HOLD_NUM_RATIO": 0.99,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "苏州园丰资本管理有限公司-苏州工业园区产业投资基金(有限合伙)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 14637347,
+          "HOLD_NUM_RATIO": 0.92,
+          "HOLD_NUM_CHANGE": "-540018",
+          "CHANGE_RATIO": -3.55804845
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国建设银行股份有限公司-华夏国证半导体芯片交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 10452313,
+          "HOLD_NUM_RATIO": 0.66,
+          "HOLD_NUM_CHANGE": "1125836",
+          "CHANGE_RATIO": 12.07139631
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中国人寿保险股份有限公司-传统-普通保险产品-005L-CT001沪",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 10034447,
+          "HOLD_NUM_RATIO": 0.63,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "华芯鼎新(北京)股权投资基金(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 9028530,
+          "HOLD_NUM_RATIO": 0.57,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "阿布达比投资局-自有资金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6380766,
+          "HOLD_NUM_RATIO": 0.4,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 101,
+          "TOTAL_FREE_SHARES": 523638270,
+          "TOTAL_SHARES_RATIO": 34.50772708,
+          "ALL_SHARES_RATIO": 32.85475113
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 94,
+          "TOTAL_FREE_SHARES": 74471568,
+          "TOTAL_SHARES_RATIO": 4.90767143,
+          "ALL_SHARES_RATIO": 4.67258596
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 6380766,
+          "TOTAL_SHARES_RATIO": 0.42049205,
+          "ALL_SHARES_RATIO": 0.4003498
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "05",
+          "TOTAL_ORG_NUM": 2,
+          "TOTAL_FREE_SHARES": 16227447,
+          "TOTAL_SHARES_RATIO": 1.06938768,
+          "ALL_SHARES_RATIO": 1.01816228
+        },
+        {
+          "SECUCODE": "002156.SZ",
+          "SECURITY_CODE": "002156",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 426558489,
+          "TOTAL_SHARES_RATIO": 28.11017592,
+          "ALL_SHARES_RATIO": 26.76365309
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "163415",
+          "HOLDER_NAME": "兴全商业模式混合(LOF)A",
+          "TOTAL_SHARES": 17801655,
+          "HOLD_VALUE": 1012914169.5,
+          "TOTALSHARES_RATIO": 1.11693315,
+          "FREESHARES_RATIO": 1.17312787,
+          "FREE_MARKET_CAP": 1012914169.5,
+          "FREE_SHARES": 17801655,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "163415",
+          "FUND_DERIVECODE": "163415.SZ",
+          "NETVALUE_RATIO": 6.16
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "163406",
+          "HOLDER_NAME": "兴全合润混合A",
+          "TOTAL_SHARES": 15722215,
+          "HOLD_VALUE": 894594033.5,
+          "TOTALSHARES_RATIO": 0.98646239,
+          "FREESHARES_RATIO": 1.03609292,
+          "FREE_MARKET_CAP": 894594033.5,
+          "FREE_SHARES": 15722215,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "163406",
+          "FUND_DERIVECODE": "163406.SZ",
+          "NETVALUE_RATIO": 4.63
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159995",
+          "HOLDER_NAME": "华夏国证半导体芯片ETF",
+          "TOTAL_SHARES": 10452313,
+          "HOLD_VALUE": 594736609.7,
+          "TOTALSHARES_RATIO": 0.65581177,
+          "FREESHARES_RATIO": 0.68880673,
+          "FREE_MARKET_CAP": 594736609.7,
+          "FREE_SHARES": 10452313,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "159995",
+          "FUND_DERIVECODE": "159995.SZ",
+          "NETVALUE_RATIO": 2.29
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "015967",
+          "HOLDER_NAME": "永赢半导体产业智选混合发起A",
+          "TOTAL_SHARES": 6000000,
+          "HOLD_VALUE": 341400000,
+          "TOTALSHARES_RATIO": 0.37645932,
+          "FREESHARES_RATIO": 0.3953996,
+          "FREE_MARKET_CAP": 341400000,
+          "FREE_SHARES": 6000000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "015967",
+          "FUND_DERIVECODE": "015967.OF",
+          "NETVALUE_RATIO": 7.5
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "001511",
+          "HOLDER_NAME": "兴全新视野定期开放混合型发起式",
+          "TOTAL_SHARES": 5870814,
+          "HOLD_VALUE": 334049316.6,
+          "TOTALSHARES_RATIO": 0.36835377,
+          "FREESHARES_RATIO": 0.38688625,
+          "FREE_MARKET_CAP": 334049316.6,
+          "FREE_SHARES": 5870814,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "001511",
+          "FUND_DERIVECODE": "001511.OF",
+          "NETVALUE_RATIO": 4.54
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "019602",
+          "HOLDER_NAME": "鹏华精新添利债券A",
+          "TOTAL_SHARES": 2750290,
+          "HOLD_VALUE": 156491501,
+          "TOTALSHARES_RATIO": 0.17256205,
+          "FREESHARES_RATIO": 0.18124393,
+          "FREE_MARKET_CAP": 156491501,
+          "FREE_SHARES": 2750290,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "019602",
+          "FUND_DERIVECODE": "019602.OF",
+          "NETVALUE_RATIO": 0.76
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "006839",
+          "HOLDER_NAME": "安信聚利增强债券A",
+          "TOTAL_SHARES": 2170700,
+          "HOLD_VALUE": 123512830,
+          "TOTALSHARES_RATIO": 0.13619671,
+          "FREESHARES_RATIO": 0.14304898,
+          "FREE_MARKET_CAP": 123512830,
+          "FREE_SHARES": 2170700,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "006839",
+          "FUND_DERIVECODE": "006839.OF",
+          "NETVALUE_RATIO": 0.62
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "026642",
+          "HOLDER_NAME": "富国数字经济混合A",
+          "TOTAL_SHARES": 1250000,
+          "HOLD_VALUE": 71125000,
+          "TOTALSHARES_RATIO": 0.07842902,
+          "FREESHARES_RATIO": 0.08237492,
+          "FREE_MARKET_CAP": 71125000,
+          "FREE_SHARES": 1250000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "026642",
+          "FUND_DERIVECODE": "026642.OF",
+          "NETVALUE_RATIO": 5.31
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "169101",
+          "HOLDER_NAME": "东方红睿丰混合(LOF)",
+          "TOTAL_SHARES": 1246454,
+          "HOLD_VALUE": 70923232.6,
+          "TOTALSHARES_RATIO": 0.07820654,
+          "FREESHARES_RATIO": 0.08214124,
+          "FREE_MARKET_CAP": 70923232.6,
+          "FREE_SHARES": 1246454,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "169101",
+          "FUND_DERIVECODE": "169101.SZ",
+          "NETVALUE_RATIO": 4.46
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "012650",
+          "HOLDER_NAME": "博时半导体主题混合A",
+          "TOTAL_SHARES": 1104900,
+          "HOLD_VALUE": 62868810,
+          "TOTALSHARES_RATIO": 0.06932498,
+          "FREESHARES_RATIO": 0.07281284,
+          "FREE_MARKET_CAP": 62868810,
+          "FREE_SHARES": 1104900,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "012650",
+          "FUND_DERIVECODE": "012650.OF",
+          "NETVALUE_RATIO": 4.57
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "022003",
+          "HOLDER_NAME": "博道大盘成长股票A",
+          "TOTAL_SHARES": 838300,
+          "HOLD_VALUE": 47699270,
+          "TOTALSHARES_RATIO": 0.05259764,
+          "FREESHARES_RATIO": 0.05524391,
+          "FREE_MARKET_CAP": 47699270,
+          "FREE_SHARES": 838300,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "022003",
+          "FUND_DERIVECODE": "022003.OF",
+          "NETVALUE_RATIO": 2.25
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "020442",
+          "HOLDER_NAME": "易米远见价值一年定开混合A",
+          "TOTAL_SHARES": 758397,
+          "HOLD_VALUE": 43152789.3,
+          "TOTALSHARES_RATIO": 0.04758427,
+          "FREESHARES_RATIO": 0.04997831,
+          "FREE_MARKET_CAP": 43152789.3,
+          "FREE_SHARES": 758397,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "020442",
+          "FUND_DERIVECODE": "020442.OF",
+          "NETVALUE_RATIO": 5.33
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "210014",
+          "HOLDER_NAME": "金鹰元丰债券A",
+          "TOTAL_SHARES": 720000,
+          "HOLD_VALUE": 40968000,
+          "TOTALSHARES_RATIO": 0.04517512,
+          "FREESHARES_RATIO": 0.04744795,
+          "FREE_MARKET_CAP": 40968000,
+          "FREE_SHARES": 720000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "210014",
+          "FUND_DERIVECODE": "210014.OF",
+          "NETVALUE_RATIO": 1.02
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "010792",
+          "HOLDER_NAME": "华安成长先锋混合A",
+          "TOTAL_SHARES": 643026,
+          "HOLD_VALUE": 36588179.4,
+          "TOTALSHARES_RATIO": 0.04034552,
+          "FREESHARES_RATIO": 0.04237537,
+          "FREE_MARKET_CAP": 36588179.4,
+          "FREE_SHARES": 643026,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "010792",
+          "FUND_DERIVECODE": "010792.OF",
+          "NETVALUE_RATIO": 4.19
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "018442",
+          "HOLDER_NAME": "汇添富成长领航混合A",
+          "TOTAL_SHARES": 621900,
+          "HOLD_VALUE": 35386110,
+          "TOTALSHARES_RATIO": 0.03902001,
+          "FREESHARES_RATIO": 0.04098317,
+          "FREE_MARKET_CAP": 35386110,
+          "FREE_SHARES": 621900,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "018442",
+          "FUND_DERIVECODE": "018442.OF",
+          "NETVALUE_RATIO": 3.71
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "010923",
+          "HOLDER_NAME": "永赢鑫欣混合A",
+          "TOTAL_SHARES": 520000,
+          "HOLD_VALUE": 29588000,
+          "TOTALSHARES_RATIO": 0.03262647,
+          "FREESHARES_RATIO": 0.03426797,
+          "FREE_MARKET_CAP": 29588000,
+          "FREE_SHARES": 520000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "010923",
+          "FUND_DERIVECODE": "010923.OF",
+          "NETVALUE_RATIO": 0.8
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "003026",
+          "HOLDER_NAME": "安信新价值混合A",
+          "TOTAL_SHARES": 463300,
+          "HOLD_VALUE": 26361770,
+          "TOTALSHARES_RATIO": 0.02906893,
+          "FREESHARES_RATIO": 0.03053144,
+          "FREE_MARKET_CAP": 26361770,
+          "FREE_SHARES": 463300,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "003026",
+          "FUND_DERIVECODE": "003026.OF",
+          "NETVALUE_RATIO": 0.63
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "002986",
+          "HOLDER_NAME": "泰康丰盈债券A",
+          "TOTAL_SHARES": 447500,
+          "HOLD_VALUE": 25462750,
+          "TOTALSHARES_RATIO": 0.02807759,
+          "FREESHARES_RATIO": 0.02949022,
+          "FREE_MARKET_CAP": 25462750,
+          "FREE_SHARES": 447500,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "002986",
+          "FUND_DERIVECODE": "002986.OF",
+          "NETVALUE_RATIO": 0.73
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "240012",
+          "HOLDER_NAME": "华宝增强收益债券A",
+          "TOTAL_SHARES": 441500,
+          "HOLD_VALUE": 25121350,
+          "TOTALSHARES_RATIO": 0.02770113,
+          "FREESHARES_RATIO": 0.02909482,
+          "FREE_MARKET_CAP": 25121350,
+          "FREE_SHARES": 441500,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "240012",
+          "FUND_DERIVECODE": "240012.OF",
+          "NETVALUE_RATIO": 0.54
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "590008",
+          "HOLDER_NAME": "中邮战略新兴产业混合A",
+          "TOTAL_SHARES": 439944,
+          "HOLD_VALUE": 25032813.6,
+          "TOTALSHARES_RATIO": 0.0276035,
+          "FREESHARES_RATIO": 0.02899228,
+          "FREE_MARKET_CAP": 25032813.6,
+          "FREE_SHARES": 439944,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "590008",
+          "FUND_DERIVECODE": "590008.OF",
+          "NETVALUE_RATIO": 3.19
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "021779",
+          "HOLDER_NAME": "东方红成长先锋混合A",
+          "TOTAL_SHARES": 369900,
+          "HOLD_VALUE": 21047310,
+          "TOTALSHARES_RATIO": 0.02320872,
+          "FREESHARES_RATIO": 0.02437639,
+          "FREE_MARKET_CAP": 21047310,
+          "FREE_SHARES": 369900,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "021779",
+          "FUND_DERIVECODE": "021779.OF",
+          "NETVALUE_RATIO": 4.26
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "008475",
+          "HOLDER_NAME": "招商民安增益债券A",
+          "TOTAL_SHARES": 237500,
+          "HOLD_VALUE": 13513750,
+          "TOTALSHARES_RATIO": 0.01490151,
+          "FREESHARES_RATIO": 0.01565123,
+          "FREE_MARKET_CAP": 13513750,
+          "FREE_SHARES": 237500,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "008475",
+          "FUND_DERIVECODE": "008475.OF",
+          "NETVALUE_RATIO": 0.76
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159546",
+          "HOLDER_NAME": "国泰中证全指集成电路ETF",
+          "TOTAL_SHARES": 225960,
+          "HOLD_VALUE": 12857124,
+          "TOTALSHARES_RATIO": 0.01417746,
+          "FREESHARES_RATIO": 0.01489075,
+          "FREE_MARKET_CAP": 12857124,
+          "FREE_SHARES": 225960,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "159546",
+          "FUND_DERIVECODE": "159546.SZ",
+          "NETVALUE_RATIO": 2.39
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "011868",
+          "HOLDER_NAME": "中信建投远见回报A",
+          "TOTAL_SHARES": 225000,
+          "HOLD_VALUE": 12802500,
+          "TOTALSHARES_RATIO": 0.01411722,
+          "FREESHARES_RATIO": 0.01482748,
+          "FREE_MARKET_CAP": 12802500,
+          "FREE_SHARES": 225000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "011868",
+          "FUND_DERIVECODE": "011868.OF",
+          "NETVALUE_RATIO": 6.2
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "026890",
+          "HOLDER_NAME": "兴合产业优选混合发起式A",
+          "TOTAL_SHARES": 220600,
+          "HOLD_VALUE": 12552140,
+          "TOTALSHARES_RATIO": 0.01384115,
+          "FREESHARES_RATIO": 0.01453753,
+          "FREE_MARKET_CAP": 12552140,
+          "FREE_SHARES": 220600,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "026890",
+          "FUND_DERIVECODE": "026890.OF",
+          "NETVALUE_RATIO": 7.1
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "015527",
+          "HOLDER_NAME": "弘毅远方汽车产业升级混合A",
+          "TOTAL_SHARES": 218000,
+          "HOLD_VALUE": 12404200,
+          "TOTALSHARES_RATIO": 0.01367802,
+          "FREESHARES_RATIO": 0.01436619,
+          "FREE_MARKET_CAP": 12404200,
+          "FREE_SHARES": 218000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "015527",
+          "FUND_DERIVECODE": "015527.OF",
+          "NETVALUE_RATIO": 4.08
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "660005",
+          "HOLDER_NAME": "农银中小盘混合",
+          "TOTAL_SHARES": 189800,
+          "HOLD_VALUE": 10799620,
+          "TOTALSHARES_RATIO": 0.01190866,
+          "FREESHARES_RATIO": 0.01250781,
+          "FREE_MARKET_CAP": 10799620,
+          "FREE_SHARES": 189800,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "660005",
+          "FUND_DERIVECODE": "660005.OF",
+          "NETVALUE_RATIO": 2.02
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "519993",
+          "HOLDER_NAME": "长信增利动态策略混合",
+          "TOTAL_SHARES": 182200,
+          "HOLD_VALUE": 10367180,
+          "TOTALSHARES_RATIO": 0.01143181,
+          "FREESHARES_RATIO": 0.01200697,
+          "FREE_MARKET_CAP": 10367180,
+          "FREE_SHARES": 182200,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "519993",
+          "FUND_DERIVECODE": "519993.OF",
+          "NETVALUE_RATIO": 4.02
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "000522",
+          "HOLDER_NAME": "华润元大信息传媒科技混合A",
+          "TOTAL_SHARES": 181400,
+          "HOLD_VALUE": 10321660,
+          "TOTALSHARES_RATIO": 0.01138162,
+          "FREESHARES_RATIO": 0.01195425,
+          "FREE_MARKET_CAP": 10321660,
+          "FREE_SHARES": 181400,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "000522",
+          "FUND_DERIVECODE": "000522.OF",
+          "NETVALUE_RATIO": 4.23
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "021241",
+          "HOLDER_NAME": "永赢逸享债券A",
+          "TOTAL_SHARES": 180000,
+          "HOLD_VALUE": 10242000,
+          "TOTALSHARES_RATIO": 0.01129378,
+          "FREESHARES_RATIO": 0.01186199,
+          "FREE_MARKET_CAP": 10242000,
+          "FREE_SHARES": 180000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "021241",
+          "FUND_DERIVECODE": "021241.OF",
+          "NETVALUE_RATIO": 0.59
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "562820",
+          "HOLDER_NAME": "嘉实中证全指集成电路ETF",
+          "TOTAL_SHARES": 158200,
+          "HOLD_VALUE": 9001580,
+          "TOTALSHARES_RATIO": 0.00992598,
+          "FREESHARES_RATIO": 0.01042537,
+          "FREE_MARKET_CAP": 9001580,
+          "FREE_SHARES": 158200,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "562820",
+          "FUND_DERIVECODE": "562820.SH",
+          "NETVALUE_RATIO": 2.38
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "018611",
+          "HOLDER_NAME": "鹏华高端装备一年持有期混合A",
+          "TOTAL_SHARES": 150500,
+          "HOLD_VALUE": 8563450,
+          "TOTALSHARES_RATIO": 0.00944285,
+          "FREESHARES_RATIO": 0.00991794,
+          "FREE_MARKET_CAP": 8563450,
+          "FREE_SHARES": 150500,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "018611",
+          "FUND_DERIVECODE": "018611.OF",
+          "NETVALUE_RATIO": 8.97
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "002501",
+          "HOLDER_NAME": "银华远景债券A",
+          "TOTAL_SHARES": 97200,
+          "HOLD_VALUE": 5530680,
+          "TOTALSHARES_RATIO": 0.00609864,
+          "FREESHARES_RATIO": 0.00640547,
+          "FREE_MARKET_CAP": 5530680,
+          "FREE_SHARES": 97200,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "002501",
+          "FUND_DERIVECODE": "002501.OF",
+          "NETVALUE_RATIO": 0.37
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "003516",
+          "HOLDER_NAME": "国泰融安多策略灵活配置混合A",
+          "TOTAL_SHARES": 89500,
+          "HOLD_VALUE": 5092550,
+          "TOTALSHARES_RATIO": 0.00561552,
+          "FREESHARES_RATIO": 0.00589804,
+          "FREE_MARKET_CAP": 5092550,
+          "FREE_SHARES": 89500,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "003516",
+          "FUND_DERIVECODE": "003516.OF",
+          "NETVALUE_RATIO": 1.63
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "027068",
+          "HOLDER_NAME": "中加科技先锋智选混合发起式A",
+          "TOTAL_SHARES": 84000,
+          "HOLD_VALUE": 4779600,
+          "TOTALSHARES_RATIO": 0.00527043,
+          "FREESHARES_RATIO": 0.00553559,
+          "FREE_MARKET_CAP": 4779600,
+          "FREE_SHARES": 84000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "027068",
+          "FUND_DERIVECODE": "027068.OF",
+          "NETVALUE_RATIO": 8.05
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "023044",
+          "HOLDER_NAME": "太平科技先锋混合发起式A",
+          "TOTAL_SHARES": 80000,
+          "HOLD_VALUE": 4552000,
+          "TOTALSHARES_RATIO": 0.00501946,
+          "FREESHARES_RATIO": 0.00527199,
+          "FREE_MARKET_CAP": 4552000,
+          "FREE_SHARES": 80000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "023044",
+          "FUND_DERIVECODE": "023044.OF",
+          "NETVALUE_RATIO": 6.34
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "000810",
+          "HOLDER_NAME": "富国收益增强债券A",
+          "TOTAL_SHARES": 80000,
+          "HOLD_VALUE": 4552000,
+          "TOTALSHARES_RATIO": 0.00501946,
+          "FREESHARES_RATIO": 0.00527199,
+          "FREE_MARKET_CAP": 4552000,
+          "FREE_SHARES": 80000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "000810",
+          "FUND_DERIVECODE": "000810.OF",
+          "NETVALUE_RATIO": 0.47
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "050014",
+          "HOLDER_NAME": "博时创业成长混合A",
+          "TOTAL_SHARES": 76000,
+          "HOLD_VALUE": 4324400,
+          "TOTALSHARES_RATIO": 0.00476848,
+          "FREESHARES_RATIO": 0.00500839,
+          "FREE_MARKET_CAP": 4324400,
+          "FREE_SHARES": 76000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "050014",
+          "FUND_DERIVECODE": "050014.OF",
+          "NETVALUE_RATIO": 3.13
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "020440",
+          "HOLDER_NAME": "东兴数字经济混合发起A",
+          "TOTAL_SHARES": 73800,
+          "HOLD_VALUE": 4199220,
+          "TOTALSHARES_RATIO": 0.00463045,
+          "FREESHARES_RATIO": 0.00486342,
+          "FREE_MARKET_CAP": 4199220,
+          "FREE_SHARES": 73800,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "020440",
+          "FUND_DERIVECODE": "020440.OF",
+          "NETVALUE_RATIO": 5.84
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "002768",
+          "HOLDER_NAME": "华安安进灵活配置混合发起式A",
+          "TOTAL_SHARES": 69800,
+          "HOLD_VALUE": 3971620,
+          "TOTALSHARES_RATIO": 0.00437948,
+          "FREESHARES_RATIO": 0.00459982,
+          "FREE_MARKET_CAP": 3971620,
+          "FREE_SHARES": 69800,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "002768",
+          "FUND_DERIVECODE": "002768.OF",
+          "NETVALUE_RATIO": 4.79
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "021202",
+          "HOLDER_NAME": "汇添富均衡回报混合发起式A",
+          "TOTAL_SHARES": 62400,
+          "HOLD_VALUE": 3550560,
+          "TOTALSHARES_RATIO": 0.00391518,
+          "FREESHARES_RATIO": 0.00411216,
+          "FREE_MARKET_CAP": 3550560,
+          "FREE_SHARES": 62400,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "021202",
+          "FUND_DERIVECODE": "021202.OF",
+          "NETVALUE_RATIO": 4.58
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "014356",
+          "HOLDER_NAME": "长信企业成长三年持有混合A",
+          "TOTAL_SHARES": 58700,
+          "HOLD_VALUE": 3340030,
+          "TOTALSHARES_RATIO": 0.00368303,
+          "FREESHARES_RATIO": 0.00386833,
+          "FREE_MARKET_CAP": 3340030,
+          "FREE_SHARES": 58700,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "014356",
+          "FUND_DERIVECODE": "014356.OF",
+          "NETVALUE_RATIO": 4.17
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "004265",
+          "HOLDER_NAME": "金鹰民丰回报混合",
+          "TOTAL_SHARES": 58000,
+          "HOLD_VALUE": 3300200,
+          "TOTALSHARES_RATIO": 0.00363911,
+          "FREESHARES_RATIO": 0.0038222,
+          "FREE_MARKET_CAP": 3300200,
+          "FREE_SHARES": 58000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "004265",
+          "FUND_DERIVECODE": "004265.OF",
+          "NETVALUE_RATIO": 3.02
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "010925",
+          "HOLDER_NAME": "兴银科技增长1个月滚动持有混合A",
+          "TOTAL_SHARES": 54400,
+          "HOLD_VALUE": 3095360,
+          "TOTALSHARES_RATIO": 0.00341323,
+          "FREESHARES_RATIO": 0.00358496,
+          "FREE_MARKET_CAP": 3095360,
+          "FREE_SHARES": 54400,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "010925",
+          "FUND_DERIVECODE": "010925.OF",
+          "NETVALUE_RATIO": 4.07
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "002681",
+          "HOLDER_NAME": "金鹰元和混合A",
+          "TOTAL_SHARES": 54300,
+          "HOLD_VALUE": 3089670,
+          "TOTALSHARES_RATIO": 0.00340696,
+          "FREESHARES_RATIO": 0.00357837,
+          "FREE_MARKET_CAP": 3089670,
+          "FREE_SHARES": 54300,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "002681",
+          "FUND_DERIVECODE": "002681.OF",
+          "NETVALUE_RATIO": 4.92
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "002776",
+          "HOLDER_NAME": "招商安荣灵活配置混合A",
+          "TOTAL_SHARES": 47000,
+          "HOLD_VALUE": 2674300,
+          "TOTALSHARES_RATIO": 0.00294893,
+          "FREESHARES_RATIO": 0.0030973,
+          "FREE_MARKET_CAP": 2674300,
+          "FREE_SHARES": 47000,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "002776",
+          "FUND_DERIVECODE": "002776.OF",
+          "NETVALUE_RATIO": 3.63
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "010375",
+          "HOLDER_NAME": "国金鑫悦经济新动能A",
+          "TOTAL_SHARES": 44800,
+          "HOLD_VALUE": 2549120,
+          "TOTALSHARES_RATIO": 0.0028109,
+          "FREESHARES_RATIO": 0.00295232,
+          "FREE_MARKET_CAP": 2549120,
+          "FREE_SHARES": 44800,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "010375",
+          "FUND_DERIVECODE": "010375.OF",
+          "NETVALUE_RATIO": 6.74
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "002389",
+          "HOLDER_NAME": "招商安德灵活配置混合A",
+          "TOTAL_SHARES": 42600,
+          "HOLD_VALUE": 2423940,
+          "TOTALSHARES_RATIO": 0.00267286,
+          "FREESHARES_RATIO": 0.00280734,
+          "FREE_MARKET_CAP": 2423940,
+          "FREE_SHARES": 42600,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "002389",
+          "FUND_DERIVECODE": "002389.OF",
+          "NETVALUE_RATIO": 3.69
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "020042",
+          "HOLDER_NAME": "路博迈恒享债券A",
+          "TOTAL_SHARES": 41600,
+          "HOLD_VALUE": 2367040,
+          "TOTALSHARES_RATIO": 0.00261012,
+          "FREESHARES_RATIO": 0.00274144,
+          "FREE_MARKET_CAP": 2367040,
+          "FREE_SHARES": 41600,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "020042",
+          "FUND_DERIVECODE": "020042.OF",
+          "NETVALUE_RATIO": 0.68
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002156.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "022995",
+          "HOLDER_NAME": "中海科技创新混合A",
+          "TOTAL_SHARES": 39900,
+          "HOLD_VALUE": 2270310,
+          "TOTALSHARES_RATIO": 0.00250345,
+          "FREESHARES_RATIO": 0.00262941,
+          "FREE_MARKET_CAP": 2270310,
+          "FREE_SHARES": 39900,
+          "SECURITY_CODE": "002156",
+          "FUND_CODE": "022995",
+          "FUND_DERIVECODE": "022995.OF",
+          "NETVALUE_RATIO": 4.61
+        }
+      ]
+    }
+  },
+  "raw_hash": "366a26bb19fd7f3f"
+}

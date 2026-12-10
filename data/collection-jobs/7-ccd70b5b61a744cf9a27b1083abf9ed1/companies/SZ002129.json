@@ -1,0 +1,1336 @@
+{
+  "company_id": "SZ002129",
+  "code": "002129",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:25+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ002129",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ002129"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "SECURITY_NAME_ABBR": "TCL中环",
+          "ORG_CODE": "10092805",
+          "ORG_NAME": "TCL中环新能源科技股份有限公司",
+          "ORG_NAME_EN": "TCL Zhonghuan Renewable Energy Technology Co.,Ltd.",
+          "FORMERNAME": "中环股份",
+          "STR_CODEA": "002129",
+          "STR_NAMEA": "TCL中环",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "电气设备-电源设备-太阳能",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-电气机械和器材制造业",
+          "PRESIDENT": "欧阳洪平",
+          "LEGAL_PERSON": "欧阳洪平",
+          "SECRETARY": "李丽娜",
+          "CHAIRMAN": "李东生",
+          "SECPRESENT": "田玲玲",
+          "INDEDIRECTORS": "章卫东,Aimin YAN,赵颖",
+          "ORG_TEL": "022-23789787",
+          "ORG_EMAIL": "tze@tzeco.com",
+          "ORG_FAX": "022-23789786",
+          "ORG_WEB": "www.tzeco.com",
+          "ADDRESS": "天津新技术产业园区华苑产业区(环外)海泰南道10号",
+          "REG_ADDRESS": "天津新技术产业园区华苑产业区(环外)海泰东路12号",
+          "PROVINCE": "天津",
+          "ADDRESS_POSTCODE": "300384",
+          "REG_CAPITAL": 404310.3887,
+          "REG_NUM": "911200001034137808",
+          "EMP_NUM": 12598,
+          "TATOLNUMBER": 12,
+          "LAW_FIRM": "北京市嘉源律师事务所",
+          "ACCOUNTFIRM_NAME": "容诚会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    TCL中环新能源科技股份有限公司创立于1958年,是全球领先的光伏材料制造商,光伏电池组件供应商,智慧光伏解决方案服务商。公司始终秉持“为人类奉献蓝天和白云”的绿色生态理念,坚持创新驱动发展,始终引领行业先进技术、先进制造方式的产业化应用,不断推动光伏行业技术革新,实现全球绿色能源产业的高质量、可持续、跨越式发展。",
+          "BUSINESS_SCOPE": "半导体材料、半导体器件、电子元件的制造、加工、批发、零售;电子仪器、设备整机及零部件制造、加工、批发、零售;房屋租赁;经营本企业自产产品及技术的出口业务和本企业所需的机械设备、零配件、原辅材料及技术的进口业务;太阳能电池、组件的研发、制造、销售;光伏发电系统及部件的制造、安装、销售;光伏电站运营。(依法须经批准的项目,经相关部门批准后方可开展经营活动)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "FOUND_DATE": "1988-12-21 00:00:00",
+          "LISTING_DATE": "2007-04-20 00:00:00",
+          "AFTER_ISSUE_PE": 29.96,
+          "ONLINE_ISSUE_DATE": "2007-04-06 00:00:00",
+          "ISSUE_WAY": "网下询价配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 100000000,
+          "ISSUE_PRICE": 5.81,
+          "DEC_SUMISSUEFEE": 24403700,
+          "TOTAL_FUNDS": 581000000,
+          "NET_RAISE_FUNDS": 556596300,
+          "OPEN_PRICE": 16.8,
+          "CLOSE_PRICE": 17.37,
+          "TURNOVERRATE": 64.7214,
+          "HIGH_PRICE": 18,
+          "OFFLINE_VAP_RATIO": 0.4944987,
+          "ONLINE_ISSUE_LWR": 0.13191941
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 272357,
+          "TOTAL_NUM_RATIO": -23.0025,
+          "AVG_FREE_SHARES": 14832,
+          "AVG_FREESHARES_RATIO": 29.877595470691,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 9.2,
+          "AVG_HOLD_AMT": 136459.816595131,
+          "HOLD_RATIO_TOTAL": 37.30325211,
+          "FREEHOLD_RATIO_TOTAL": 37.33413541
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 353722,
+          "TOTAL_NUM_RATIO": 22.4613,
+          "AVG_FREE_SHARES": 11420,
+          "AVG_FREESHARES_RATIO": -18.343948878612,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 12.02,
+          "AVG_HOLD_AMT": 137273.65081957,
+          "HOLD_RATIO_TOTAL": 37.31261504,
+          "FREEHOLD_RATIO_TOTAL": 37.34453676
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 288844,
+          "TOTAL_NUM_RATIO": -4.9921,
+          "AVG_FREE_SHARES": 13986,
+          "AVG_FREESHARES_RATIO": 5.254393374971,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 8.78,
+          "AVG_HOLD_AMT": 122797.311503787,
+          "HOLD_RATIO_TOTAL": 37.41287378,
+          "FREEHOLD_RATIO_TOTAL": 37.44376862
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-02-28 00:00:00",
+          "HOLDER_TOTAL_NUM": 304021,
+          "TOTAL_NUM_RATIO": 19.209,
+          "AVG_FREE_SHARES": 13287,
+          "AVG_FREESHARES_RATIO": -16.113689514869,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 10.32,
+          "AVG_HOLD_AMT": 137130.420385434,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 255032,
+          "TOTAL_NUM_RATIO": 0.4063,
+          "AVG_FREE_SHARES": 15840,
+          "AVG_FREESHARES_RATIO": -0.411064467812,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 8.57,
+          "AVG_HOLD_AMT": 135751.250376423,
+          "HOLD_RATIO_TOTAL": 38.40098561,
+          "FREEHOLD_RATIO_TOTAL": 38.43269641
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2025-11-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 254000,
+          "TOTAL_NUM_RATIO": 4.2488,
+          "AVG_FREE_SHARES": 15905,
+          "AVG_FREESHARES_RATIO": -4.075590551181,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 9.39,
+          "AVG_HOLD_AMT": 149354.226993189,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 243648,
+          "TOTAL_NUM_RATIO": 0.5115,
+          "AVG_FREE_SHARES": 16581,
+          "AVG_FREESHARES_RATIO": -0.508930916732,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 9.05,
+          "AVG_HOLD_AMT": 150062.221428659,
+          "HOLD_RATIO_TOTAL": 40.24606245,
+          "FREEHOLD_RATIO_TOTAL": 40.27670474
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 242408,
+          "TOTAL_NUM_RATIO": -5.2472,
+          "AVG_FREE_SHARES": 16666,
+          "AVG_FREESHARES_RATIO": 5.538450153447,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 7.68,
+          "AVG_HOLD_AMT": 127997.036443682,
+          "HOLD_RATIO_TOTAL": 39.60367288,
+          "FREEHOLD_RATIO_TOTAL": 39.63382608
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 255832,
+          "TOTAL_NUM_RATIO": -7.1083,
+          "AVG_FREE_SHARES": 15791,
+          "AVG_FREESHARES_RATIO": 7.652287438632,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 8.89,
+          "AVG_HOLD_AMT": 140387.921160918,
+          "HOLD_RATIO_TOTAL": 39.00769712,
+          "FREEHOLD_RATIO_TOTAL": 39.03764776
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 275409,
+          "TOTAL_NUM_RATIO": 3.4439,
+          "AVG_FREE_SHARES": 14669,
+          "AVG_FREESHARES_RATIO": -3.330278633309,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 8.87,
+          "AVG_HOLD_AMT": 130115.291695333,
+          "HOLD_RATIO_TOTAL": 38.68478522,
+          "FREEHOLD_RATIO_TOTAL": 38.71448792
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-10-30 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-09-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2023-10-25 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2023-03-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2022-05-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2022-04-12 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-10-29 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-06-18 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-03-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2021-01-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-12-14 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-12-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-08-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2020-01-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2019-12-25 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2019-12-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "END_DATE": "2018-08-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "HOLDER_NAME": null,
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [
+        {
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 103752210,
+          "HOLD_NUM_RATIO": 2.57,
+          "HOLD_CHANGE": "9052128",
+          "CHANGE_RATIO": 9.55873301,
+          "CHANGE_REASON": "临时公告"
+        },
+        {
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "上海信羲投资管理有限公司-上海信羲麒麟松一号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 48148858,
+          "HOLD_NUM_RATIO": 1.19,
+          "HOLD_CHANGE": "4474883",
+          "CHANGE_RATIO": 10.24610881,
+          "CHANGE_REASON": "临时公告"
+        },
+        {
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "深圳蓝宝石私募证券投资基金管理有限公司-蓝宝石鲲鹏1号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 32307300,
+          "HOLD_NUM_RATIO": 0.8,
+          "HOLD_CHANGE": "171400",
+          "CHANGE_RATIO": 0.53335989,
+          "CHANGE_REASON": "临时公告"
+        },
+        {
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "深圳蓝宝石私募证券投资基金管理有限公司-蓝宝石知行2号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 30214750,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_CHANGE": "-98800",
+          "CHANGE_RATIO": -0.32592685,
+          "CHANGE_REASON": "临时公告"
+        },
+        {
+          "END_DATE": "2026-09-28 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 96572767,
+          "HOLD_NUM_RATIO": 2.39,
+          "HOLD_CHANGE": "-49165841",
+          "CHANGE_RATIO": -33.73563236,
+          "CHANGE_REASON": "临时公告"
+        }
+      ],
+      "jjcg_date": [
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "TCL科技集团(天津)有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1106278267,
+          "FREE_HOLDNUM_RATIO": 27.384756460954,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "TCL科技集团股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 102999833,
+          "FREE_HOLDNUM_RATIO": 2.549652674524,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 94700082,
+          "FREE_HOLDNUM_RATIO": 2.344201056607,
+          "HOLD_NUM_CHANGE": "-1872685",
+          "CHANGE_RATIO": -1.93914398
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "上海信羲投资管理有限公司-上海信羲麒麟松一号私募证券投资基金",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 43673975,
+          "FREE_HOLDNUM_RATIO": 1.081103375826,
+          "HOLD_NUM_CHANGE": "6299400",
+          "CHANGE_RATIO": 16.8547736
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "深圳蓝宝石私募证券投资基金管理有限公司-蓝宝石鲲鹏1号私募证券投资基金",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 32135900,
+          "FREE_HOLDNUM_RATIO": 0.795490448836,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "深圳蓝宝石私募证券投资基金管理有限公司-蓝宝石知行2号私募证券投资基金",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 30313550,
+          "FREE_HOLDNUM_RATIO": 0.750380088789,
+          "HOLD_NUM_CHANGE": "300",
+          "CHANGE_RATIO": 0.00098967
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "柯妙容",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 29843550,
+          "FREE_HOLDNUM_RATIO": 0.738745732479,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "贾昭学",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 27552627,
+          "FREE_HOLDNUM_RATIO": 0.682036340007,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "柯允君",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 21273175,
+          "FREE_HOLDNUM_RATIO": 0.526595101706,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "雷皓钦",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 19438277,
+          "FREE_HOLDNUM_RATIO": 0.4811741291,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 1508209236,
+          "LIMITED_SHARES": 3344510,
+          "OTHER_UNLIMITED_SHARES": 2531550141,
+          "HOLD_NUM_RATIO": 37.3,
+          "LIMITED_SHARES_RATIO": 0.08,
+          "UNLIMITED_SHARES_RATIO": 62.61
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "TCL科技集团(天津)有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1106278267,
+          "HOLD_NUM_RATIO": 27.36,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 103752210,
+          "HOLD_NUM_RATIO": 2.57,
+          "HOLD_NUM_CHANGE": "9052128",
+          "CHANGE_RATIO": 9.55873301
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "TCL科技集团股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 102999833,
+          "HOLD_NUM_RATIO": 2.55,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "上海信羲投资管理有限公司-上海信羲麒麟松一号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 48148858,
+          "HOLD_NUM_RATIO": 1.19,
+          "HOLD_NUM_CHANGE": "4474883",
+          "CHANGE_RATIO": 10.24610881
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "TCL中环新能源科技股份有限公司回购专用证券账户",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 47402068,
+          "HOLD_NUM_RATIO": 1.17,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "深圳蓝宝石私募证券投资基金管理有限公司-蓝宝石鲲鹏1号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 32307300,
+          "HOLD_NUM_RATIO": 0.8,
+          "HOLD_NUM_CHANGE": "171400",
+          "CHANGE_RATIO": 0.53335989
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "深圳蓝宝石私募证券投资基金管理有限公司-蓝宝石知行2号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 30214750,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_NUM_CHANGE": "-98800",
+          "CHANGE_RATIO": -0.32592685
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "柯妙容",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 29843550,
+          "HOLD_NUM_RATIO": 0.74,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "深圳蓝宝石私募证券投资基金管理有限公司-蓝宝石全球视野私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 25278405,
+          "HOLD_NUM_RATIO": 0.63,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "柯允君",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 21273175,
+          "HOLD_NUM_RATIO": 0.53,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 31,
+          "TOTAL_FREE_SHARES": 1469151732,
+          "TOTAL_SHARES_RATIO": 36.36730791,
+          "ALL_SHARES_RATIO": 36.33722438
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 25,
+          "TOTAL_FREE_SHARES": 59050125,
+          "TOTAL_SHARES_RATIO": 1.4617238,
+          "ALL_SHARES_RATIO": 1.46051465
+        },
+        {
+          "SECUCODE": "002129.SZ",
+          "SECURITY_CODE": "002129",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 1410101607,
+          "TOTAL_SHARES_RATIO": 34.90558411,
+          "ALL_SHARES_RATIO": 34.87670973
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "011102",
+          "HOLDER_NAME": "天弘中证光伏A",
+          "TOTAL_SHARES": 18002831,
+          "HOLD_VALUE": 165626045.2,
+          "TOTALSHARES_RATIO": 0.44527253,
+          "FREESHARES_RATIO": 0.44564117,
+          "FREE_MARKET_CAP": 165626045.2,
+          "FREE_SHARES": 18002831,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "011102",
+          "FUND_DERIVECODE": "011102.OF",
+          "NETVALUE_RATIO": 3.13
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "515790",
+          "HOLDER_NAME": "华泰柏瑞中证光伏产业ETF",
+          "TOTAL_SHARES": 16547476,
+          "HOLD_VALUE": 152236779.2,
+          "TOTALSHARES_RATIO": 0.40927655,
+          "FREESHARES_RATIO": 0.40961539,
+          "FREE_MARKET_CAP": 152236779.2,
+          "FREE_SHARES": 16547476,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "515790",
+          "FUND_DERIVECODE": "515790.SH",
+          "NETVALUE_RATIO": 3.26
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159857",
+          "HOLDER_NAME": "天弘中证光伏产业ETF",
+          "TOTAL_SHARES": 5280976,
+          "HOLD_VALUE": 48584979.2,
+          "TOTALSHARES_RATIO": 0.13061688,
+          "FREESHARES_RATIO": 0.13072501,
+          "FREE_MARKET_CAP": 48584979.2,
+          "FREE_SHARES": 5280976,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "159857",
+          "FUND_DERIVECODE": "159857.SZ",
+          "NETVALUE_RATIO": 3.27
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "012364",
+          "HOLDER_NAME": "广发中证光伏产业指数A",
+          "TOTAL_SHARES": 2814744,
+          "HOLD_VALUE": 25895644.8,
+          "TOTALSHARES_RATIO": 0.06961839,
+          "FREESHARES_RATIO": 0.06967603,
+          "FREE_MARKET_CAP": 25895644.8,
+          "FREE_SHARES": 2814744,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "012364",
+          "FUND_DERIVECODE": "012364.OF",
+          "NETVALUE_RATIO": 3.08
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "515370",
+          "HOLDER_NAME": "华夏中证光伏产业ETF",
+          "TOTAL_SHARES": 2603400,
+          "HOLD_VALUE": 23951280,
+          "TOTALSHARES_RATIO": 0.06439112,
+          "FREESHARES_RATIO": 0.06444443,
+          "FREE_MARKET_CAP": 23951280,
+          "FREE_SHARES": 2603400,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "515370",
+          "FUND_DERIVECODE": "515370.SH",
+          "NETVALUE_RATIO": 3.27
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516880",
+          "HOLDER_NAME": "银华中证光伏产业ETF",
+          "TOTAL_SHARES": 2129450,
+          "HOLD_VALUE": 19590940,
+          "TOTALSHARES_RATIO": 0.05266869,
+          "FREESHARES_RATIO": 0.0527123,
+          "FREE_MARKET_CAP": 19590940,
+          "FREE_SHARES": 2129450,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "516880",
+          "FUND_DERIVECODE": "516880.SH",
+          "NETVALUE_RATIO": 3.25
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516230",
+          "HOLDER_NAME": "招商中证光伏产业ETF",
+          "TOTAL_SHARES": 1915100,
+          "HOLD_VALUE": 17618920,
+          "TOTALSHARES_RATIO": 0.04736707,
+          "FREESHARES_RATIO": 0.04740629,
+          "FREE_MARKET_CAP": 17618920,
+          "FREE_SHARES": 1915100,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "516230",
+          "FUND_DERIVECODE": "516230.SH",
+          "NETVALUE_RATIO": 3.26
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516290",
+          "HOLDER_NAME": "汇添富中证光伏产业ETF",
+          "TOTAL_SHARES": 1290100,
+          "HOLD_VALUE": 11868920,
+          "TOTALSHARES_RATIO": 0.03190865,
+          "FREESHARES_RATIO": 0.03193507,
+          "FREE_MARKET_CAP": 11868920,
+          "FREE_SHARES": 1290100,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "516290",
+          "FUND_DERIVECODE": "516290.SH",
+          "NETVALUE_RATIO": 3.27
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "012722",
+          "HOLDER_NAME": "平安中证光伏产业指数A",
+          "TOTAL_SHARES": 1284389,
+          "HOLD_VALUE": 11816378.8,
+          "TOTALSHARES_RATIO": 0.0317674,
+          "FREESHARES_RATIO": 0.0317937,
+          "FREE_MARKET_CAP": 11816378.8,
+          "FREE_SHARES": 1284389,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "012722",
+          "FUND_DERIVECODE": "012722.OF",
+          "NETVALUE_RATIO": 3.11
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "562970",
+          "HOLDER_NAME": "易方达中证光伏产业ETF",
+          "TOTAL_SHARES": 1210000,
+          "HOLD_VALUE": 11132000,
+          "TOTALSHARES_RATIO": 0.0299275,
+          "FREESHARES_RATIO": 0.02995228,
+          "FREE_MARKET_CAP": 11132000,
+          "FREE_SHARES": 1210000,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "562970",
+          "FUND_DERIVECODE": "562970.SH",
+          "NETVALUE_RATIO": 3.24
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159123",
+          "HOLDER_NAME": "嘉实中证光伏产业ETF",
+          "TOTAL_SHARES": 1199500,
+          "HOLD_VALUE": 11035400,
+          "TOTALSHARES_RATIO": 0.0296678,
+          "FREESHARES_RATIO": 0.02969236,
+          "FREE_MARKET_CAP": 11035400,
+          "FREE_SHARES": 1199500,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "159123",
+          "FUND_DERIVECODE": "159123.SZ",
+          "NETVALUE_RATIO": 3.24
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159864",
+          "HOLDER_NAME": "国泰中证光伏产业ETF",
+          "TOTAL_SHARES": 1165558,
+          "HOLD_VALUE": 10723133.6,
+          "TOTALSHARES_RATIO": 0.0288283,
+          "FREESHARES_RATIO": 0.02885216,
+          "FREE_MARKET_CAP": 10723133.6,
+          "FREE_SHARES": 1165558,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "159864",
+          "FUND_DERIVECODE": "159864.SZ",
+          "NETVALUE_RATIO": 3.26
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159863",
+          "HOLDER_NAME": "鹏华中证光伏产业ETF",
+          "TOTAL_SHARES": 554401,
+          "HOLD_VALUE": 5100489.2,
+          "TOTALSHARES_RATIO": 0.01371226,
+          "FREESHARES_RATIO": 0.01372361,
+          "FREE_MARKET_CAP": 5100489.2,
+          "FREE_SHARES": 554401,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "159863",
+          "FUND_DERIVECODE": "159863.SZ",
+          "NETVALUE_RATIO": 3.25
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "018502",
+          "HOLDER_NAME": "东财中证光伏指数发起式A",
+          "TOTAL_SHARES": 551800,
+          "HOLD_VALUE": 5076560,
+          "TOTALSHARES_RATIO": 0.01364793,
+          "FREESHARES_RATIO": 0.01365923,
+          "FREE_MARKET_CAP": 5076560,
+          "FREE_SHARES": 551800,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "018502",
+          "FUND_DERIVECODE": "018502.OF",
+          "NETVALUE_RATIO": 3.14
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159609",
+          "HOLDER_NAME": "浦银中证光伏产业ETF",
+          "TOTAL_SHARES": 517350,
+          "HOLD_VALUE": 4759620,
+          "TOTALSHARES_RATIO": 0.01279586,
+          "FREESHARES_RATIO": 0.01280646,
+          "FREE_MARKET_CAP": 4759620,
+          "FREE_SHARES": 517350,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "159609",
+          "FUND_DERIVECODE": "159609.SZ",
+          "NETVALUE_RATIO": 3.26
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "560310",
+          "HOLDER_NAME": "博时中证光伏产业ETF",
+          "TOTAL_SHARES": 464800,
+          "HOLD_VALUE": 4276160,
+          "TOTALSHARES_RATIO": 0.01149612,
+          "FREESHARES_RATIO": 0.01150564,
+          "FREE_MARKET_CAP": 4276160,
+          "FREE_SHARES": 464800,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "560310",
+          "FUND_DERIVECODE": "560310.SH",
+          "NETVALUE_RATIO": 3.25
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516180",
+          "HOLDER_NAME": "平安中证光伏产业ETF",
+          "TOTAL_SHARES": 347150,
+          "HOLD_VALUE": 3193780,
+          "TOTALSHARES_RATIO": 0.00858623,
+          "FREESHARES_RATIO": 0.00859333,
+          "FREE_MARKET_CAP": 3193780,
+          "FREE_SHARES": 347150,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "516180",
+          "FUND_DERIVECODE": "516180.SH",
+          "NETVALUE_RATIO": 3.25
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "026754",
+          "HOLDER_NAME": "华宝中证光伏产业指数发起",
+          "TOTAL_SHARES": 344100,
+          "HOLD_VALUE": 3165720,
+          "TOTALSHARES_RATIO": 0.00851079,
+          "FREESHARES_RATIO": 0.00851783,
+          "FREE_MARKET_CAP": 3165720,
+          "FREE_SHARES": 344100,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "026754",
+          "FUND_DERIVECODE": "026754.OF",
+          "NETVALUE_RATIO": 3.13
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "560230",
+          "HOLDER_NAME": "富国中证光伏产业ETF",
+          "TOTAL_SHARES": 214350,
+          "HOLD_VALUE": 1972020,
+          "TOTALSHARES_RATIO": 0.00530162,
+          "FREESHARES_RATIO": 0.00530601,
+          "FREE_MARKET_CAP": 1972020,
+          "FREE_SHARES": 214350,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "560230",
+          "FUND_DERIVECODE": "560230.SH",
+          "NETVALUE_RATIO": 3.3
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "019531",
+          "HOLDER_NAME": "南方中证光伏产业指数发起A",
+          "TOTAL_SHARES": 183500,
+          "HOLD_VALUE": 1688200,
+          "TOTALSHARES_RATIO": 0.00453859,
+          "FREESHARES_RATIO": 0.00454235,
+          "FREE_MARKET_CAP": 1688200,
+          "FREE_SHARES": 183500,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "019531",
+          "FUND_DERIVECODE": "019531.OF",
+          "NETVALUE_RATIO": 3.14
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "026560",
+          "HOLDER_NAME": "国泰海通低碳经济睿选混合发起A",
+          "TOTAL_SHARES": 174500,
+          "HOLD_VALUE": 1605400,
+          "TOTALSHARES_RATIO": 0.00431599,
+          "FREESHARES_RATIO": 0.00431956,
+          "FREE_MARKET_CAP": 1605400,
+          "FREE_SHARES": 174500,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "026560",
+          "FUND_DERIVECODE": "026560.OF",
+          "NETVALUE_RATIO": 4.3
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159618",
+          "HOLDER_NAME": "华安中证光伏产业ETF",
+          "TOTAL_SHARES": 166100,
+          "HOLD_VALUE": 1528120,
+          "TOTALSHARES_RATIO": 0.00410823,
+          "FREESHARES_RATIO": 0.00411163,
+          "FREE_MARKET_CAP": 1528120,
+          "FREE_SHARES": 166100,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "159618",
+          "FUND_DERIVECODE": "159618.SZ",
+          "NETVALUE_RATIO": 3.24
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "016915",
+          "HOLDER_NAME": "中金华证清洁能源指数发起A",
+          "TOTAL_SHARES": 70550,
+          "HOLD_VALUE": 649060,
+          "TOTALSHARES_RATIO": 0.00174495,
+          "FREESHARES_RATIO": 0.00174639,
+          "FREE_MARKET_CAP": 649060,
+          "FREE_SHARES": 70550,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "016915",
+          "FUND_DERIVECODE": "016915.OF",
+          "NETVALUE_RATIO": 3.45
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "009015",
+          "HOLDER_NAME": "泓德睿享一年持有期混合A",
+          "TOTAL_SHARES": 15000,
+          "HOLD_VALUE": 138000,
+          "TOTALSHARES_RATIO": 0.000371,
+          "FREESHARES_RATIO": 0.00037131,
+          "FREE_MARKET_CAP": 138000,
+          "FREE_SHARES": 15000,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "009015",
+          "FUND_DERIVECODE": "009015.OF",
+          "NETVALUE_RATIO": 0.17
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002129.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "002723",
+          "HOLDER_NAME": "江信祺福A",
+          "TOTAL_SHARES": 3000,
+          "HOLD_VALUE": 27600,
+          "TOTALSHARES_RATIO": 7.42e-05,
+          "FREESHARES_RATIO": 7.426e-05,
+          "FREE_MARKET_CAP": 27600,
+          "FREE_SHARES": 3000,
+          "SECURITY_CODE": "002129",
+          "FUND_CODE": "002723",
+          "FUND_DERIVECODE": "002723.OF",
+          "NETVALUE_RATIO": 2.13
+        }
+      ]
+    }
+  },
+  "raw_hash": "28e05fe3bbe59c05"
+}

@@ -1,0 +1,882 @@
+{
+  "company_id": "SZ000428",
+  "code": "000428",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:08:37+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ000428",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ000428"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "SECURITY_NAME_ABBR": "华天酒店",
+          "ORG_CODE": "10634779",
+          "ORG_NAME": "华天酒店集团股份有限公司",
+          "ORG_NAME_EN": "Huatian Hotel Group Co., Ltd.",
+          "FORMERNAME": "华天酒店→G华天",
+          "STR_CODEA": "000428",
+          "STR_NAMEA": "华天酒店",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "休闲、生活及专业服务-休闲服务-酒店",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "住宿和餐饮业-住宿业",
+          "PRESIDENT": null,
+          "LEGAL_PERSON": "邱君",
+          "SECRETARY": "谢彩平",
+          "CHAIRMAN": "邱君",
+          "SECPRESENT": "魏欣",
+          "INDEDIRECTORS": "洪源,唐健雄,赵宪武,易骆之,边均福",
+          "ORG_TEL": "0731-84442888-80889",
+          "ORG_EMAIL": "resv@huatian-hotel.com",
+          "ORG_FAX": "0731-84449370",
+          "ORG_WEB": "www.huatian-hotel.com",
+          "ADDRESS": "长沙市芙蓉区解放东路300号华天大酒店贵宾楼五楼",
+          "REG_ADDRESS": "长沙市芙蓉区解放东路300号",
+          "PROVINCE": "湖南",
+          "ADDRESS_POSTCODE": "410001",
+          "REG_CAPITAL": 101892.6,
+          "REG_NUM": "914300006167701771",
+          "EMP_NUM": 2172,
+          "TATOLNUMBER": 13,
+          "LAW_FIRM": "湖南启元律师事务所",
+          "ACCOUNTFIRM_NAME": "中审众环会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    华天酒店集团股份有限公司(以下简称:华天集团)成立于1988年,是湖南省属国企——湖南旅游发展投资集团有限公司控股的以酒店服务业为主,覆盖物业管理、洗涤、家政、团餐及商贸等大生活服务内容的跨区域综合性现代服务上市企业。控参股企业25家,管理自营、租赁及托管酒店100余家,创立了“华天大酒店”“华天国际酒店”“华天假日酒店”“华天精选酒店”四大品牌矩阵。当前,华天集团锚定建设成为省内酒店餐饮行业领军企业、全国一流民族酒店管理集团战略目标,立足做优做强酒店主业,推动“1+N”多业态并进,致力于扛起民族酒店品牌高质量发展旗帜,为我国酒店及旅游事业发展做出更大的贡献。",
+          "BUSINESS_SCOPE": "住宿、餐饮、洗衣、物业清洗服务及卷烟、雪茄烟零售;投资汽车出租、文化娱乐产业;酒店资产的运营与管理(包括酒店资产的收购、投资、销售、租赁);生产、销售计算机软硬件并提供计算机集成科研成果转让;食品生产、加工;食品批发、零售;酒店管理咨询服务;信息管理平台服务;酒店品牌输出。(依法须经批准的项目,经相关部门批准后方可开展经营活动)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "FOUND_DATE": "1996-08-03 00:00:00",
+          "LISTING_DATE": "1996-08-08 00:00:00",
+          "AFTER_ISSUE_PE": 18.1,
+          "ONLINE_ISSUE_DATE": "1996-07-19 00:00:00",
+          "ISSUE_WAY": "网下定价发行",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 20000000,
+          "ISSUE_PRICE": 5.98,
+          "DEC_SUMISSUEFEE": 3600000,
+          "TOTAL_FUNDS": 119600000,
+          "NET_RAISE_FUNDS": 116000000,
+          "OPEN_PRICE": 9.47,
+          "CLOSE_PRICE": 10.78,
+          "TURNOVERRATE": 77.5358,
+          "HIGH_PRICE": 11.18,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": 0.43071
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 41784,
+          "TOTAL_NUM_RATIO": 42.9099,
+          "AVG_FREE_SHARES": 24385,
+          "AVG_FREESHARES_RATIO": -30.025847214245,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.83,
+          "AVG_HOLD_AMT": 93396.6728891442,
+          "HOLD_RATIO_TOTAL": 61.84443002,
+          "FREEHOLD_RATIO_TOTAL": 61.84443002
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 29238,
+          "TOTAL_NUM_RATIO": -7.5741,
+          "AVG_FREE_SHARES": 34849,
+          "AVG_FREESHARES_RATIO": 8.194814966824,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.04,
+          "AVG_HOLD_AMT": 105942.097270675,
+          "HOLD_RATIO_TOTAL": 62.48540581,
+          "FREEHOLD_RATIO_TOTAL": 62.48540581
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 31634,
+          "TOTAL_NUM_RATIO": -20.8616,
+          "AVG_FREE_SHARES": 32209,
+          "AVG_FREESHARES_RATIO": 26.360877536828,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 4.02,
+          "AVG_HOLD_AMT": 129483.546816716,
+          "HOLD_RATIO_TOTAL": 61.13893492,
+          "FREEHOLD_RATIO_TOTAL": 61.13893492
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 39973,
+          "TOTAL_NUM_RATIO": -13.2436,
+          "AVG_FREE_SHARES": 25490,
+          "AVG_FREESHARES_RATIO": 15.265304080254,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.3,
+          "AVG_HOLD_AMT": 84118.1747679684,
+          "HOLD_RATIO_TOTAL": 59.20477591,
+          "FREEHOLD_RATIO_TOTAL": 59.20477591
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 46075,
+          "TOTAL_NUM_RATIO": 1.9471,
+          "AVG_FREE_SHARES": 22114,
+          "AVG_FREESHARES_RATIO": -1.909929462832,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.26,
+          "AVG_HOLD_AMT": 72093.2991861096,
+          "HOLD_RATIO_TOTAL": 58.86263006,
+          "FREEHOLD_RATIO_TOTAL": 58.86263006
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 45195,
+          "TOTAL_NUM_RATIO": 9.9769,
+          "AVG_FREE_SHARES": 22545,
+          "AVG_FREESHARES_RATIO": -9.071799977874,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.32,
+          "AVG_HOLD_AMT": 74849.7470959177,
+          "HOLD_RATIO_TOTAL": 58.42058148,
+          "FREEHOLD_RATIO_TOTAL": 58.42058148
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 41095,
+          "TOTAL_NUM_RATIO": -5.3438,
+          "AVG_FREE_SHARES": 24794,
+          "AVG_FREESHARES_RATIO": 5.645455651539,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.1,
+          "AVG_HOLD_AMT": 76862.6499574157,
+          "HOLD_RATIO_TOTAL": 58.5245008,
+          "FREEHOLD_RATIO_TOTAL": 58.5245008
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 43415,
+          "TOTAL_NUM_RATIO": -9.3481,
+          "AVG_FREE_SHARES": 23469,
+          "AVG_FREESHARES_RATIO": 10.317517532944,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.2,
+          "AVG_HOLD_AMT": 75102.2273407808,
+          "HOLD_RATIO_TOTAL": 58.70931618,
+          "FREEHOLD_RATIO_TOTAL": 58.70931618
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 47892,
+          "TOTAL_NUM_RATIO": -2.7258,
+          "AVG_FREE_SHARES": 21274,
+          "AVG_FREESHARES_RATIO": 2.802138144158,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 3.62,
+          "AVG_HOLD_AMT": 77013.5120688215,
+          "HOLD_RATIO_TOTAL": 58.54331473,
+          "FREEHOLD_RATIO_TOTAL": 58.54618766
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 49234,
+          "TOTAL_NUM_RATIO": -3.9786,
+          "AVG_FREE_SHARES": 20694,
+          "AVG_FREESHARES_RATIO": 4.142200423863,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 2.78,
+          "AVG_HOLD_AMT": 57530.8786610879,
+          "HOLD_RATIO_TOTAL": 58.55030248,
+          "FREEHOLD_RATIO_TOTAL": 58.55317575
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2022-04-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2022-01-20 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2022-01-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2021-05-18 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2020-09-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2020-01-13 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2020-01-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2019-06-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2019-06-04 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2019-05-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2017-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "HOLDER_NAME": "湖南省国有文化资产监督管理委员会",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "湖南旅游发展投资集团有限公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 330908920,
+          "FREE_HOLDNUM_RATIO": 32.47624655765,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "湖南华信恒源股权投资企业(有限合伙)",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 231500000,
+          "FREE_HOLDNUM_RATIO": 22.720001256225,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "深圳昭阳投资管理有限公司-昭阳1号私募证券投资基金",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 23056374,
+          "FREE_HOLDNUM_RATIO": 2.26281143086,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "何迪",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7680000,
+          "FREE_HOLDNUM_RATIO": 0.753734814893,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国银行股份有限公司-富国中证旅游主题交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7497949,
+          "FREE_HOLDNUM_RATIO": 0.735867864791,
+          "HOLD_NUM_CHANGE": "36697",
+          "CHANGE_RATIO": 0.49183435
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "深圳昭阳投资管理有限公司-昭阳六号私募证券投资基金",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6916000,
+          "FREE_HOLDNUM_RATIO": 0.67875390362,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "高盛公司有限责任公司",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6498884,
+          "FREE_HOLDNUM_RATIO": 0.637817074056,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "钱国亮",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6161100,
+          "FREE_HOLDNUM_RATIO": 0.604666089588,
+          "HOLD_NUM_CHANGE": "-400",
+          "CHANGE_RATIO": -0.00649193
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "深圳昭阳投资管理有限公司-昭阳九号私募证券投资基金",
+          "HOLDER_TYPE": "私募基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5665000,
+          "FREE_HOLDNUM_RATIO": 0.555977568538,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "陆萍",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4264750,
+          "FREE_HOLDNUM_RATIO": 0.418553457268,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 630148977,
+          "LIMITED_SHARES": null,
+          "OTHER_UNLIMITED_SHARES": 388777023,
+          "HOLD_NUM_RATIO": 61.84,
+          "LIMITED_SHARES_RATIO": null,
+          "UNLIMITED_SHARES_RATIO": 38.16
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "湖南旅游发展投资集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 330908920,
+          "HOLD_NUM_RATIO": 32.48,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "湖南华信恒源股权投资企业(有限合伙)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 231500000,
+          "HOLD_NUM_RATIO": 22.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "深圳昭阳投资管理有限公司-昭阳1号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 23056374,
+          "HOLD_NUM_RATIO": 2.26,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "何迪",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7680000,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国银行股份有限公司-富国中证旅游主题交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7497949,
+          "HOLD_NUM_RATIO": 0.74,
+          "HOLD_NUM_CHANGE": "36697",
+          "CHANGE_RATIO": 0.49183435
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "深圳昭阳投资管理有限公司-昭阳六号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6916000,
+          "HOLD_NUM_RATIO": 0.68,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "高盛公司有限责任公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6498884,
+          "HOLD_NUM_RATIO": 0.64,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "钱国亮",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6161100,
+          "HOLD_NUM_RATIO": 0.6,
+          "HOLD_NUM_CHANGE": "-400",
+          "CHANGE_RATIO": -0.00649193
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "深圳昭阳投资管理有限公司-昭阳九号私募证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5665000,
+          "HOLD_NUM_RATIO": 0.56,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "陆萍",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4264750,
+          "HOLD_NUM_RATIO": 0.42,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 7,
+          "TOTAL_FREE_SHARES": 612043127,
+          "TOTAL_SHARES_RATIO": 60.06747565,
+          "ALL_SHARES_RATIO": 60.06747565
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 7497949,
+          "TOTAL_SHARES_RATIO": 0.73586786,
+          "ALL_SHARES_RATIO": 0.73586786
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 6498884,
+          "TOTAL_SHARES_RATIO": 0.63781707,
+          "ALL_SHARES_RATIO": 0.63781707
+        },
+        {
+          "SECUCODE": "000428.SZ",
+          "SECURITY_CODE": "000428",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 598046294,
+          "TOTAL_SHARES_RATIO": 58.69379072,
+          "ALL_SHARES_RATIO": 58.69379072
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000428.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159766",
+          "HOLDER_NAME": "富国中证旅游主题ETF",
+          "TOTAL_SHARES": 7497949,
+          "HOLD_VALUE": 28717144.67,
+          "TOTALSHARES_RATIO": 0.73586786,
+          "FREESHARES_RATIO": 0.73586786,
+          "FREE_MARKET_CAP": 28717144.67,
+          "FREE_SHARES": 7497949,
+          "SECURITY_CODE": "000428",
+          "FUND_CODE": "159766",
+          "FUND_DERIVECODE": "159766.SZ",
+          "NETVALUE_RATIO": 0.97
+        }
+      ]
+    }
+  },
+  "raw_hash": "71599a22a5211c0f"
+}

@@ -1,0 +1,847 @@
+{
+  "company_id": "SZ001202",
+  "code": "001202",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:05+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ001202",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ001202"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "SECURITY_NAME_ABBR": "炬申股份",
+          "ORG_CODE": "10552555",
+          "ORG_NAME": "炬申物流集团股份有限公司",
+          "ORG_NAME_EN": "Jushen Logistics Group Co.,Ltd",
+          "FORMERNAME": null,
+          "STR_CODEA": "001202",
+          "STR_NAMEA": "炬申股份",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "交通运输-物流-物流",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "交通运输、仓储和邮政业-多式联运和运输代理业",
+          "PRESIDENT": "雷琦",
+          "LEGAL_PERSON": "雷琦",
+          "SECRETARY": "于冬梅",
+          "CHAIRMAN": "雷琦",
+          "SECPRESENT": "林家琪",
+          "INDEDIRECTORS": "石安琴,李爱菊,郭莉",
+          "ORG_TEL": "0757-85130718,0757-85130222",
+          "ORG_EMAIL": "jsgfzq@jushen.co",
+          "ORG_FAX": "0757-85130720",
+          "ORG_WEB": "www.jushen.co",
+          "ADDRESS": "佛山市南海区丹灶镇丹灶物流中心金泰路1号办公楼二层211、213室",
+          "REG_ADDRESS": "佛山市南海区丹灶镇丹灶物流中心金泰路8号",
+          "PROVINCE": "广东",
+          "ADDRESS_POSTCODE": "528216",
+          "REG_CAPITAL": 16669.111,
+          "REG_NUM": "914406045847415061",
+          "EMP_NUM": 1267,
+          "TATOLNUMBER": 10,
+          "LAW_FIRM": "北京市嘉源律师事务所",
+          "ACCOUNTFIRM_NAME": "天健会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    炬申物流集团股份有限公司成立于2011年11月,总部位于广东省佛山市南海区丹灶镇丹灶物流中心,是一家专业提供铝、铜、锌、锡、氧化铝、工业硅、不锈钢、PVC等大宗商品的综合物流服务的AAAA级物流企业。公司于2021年4月29日在深圳证券交易所上市(股票简称:炬申股份,股票代码:001202),目前在我国有色金属消费集散地、电解铝主要生产地设有全资子公司10家,在广东佛山、广西钦州、新疆准东等地设有多个集仓储、运输、联运等功能于一体的综合物流园区。公司服务客户包括中国铝业、天山铝业、东方希望、河南神火、信发集团、锦江集团、嘉能可等有色金属产业链大型生产企业、贸易商。",
+          "BUSINESS_SCOPE": "许可项目:道路货物运输(不含危险货物);水路普通货物运输。(依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准)。一般项目:货物进出口;普通货物仓储服务(不含危险化学品等需许可审批的项目);信息咨询服务(不含许可类信息咨询服务);企业管理咨询;国内货物运输代理;装卸搬运;非居住房地产租赁;物业管理;计算机系统服务;信息技术咨询服务;信息系统运行维护服务;软件开发;软件销售;技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广。国际船舶代理;国内船舶代理;无船承运业务。(除依法须经批准的项目外,凭营业执照依法自主开展经营活动)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "FOUND_DATE": "2011-11-10 00:00:00",
+          "LISTING_DATE": "2021-04-29 00:00:00",
+          "AFTER_ISSUE_PE": 22.99,
+          "ONLINE_ISSUE_DATE": "2021-04-19 00:00:00",
+          "ISSUE_WAY": "网上定价发行,网下询价配售,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 32242000,
+          "ISSUE_PRICE": 15.09,
+          "DEC_SUMISSUEFEE": 53472100,
+          "TOTAL_FUNDS": 486531780,
+          "NET_RAISE_FUNDS": 433059700,
+          "OPEN_PRICE": 18.11,
+          "CLOSE_PRICE": 21.73,
+          "TURNOVERRATE": 1.1157,
+          "HIGH_PRICE": 21.73,
+          "OFFLINE_VAP_RATIO": 0.0064261,
+          "ONLINE_ISSUE_LWR": 0.02107942
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-11-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 12127,
+          "TOTAL_NUM_RATIO": -1.7739,
+          "AVG_FREE_SHARES": 9633,
+          "AVG_FREESHARES_RATIO": 1.805887688629,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 10.84,
+          "AVG_HOLD_AMT": 104425.799637173,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 12346,
+          "TOTAL_NUM_RATIO": -2.2873,
+          "AVG_FREE_SHARES": 9462,
+          "AVG_FREESHARES_RATIO": 2.340839138182,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 12.33,
+          "AVG_HOLD_AMT": 116672.555090718,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-10-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 12635,
+          "TOTAL_NUM_RATIO": 4.6463,
+          "AVG_FREE_SHARES": 9246,
+          "AVG_FREESHARES_RATIO": -4.440047487139,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 13.6,
+          "AVG_HOLD_AMT": 125746.401899486,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-10-09 00:00:00",
+          "HOLDER_TOTAL_NUM": 12074,
+          "TOTAL_NUM_RATIO": -2.1635,
+          "AVG_FREE_SHARES": 9675,
+          "AVG_FREESHARES_RATIO": 2.211363259897,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 15,
+          "AVG_HOLD_AMT": 145134.944922975,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 12341,
+          "TOTAL_NUM_RATIO": -4.7542,
+          "AVG_FREE_SHARES": 9466,
+          "AVG_FREESHARES_RATIO": 4.991491775383,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 14.88,
+          "AVG_HOLD_AMT": 140858.962029009,
+          "HOLD_RATIO_TOTAL": 72.61495589,
+          "FREEHOLD_RATIO_TOTAL": 60.92545061
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 12957,
+          "TOTAL_NUM_RATIO": 0.4419,
+          "AVG_FREE_SHARES": 9016,
+          "AVG_FREESHARES_RATIO": -0.439916647372,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 14.46,
+          "AVG_HOLD_AMT": 130375.425584626,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 12900,
+          "TOTAL_NUM_RATIO": -5.6535,
+          "AVG_FREE_SHARES": 9056,
+          "AVG_FREESHARES_RATIO": 5.992248062016,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 14.35,
+          "AVG_HOLD_AMT": 129955.329786822,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-08-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 13673,
+          "TOTAL_NUM_RATIO": -13.2754,
+          "AVG_FREE_SHARES": 8544,
+          "AVG_FREESHARES_RATIO": 15.307540408104,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 14.199582528,
+          "AVG_HOLD_AMT": 121323.14709792,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-08-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 15766,
+          "TOTAL_NUM_RATIO": -3.8424,
+          "AVG_FREE_SHARES": 7409,
+          "AVG_FREESHARES_RATIO": 3.995940631739,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 13.4008560108,
+          "AVG_HOLD_AMT": 99298.5538226043,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-07-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 16396,
+          "TOTAL_NUM_RATIO": 3.7131,
+          "AVG_FREE_SHARES": 7125,
+          "AVG_FREESHARES_RATIO": -3.580141497926,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 12.34,
+          "AVG_HOLD_AMT": 87924.3476884606,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2024-02-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2021-04-29 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2021-04-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2021-04-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2020-11-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2020-06-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2019-12-26 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2018-08-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2018-05-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2017-07-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2017-04-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "END_DATE": "2016-11-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "HOLDER_NAME": "雷琦",
+          "HOLD_RATIO": 39.89
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2025-06-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "雷高潮",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 42161860,
+          "FREE_HOLDNUM_RATIO": 36.09008101121,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "雷琦",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 16622385,
+          "FREE_HOLDNUM_RATIO": 14.228575808789,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "孙新元",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2359980,
+          "FREE_HOLDNUM_RATIO": 2.020116507783,
+          "HOLD_NUM_CHANGE": "100000",
+          "CHANGE_RATIO": 4.42481792
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "邹瀚枢",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1976900,
+          "FREE_HOLDNUM_RATIO": 1.692204308611,
+          "HOLD_NUM_CHANGE": "167800",
+          "CHANGE_RATIO": 9.27533027
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "孙艺轩",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1948000,
+          "FREE_HOLDNUM_RATIO": 1.667466231562,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "陈郁明",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1365800,
+          "FREE_HOLDNUM_RATIO": 1.169109537509,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "佛山市鑫隆企业管理合伙企业(有限合伙)",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1300000,
+          "FREE_HOLDNUM_RATIO": 1.112785472808,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "季建",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1164800,
+          "FREE_HOLDNUM_RATIO": 0.997055783636,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "李茂芝",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1161200,
+          "FREE_HOLDNUM_RATIO": 0.993974223865,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "高盛国际-自有资金",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1114596,
+          "FREE_HOLDNUM_RATIO": 0.954081720654,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 71175521,
+          "LIMITED_SHARES": 49867155,
+          "OTHER_UNLIMITED_SHARES": 45648434,
+          "HOLD_NUM_RATIO": 42.7,
+          "LIMITED_SHARES_RATIO": 29.92,
+          "UNLIMITED_SHARES_RATIO": 27.39
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "雷琦",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 66489540,
+          "HOLD_NUM_RATIO": 39.89,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "雷高潮",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 42161860,
+          "HOLD_NUM_RATIO": 25.29,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "孙新元",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2359980,
+          "HOLD_NUM_RATIO": 1.42,
+          "HOLD_NUM_CHANGE": "100000",
+          "CHANGE_RATIO": 4.42481792
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "邹瀚枢",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1976900,
+          "HOLD_NUM_RATIO": 1.19,
+          "HOLD_NUM_CHANGE": "167800",
+          "CHANGE_RATIO": 9.27533027
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "孙艺轩",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1948000,
+          "HOLD_NUM_RATIO": 1.17,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "陈郁明",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1365800,
+          "HOLD_NUM_RATIO": 0.82,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "佛山市鑫隆企业管理合伙企业(有限合伙)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1300000,
+          "HOLD_NUM_RATIO": 0.78,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "季建",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1164800,
+          "HOLD_NUM_RATIO": 0.7,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "李茂芝",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1161200,
+          "HOLD_NUM_RATIO": 0.7,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "高盛国际-自有资金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1114596,
+          "HOLD_NUM_RATIO": 0.67,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 3,
+          "TOTAL_FREE_SHARES": 2442196,
+          "TOTAL_SHARES_RATIO": 2.09049248,
+          "ALL_SHARES_RATIO": 1.46510272
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 27600,
+          "TOTAL_SHARES_RATIO": 0.02362529,
+          "ALL_SHARES_RATIO": 0.01655757
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 1114596,
+          "TOTAL_SHARES_RATIO": 0.95408172,
+          "ALL_SHARES_RATIO": 0.66865953
+        },
+        {
+          "SECUCODE": "001202.SZ",
+          "SECURITY_CODE": "001202",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 1300000,
+          "TOTAL_SHARES_RATIO": 1.11278547,
+          "ALL_SHARES_RATIO": 0.77988562
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001202.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "009840",
+          "HOLDER_NAME": "东财量化精选混合A",
+          "TOTAL_SHARES": 27600,
+          "HOLD_VALUE": 410688,
+          "TOTALSHARES_RATIO": 0.01655757,
+          "FREESHARES_RATIO": 0.02362529,
+          "FREE_MARKET_CAP": 410688,
+          "FREE_SHARES": 27600,
+          "SECURITY_CODE": "001202",
+          "FUND_CODE": "009840",
+          "FUND_DERIVECODE": "009840.OF",
+          "NETVALUE_RATIO": 0.27
+        }
+      ]
+    }
+  },
+  "raw_hash": "72eb06111c69a6dd"
+}

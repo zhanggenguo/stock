@@ -1,0 +1,784 @@
+{
+  "company_id": "SZ001280",
+  "code": "001280",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:10+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ001280",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ001280"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "SECURITY_NAME_ABBR": "中国铀业",
+          "ORG_CODE": "10375502",
+          "ORG_NAME": "中国铀业股份有限公司",
+          "ORG_NAME_EN": "China National Uranium Co., Ltd.",
+          "FORMERNAME": null,
+          "STR_CODEA": "001280",
+          "STR_NAMEA": "中国铀业",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "有色金属-稀有金属-其他稀有小金属",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "采矿业-有色金属矿采选业",
+          "PRESIDENT": "邢拥国",
+          "LEGAL_PERSON": "袁旭",
+          "SECRETARY": "王辉",
+          "CHAIRMAN": null,
+          "SECPRESENT": "李笑彦",
+          "INDEDIRECTORS": "刘为胜,陈运森,赵旭东,王俊仁(Wang Junren)",
+          "ORG_TEL": "010-64270515",
+          "ORG_EMAIL": "cnucbgs@cnuc.cn",
+          "ORG_FAX": "010-64270311",
+          "ORG_WEB": "www.cnuc.cn",
+          "ADDRESS": "北京市东城区和平里七区14号楼1-3层",
+          "REG_ADDRESS": "北京市通州区九棵树145号26幢1层",
+          "PROVINCE": "北京",
+          "ADDRESS_POSTCODE": "100013",
+          "REG_CAPITAL": 206818.1818,
+          "REG_NUM": "91110000100010265J",
+          "EMP_NUM": 1499,
+          "TATOLNUMBER": 15,
+          "LAW_FIRM": "国浩律师(北京)事务所",
+          "ACCOUNTFIRM_NAME": "大信会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    中国铀业股份有限公司是我国天然铀保障供应的国家队、主力军,是我国核工业体系的重要组成部分和国际天然铀产业发展的重要参与者、建设者、推动者,致力于打造“以铀为本、国际一流”的科技型矿业公司,承担着“强核基石、核电粮仓”的历史使命。",
+          "BUSINESS_SCOPE": "国外铀资源的勘探、勘察设计、工程建设的投资与管理;进出口业务;技术开发、技术服务、技术咨询;采选稀有稀土金属矿、铀矿、贵金属矿(仅限外埠经营)。(市场主体依法自主选择经营项目,开展经营活动;依法须经批准的项目,经相关部门批准后依批准的内容开展经营活动;不得从事国家和本市产业政策禁止和限制类项目的经营活动。)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "FOUND_DATE": "1989-05-29 00:00:00",
+          "LISTING_DATE": "2025-12-03 00:00:00",
+          "AFTER_ISSUE_PE": 27.06,
+          "ONLINE_ISSUE_DATE": "2025-11-21 00:00:00",
+          "ISSUE_WAY": "战略配售,网下询价配售,网上定价发行,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 248181818,
+          "ISSUE_PRICE": 17.89,
+          "DEC_SUMISSUEFEE": 77347300,
+          "TOTAL_FUNDS": 4439972724.02,
+          "NET_RAISE_FUNDS": 4362625400,
+          "OPEN_PRICE": 62,
+          "CLOSE_PRICE": 67.99,
+          "TURNOVERRATE": 77.5512,
+          "HIGH_PRICE": 80,
+          "OFFLINE_VAP_RATIO": 0.02498115,
+          "ONLINE_ISSUE_LWR": 0.04339353
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 86671,
+          "TOTAL_NUM_RATIO": -9.9466,
+          "AVG_FREE_SHARES": 2004,
+          "AVG_FREESHARES_RATIO": 11.045216969921,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 60.22,
+          "AVG_HOLD_AMT": 120707.692077627,
+          "HOLD_RATIO_TOTAL": 89.20000016,
+          "FREEHOLD_RATIO_TOTAL": 9.93877225
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 96244,
+          "TOTAL_NUM_RATIO": -15.2759,
+          "AVG_FREE_SHARES": 1805,
+          "AVG_FREESHARES_RATIO": 29.707273633371,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 66.438470634,
+          "AVG_HOLD_AMT": 119926.170208381,
+          "HOLD_RATIO_TOTAL": 89.20000016,
+          "FREEHOLD_RATIO_TOTAL": 9.78023295
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 113597,
+          "TOTAL_NUM_RATIO": 3.6223,
+          "AVG_FREE_SHARES": 1391,
+          "AVG_FREESHARES_RATIO": -3.49569090733,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 80.3935377042,
+          "AVG_HOLD_AMT": 111879.662464415,
+          "HOLD_RATIO_TOTAL": 89.20000016,
+          "FREEHOLD_RATIO_TOTAL": 9.01106648
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-02-28 00:00:00",
+          "HOLDER_TOTAL_NUM": 109626,
+          "TOTAL_NUM_RATIO": -4.5652,
+          "AVG_FREE_SHARES": 1442,
+          "AVG_FREESHARES_RATIO": 4.78353675223,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 95.6933114514,
+          "AVG_HOLD_AMT": 137995.487493707,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-01-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 114870,
+          "TOTAL_NUM_RATIO": -2.1575,
+          "AVG_FREE_SHARES": 1376,
+          "AVG_FREESHARES_RATIO": 2.205101418995,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 93.2130746916,
+          "AVG_HOLD_AMT": 128282.401679789,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 117403,
+          "TOTAL_NUM_RATIO": -52.9863,
+          "AVG_FREE_SHARES": 1346,
+          "AVG_FREESHARES_RATIO": 112.704104665128,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 60.6811338984,
+          "AVG_HOLD_AMT": 81709.2760066612,
+          "HOLD_RATIO_TOTAL": 89.20000016,
+          "FREEHOLD_RATIO_TOTAL": 7.60130265
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2025-12-03 00:00:00",
+          "HOLDER_TOTAL_NUM": 249721,
+          "TOTAL_NUM_RATIO": 2774577.7778,
+          "AVG_FREE_SHARES": 633,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 67.7234125698,
+          "AVG_HOLD_AMT": 42872.6805646535,
+          "HOLD_RATIO_TOTAL": 89.20000016,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2025-11-13 00:00:00",
+          "HOLDER_TOTAL_NUM": 9,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2025-09-05 00:00:00",
+          "HOLDER_TOTAL_NUM": 9,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2025-08-28 00:00:00",
+          "HOLDER_TOTAL_NUM": 9,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-12-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-11-13 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-09-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-08-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-08-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2025-06-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2024-12-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "END_DATE": "2024-06-13 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "HOLDER_NAME": "中国核工业集团有限公司",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        }
+      ],
+      "xsjj": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "LIFT_DATE": "2026-12-03 00:00:00",
+          "LIFT_NUM": 435818850,
+          "LIFT_TYPE": "首发原股东限售股份,首发战略配售股份",
+          "TOTAL_SHARES_RATIO": 21.07,
+          "UNLIMITED_A_SHARES_RATIO": 250.86
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "LIFT_DATE": "2028-12-04 00:00:00",
+          "LIFT_NUM": 1458635695,
+          "LIFT_TYPE": "首发原股东限售股份,首发战略配售股份",
+          "TOTAL_SHARES_RATIO": 70.53,
+          "UNLIMITED_A_SHARES_RATIO": 839.61
+        }
+      ],
+      "sdltgd": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3863199,
+          "FREE_HOLDNUM_RATIO": 2.223714753181,
+          "HOLD_NUM_CHANGE": "-1191348",
+          "CHANGE_RATIO": -23.56982733
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "基本养老保险基金二一零一组合",
+          "HOLDER_TYPE": "基本养老基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3046180,
+          "FREE_HOLDNUM_RATIO": 1.753426475531,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国工商银行股份有限公司-南方中证申万有色金属交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1924774,
+          "FREE_HOLDNUM_RATIO": 1.107928517361,
+          "HOLD_NUM_CHANGE": "190800",
+          "CHANGE_RATIO": 11.0036252
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "基本养老保险基金二零零四组合",
+          "HOLDER_TYPE": "基本养老基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1782318,
+          "FREE_HOLDNUM_RATIO": 1.025928726804,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "博时基金管理有限公司-社保基金划转三零零一组合",
+          "HOLDER_TYPE": "全国社保基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1766677,
+          "FREE_HOLDNUM_RATIO": 1.016925534772,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "蒋国君",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1260000,
+          "FREE_HOLDNUM_RATIO": 0.725274724136,
+          "HOLD_NUM_CHANGE": "110000",
+          "CHANGE_RATIO": 9.56521739
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国建设银行股份有限公司-万家中证工业有色金属主题交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1005001,
+          "FREE_HOLDNUM_RATIO": 0.578493510343,
+          "HOLD_NUM_CHANGE": "-73419",
+          "CHANGE_RATIO": -6.80801543
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中国移动通信集团有限公司企业年金计划-中国工商银行股份有限公司",
+          "HOLDER_TYPE": "企业年金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 933601,
+          "FREE_HOLDNUM_RATIO": 0.537394609308,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "广东省陆号职业年金计划-农业银行",
+          "HOLDER_TYPE": "企业年金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 869125,
+          "FREE_HOLDNUM_RATIO": 0.500281265567,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中信证券股份有限公司-天弘中证工业有色金属主题交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 815483,
+          "FREE_HOLDNUM_RATIO": 0.469404133224,
+          "HOLD_NUM_CHANGE": "-39200",
+          "CHANGE_RATIO": -4.58649581
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 17266358,
+          "LIMITED_SHARES": 1894454545,
+          "OTHER_UNLIMITED_SHARES": 156460915,
+          "HOLD_NUM_RATIO": 0.83,
+          "LIMITED_SHARES_RATIO": 91.6,
+          "UNLIMITED_SHARES_RATIO": 7.57
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中核铀业有限责任公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 1197043120,
+          "HOLD_NUM_RATIO": 57.88,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "北京惠核投资有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 186886700,
+          "HOLD_NUM_RATIO": 9.04,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "国新投资有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 152574570,
+          "HOLD_NUM_RATIO": 7.38,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "中核产业基金管理有限公司-北京建源旭核股权投资基金合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 124591740,
+          "HOLD_NUM_RATIO": 6.02,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国核能电力股份有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 77870520,
+          "HOLD_NUM_RATIO": 3.77,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "航天投资控股有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 46721220,
+          "HOLD_NUM_RATIO": 2.26,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "核工业北京化工冶金研究院",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 15573740,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国原子能工业有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 15573740,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中核大地生态科技有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 15573740,
+          "HOLD_NUM_RATIO": 0.75,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国核工业集团资本控股有限公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 12409095,
+          "HOLD_NUM_RATIO": 0.6,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 12,
+          "TOTAL_FREE_SHARES": 16485485,
+          "TOTAL_SHARES_RATIO": 9.48929015,
+          "ALL_SHARES_RATIO": 0.79710038
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 4224385,
+          "TOTAL_SHARES_RATIO": 2.43161878,
+          "ALL_SHARES_RATIO": 0.20425598
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "03",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 1766677,
+          "TOTAL_SHARES_RATIO": 1.01692553,
+          "ALL_SHARES_RATIO": 0.08542175
+        },
+        {
+          "SECUCODE": "001280.SZ",
+          "SECURITY_CODE": "001280",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 10494423,
+          "TOTAL_SHARES_RATIO": 6.04074584,
+          "ALL_SHARES_RATIO": 0.50742265
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "512400",
+          "HOLDER_NAME": "南方中证申万有色金属ETF",
+          "TOTAL_SHARES": 1924774,
+          "HOLD_VALUE": 115909890.28,
+          "TOTALSHARES_RATIO": 0.093066,
+          "FREESHARES_RATIO": 1.10792852,
+          "FREE_MARKET_CAP": 115909890.28,
+          "FREE_SHARES": 1924774,
+          "SECURITY_CODE": "001280",
+          "FUND_CODE": "512400",
+          "FUND_DERIVECODE": "512400.SH",
+          "NETVALUE_RATIO": 0.51
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "560860",
+          "HOLDER_NAME": "万家中证工业有色金属主题ETF",
+          "TOTAL_SHARES": 1005001,
+          "HOLD_VALUE": 60521160.22,
+          "TOTALSHARES_RATIO": 0.04859345,
+          "FREESHARES_RATIO": 0.57849351,
+          "FREE_MARKET_CAP": 60521160.22,
+          "FREE_SHARES": 1005001,
+          "SECURITY_CODE": "001280",
+          "FUND_CODE": "560860",
+          "FUND_DERIVECODE": "560860.SH",
+          "NETVALUE_RATIO": 0.79
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159157",
+          "HOLDER_NAME": "天弘中证工业有色金属主题ETF",
+          "TOTAL_SHARES": 815483,
+          "HOLD_VALUE": 49108386.26,
+          "TOTALSHARES_RATIO": 0.03942995,
+          "FREESHARES_RATIO": 0.46940413,
+          "FREE_MARKET_CAP": 49108386.26,
+          "FREE_SHARES": 815483,
+          "SECURITY_CODE": "001280",
+          "FUND_CODE": "159157",
+          "FUND_DERIVECODE": "159157.SZ",
+          "NETVALUE_RATIO": 0.79
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "010994",
+          "HOLDER_NAME": "博时创新经济混合A",
+          "TOTAL_SHARES": 412527,
+          "HOLD_VALUE": 24842375.94,
+          "TOTALSHARES_RATIO": 0.01994636,
+          "FREESHARES_RATIO": 0.23745667,
+          "FREE_MARKET_CAP": 24842375.94,
+          "FREE_SHARES": 412527,
+          "SECURITY_CODE": "001280",
+          "FUND_CODE": "010994",
+          "FUND_DERIVECODE": "010994.OF",
+          "NETVALUE_RATIO": 7.44
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "019297",
+          "HOLDER_NAME": "博时卓越优选混合A",
+          "TOTAL_SHARES": 41700,
+          "HOLD_VALUE": 2511174,
+          "TOTALSHARES_RATIO": 0.00201626,
+          "FREESHARES_RATIO": 0.02400314,
+          "FREE_MARKET_CAP": 2511174,
+          "FREE_SHARES": 41700,
+          "SECURITY_CODE": "001280",
+          "FUND_CODE": "019297",
+          "FUND_DERIVECODE": "019297.OF",
+          "NETVALUE_RATIO": 5.49
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001280.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "024452",
+          "HOLDER_NAME": "博时卓睿成长股票A",
+          "TOTAL_SHARES": 24900,
+          "HOLD_VALUE": 1499478,
+          "TOTALSHARES_RATIO": 0.00120396,
+          "FREESHARES_RATIO": 0.01433281,
+          "FREE_MARKET_CAP": 1499478,
+          "FREE_SHARES": 24900,
+          "SECURITY_CODE": "001280",
+          "FUND_CODE": "024452",
+          "FUND_DERIVECODE": "024452.OF",
+          "NETVALUE_RATIO": 4.83
+        }
+      ]
+    }
+  },
+  "raw_hash": "538d3160b67fe4d1"
+}

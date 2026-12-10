@@ -41,6 +41,7 @@ public sealed class MarketImportResult
     public int Scanned { get; set; }
     public int Rows { get; set; }
     public int Written { get; set; }
+    public bool WriteFailed { get; set; }
     public string? TradeDate { get; set; }
     public List<string> Errors { get; } = [];
 }

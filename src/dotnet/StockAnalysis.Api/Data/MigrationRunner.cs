@@ -45,7 +45,22 @@ public sealed class MigrationRunner(
 
     private sealed record AppliedRow(int Version, string Name, string Checksum, DateTime AppliedAt, int ExecutionMs);
 
+    private readonly SemaphoreSlim _migrationGate = new(1);
+
     public async Task<MigrationReport> MigrateAsync(CancellationToken ct = default)
+    {
+        await _migrationGate.WaitAsync(ct);
+        try
+        {
+            return await ApplyAsync(ct);
+        }
+        finally
+        {
+            _migrationGate.Release();
+        }
+    }
+
+    private async Task<MigrationReport> ApplyAsync(CancellationToken ct)
     {
         var report = new MigrationReport();
         await db.EnsureDatabaseAsync();

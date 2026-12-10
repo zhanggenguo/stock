@@ -94,8 +94,10 @@ public sealed class IndustryQuery(Db db)
 
         var sw = System.Diagnostics.Stopwatch.StartNew();
         await using var conn = db.Open();
+        await using var transaction = await conn.BeginTransactionAsync();
         foreach (var sql in RebuildStatements)
-            await conn.ExecuteAsync(sql);
+            await conn.ExecuteAsync(sql, transaction: transaction);
+        await transaction.CommitAsync();
         sw.Stop();
 
         return new IndustryRebuildResult

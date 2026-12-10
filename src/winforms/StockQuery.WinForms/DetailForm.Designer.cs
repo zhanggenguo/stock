@@ -27,13 +27,12 @@ namespace StockQuery.WinForms
             System.Windows.Forms.DataGridViewTextBoxColumn colPeTtm = new System.Windows.Forms.DataGridViewTextBoxColumn();
             System.Windows.Forms.DataGridViewTextBoxColumn colPb = new System.Windows.Forms.DataGridViewTextBoxColumn();
             System.Windows.Forms.DataGridViewTextBoxColumn colQuality = new System.Windows.Forms.DataGridViewTextBoxColumn();
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartAreaPrice = new System.Windows.Forms.DataVisualization.Charting.ChartArea("PriceArea");
-            System.Windows.Forms.DataVisualization.Charting.Series seriesClose = new System.Windows.Forms.DataVisualization.Charting.Series("收盘价");
-            System.Windows.Forms.DataVisualization.Charting.Title chartTitle = new System.Windows.Forms.DataVisualization.Charting.Title("历史收盘价走势");
             this._tabs = new System.Windows.Forms.TabControl();
             this._tabPrice = new System.Windows.Forms.TabPage();
             this._gridMarket = new System.Windows.Forms.DataGridView();
-            this._chart = new System.Windows.Forms.DataVisualization.Charting.Chart();
+            this._chart = new ScottPlot.WinForms.FormsPlot();
+            this._chartOptions = new System.Windows.Forms.Panel();
+            this._showVolume = new System.Windows.Forms.CheckBox();
             this._lblPriceHint = new System.Windows.Forms.Label();
             this._tabCompany = new System.Windows.Forms.TabPage();
             this._panel = new System.Windows.Forms.Panel();
@@ -58,6 +57,7 @@ namespace StockQuery.WinForms
             // _tabPrice
             //
             this._tabPrice.Controls.Add(this._gridMarket);
+            this._tabPrice.Controls.Add(this._chartOptions);
             this._tabPrice.Controls.Add(this._chart);
             this._tabPrice.Controls.Add(this._lblPriceHint);
             this._tabPrice.Location = new System.Drawing.Point(4, 24);
@@ -190,40 +190,29 @@ namespace StockQuery.WinForms
             this._gridMarket.Size = new System.Drawing.Size(986, 406);
             this._gridMarket.TabIndex = 0;
             //
-            // chartAreaPrice
-            //
-            chartAreaPrice.AxisX.Interval = 1;
-            chartAreaPrice.AxisX.LabelStyle.Format = "MM-dd";
-            chartAreaPrice.AxisX.MajorGrid.Enabled = false;
-            chartAreaPrice.AxisY.MajorGrid.LineColor = System.Drawing.Color.LightGray;
-            chartAreaPrice.AxisY.Title = "收盘价(元)";
-            chartAreaPrice.Name = "PriceArea";
-            //
-            // seriesClose
-            //
-            seriesClose.BorderWidth = 2;
-            seriesClose.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Line;
-            seriesClose.MarkerSize = 5;
-            seriesClose.MarkerStyle = System.Windows.Forms.DataVisualization.Charting.MarkerStyle.Circle;
-            seriesClose.Name = "收盘价";
-            seriesClose.XValueType = System.Windows.Forms.DataVisualization.Charting.ChartValueType.DateTime;
-            seriesClose.YValueType = System.Windows.Forms.DataVisualization.Charting.ChartValueType.Double;
-            //
-            // chartTitle
-            //
-            chartTitle.Name = "TitlePrice";
-            chartTitle.Text = "历史收盘价走势";
-            //
             // _chart
             //
-            this._chart.ChartAreas.Add(chartAreaPrice);
-            this._chart.Series.Add(seriesClose);
-            this._chart.Titles.Add(chartTitle);
             this._chart.Dock = System.Windows.Forms.DockStyle.Bottom;
             this._chart.Location = new System.Drawing.Point(3, 409);
             this._chart.Name = "_chart";
             this._chart.Size = new System.Drawing.Size(986, 244);
             this._chart.TabIndex = 1;
+            //
+            // _chartOptions
+            //
+            this._chartOptions.Controls.Add(this._showVolume);
+            this._chartOptions.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this._chartOptions.Height = 30;
+            this._chartOptions.Name = "_chartOptions";
+            //
+            // _showVolume
+            //
+            this._showVolume.AutoSize = true;
+            this._showVolume.Location = new System.Drawing.Point(12, 5);
+            this._showVolume.Name = "_showVolume";
+            this._showVolume.Text = "显示成交量";
+            this._showVolume.UseVisualStyleBackColor = true;
+            this._showVolume.CheckedChanged += new System.EventHandler(this.ShowVolume_CheckedChanged);
             //
             // _lblPriceHint
             //
@@ -293,7 +282,9 @@ namespace StockQuery.WinForms
         private System.Windows.Forms.TabControl _tabs;
         private System.Windows.Forms.TabPage _tabPrice;
         private System.Windows.Forms.DataGridView _gridMarket;
-        private System.Windows.Forms.DataVisualization.Charting.Chart _chart;
+        private ScottPlot.WinForms.FormsPlot _chart;
+        private System.Windows.Forms.Panel _chartOptions;
+        private System.Windows.Forms.CheckBox _showVolume;
         private System.Windows.Forms.Label _lblPriceHint;
         private System.Windows.Forms.TabPage _tabCompany;
         private System.Windows.Forms.Panel _panel;

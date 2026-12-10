@@ -1,0 +1,920 @@
+{
+  "company_id": "SH600977",
+  "code": "600977",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:06:06+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH600977",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH600977"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "SECURITY_NAME_ABBR": "中国电影",
+          "ORG_CODE": "10164752",
+          "ORG_NAME": "中国电影产业集团股份有限公司",
+          "ORG_NAME_EN": "CHINA FILM GROUP CO.,LTD.",
+          "FORMERNAME": null,
+          "STR_CODEA": "600977",
+          "STR_NAMEA": "中国电影",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所主板A股",
+          "EM2016": "文化传媒-影视动漫-影视",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "文化、体育和娱乐业-广播、电视、电影和录音制作业",
+          "PRESIDENT": "李现曾",
+          "LEGAL_PERSON": "李现曾",
+          "SECRETARY": "李现曾(代)",
+          "CHAIRMAN": null,
+          "SECPRESENT": "崔婧",
+          "INDEDIRECTORS": "王梦秋,李小荣,张树武,张影,李燕",
+          "ORG_TEL": "010-88310001,010-88321280",
+          "ORG_EMAIL": "ir@chinafilm.com",
+          "ORG_FAX": "010-88310012",
+          "ORG_WEB": "www.zgdygf.com",
+          "ADDRESS": "北京市海淀区北三环中路77号北京电影制片厂",
+          "REG_ADDRESS": "北京市怀柔区杨宋镇凤翔科技开发区凤和一园10号",
+          "PROVINCE": "北京",
+          "ADDRESS_POSTCODE": "100088",
+          "REG_CAPITAL": 186700,
+          "REG_NUM": "911100007178284114",
+          "EMP_NUM": 2763,
+          "TATOLNUMBER": 11,
+          "LAW_FIRM": "北京市环球律师事务所",
+          "ACCOUNTFIRM_NAME": "致同会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    中国电影产业集团股份有限公司(原名中国电影股份有限公司,简称“中国电影”,股票代码:600977)成立于2010年,由中国电影集团公司联合7家战略投资单位共同发起设立。2016年8月9日,中国电影在上海证券交易所主板上市,成为第一家登陆A股市场的电影国企。2025年6月21日,公司正式更名为中国电影产业集团股份有限公司。公司主营业务包括创作、发行、放映、科技、服务、创新六大板块,涵盖电影剧集制片,电影后产品经营;国产与进口电影宣传发行,二级市场发行;影院投资与管理,院线经营;电影科技研发,影视设备生产销售与技术服务;影视制作,票务平台和融资租赁服务等业务领域。",
+          "BUSINESS_SCOPE": "电影摄制,电影发行,电视剧制作。影院、院线的投资、经营、管理;影视器材生产、销售、租赁;影视设备、车辆的租赁;美术置景;影视作品、节目的后期制作;影视技术服务;电影新媒体的开发;影片洗印;演艺人经纪;广告经营;进出口业务;代理销售彩票。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "FOUND_DATE": "2010-12-09 00:00:00",
+          "LISTING_DATE": "2016-08-09 00:00:00",
+          "AFTER_ISSUE_PE": 22.98,
+          "ONLINE_ISSUE_DATE": "2016-07-28 00:00:00",
+          "ISSUE_WAY": "网上定价发行,网下询价配售,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 467000000,
+          "ISSUE_PRICE": 8.92,
+          "DEC_SUMISSUEFEE": 72697100,
+          "TOTAL_FUNDS": 4165640000,
+          "NET_RAISE_FUNDS": 4092942900,
+          "OPEN_PRICE": 10.7,
+          "CLOSE_PRICE": 12.84,
+          "TURNOVERRATE": 0.0386,
+          "HIGH_PRICE": 12.84,
+          "OFFLINE_VAP_RATIO": 0.00575939,
+          "ONLINE_ISSUE_LWR": 0.2202607
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 112731,
+          "TOTAL_NUM_RATIO": -13.0846,
+          "AVG_FREE_SHARES": 16561,
+          "AVG_FREESHARES_RATIO": 15.054421587673,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 12.89,
+          "AVG_HOLD_AMT": 213478.368860384,
+          "HOLD_RATIO_TOTAL": 72.44937059,
+          "FREEHOLD_RATIO_TOTAL": 72.44937059
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 129702,
+          "TOTAL_NUM_RATIO": -11.4227,
+          "AVG_FREE_SHARES": 14394,
+          "AVG_FREESHARES_RATIO": 12.89571479237,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 12.889238126,
+          "AVG_HOLD_AMT": 185534.591457664,
+          "HOLD_RATIO_TOTAL": 71.30329663,
+          "FREEHOLD_RATIO_TOTAL": 71.30329663
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 146428,
+          "TOTAL_NUM_RATIO": -10.9351,
+          "AVG_FREE_SHARES": 12750,
+          "AVG_FREESHARES_RATIO": 12.277706449586,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 13.3980238415,
+          "AVG_HOLD_AMT": 170828.738438553,
+          "HOLD_RATIO_TOTAL": 71.84169941,
+          "FREEHOLD_RATIO_TOTAL": 71.84169941
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 164406,
+          "TOTAL_NUM_RATIO": 11.396,
+          "AVG_FREE_SHARES": 11356,
+          "AVG_FREESHARES_RATIO": -10.230161916232,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 15.682571466,
+          "AVG_HOLD_AMT": 178091.802774972,
+          "HOLD_RATIO_TOTAL": 72.04138645,
+          "FREEHOLD_RATIO_TOTAL": 72.04138645
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 147587,
+          "TOTAL_NUM_RATIO": 102.3015,
+          "AVG_FREE_SHARES": 12650,
+          "AVG_FREESHARES_RATIO": -50.568817036731,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 15.64,
+          "AVG_HOLD_AMT": 197848.591000562,
+          "HOLD_RATIO_TOTAL": 72.14289555,
+          "FREEHOLD_RATIO_TOTAL": 72.14289555
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 72954,
+          "TOTAL_NUM_RATIO": -3.7737,
+          "AVG_FREE_SHARES": 25591,
+          "AVG_FREESHARES_RATIO": 3.921649258437,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 10.7101921648,
+          "AVG_HOLD_AMT": 274089.546449566,
+          "HOLD_RATIO_TOTAL": 72.534315,
+          "FREEHOLD_RATIO_TOTAL": 72.534315
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 75815,
+          "TOTAL_NUM_RATIO": 4.6749,
+          "AVG_FREE_SHARES": 24625,
+          "AVG_FREESHARES_RATIO": -4.46613466992,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 10.6302653576,
+          "AVG_HOLD_AMT": 261778.083791324,
+          "HOLD_RATIO_TOTAL": 72.41399727,
+          "FREEHOLD_RATIO_TOTAL": 72.41399727
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 72429,
+          "TOTAL_NUM_RATIO": -9.1207,
+          "AVG_FREE_SHARES": 25776,
+          "AVG_FREESHARES_RATIO": 10.036035289732,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 11.5687726578,
+          "AVG_HOLD_AMT": 298207.880160055,
+          "HOLD_RATIO_TOTAL": 72.52380086,
+          "FREEHOLD_RATIO_TOTAL": 72.52380086
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 79698,
+          "TOTAL_NUM_RATIO": 0.6962,
+          "AVG_FREE_SHARES": 23425,
+          "AVG_FREESHARES_RATIO": -0.69135988356,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 12.057032658,
+          "AVG_HOLD_AMT": 282447.237979447,
+          "HOLD_RATIO_TOTAL": 72.7824083,
+          "FREEHOLD_RATIO_TOTAL": 72.7824083
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 79147,
+          "TOTAL_NUM_RATIO": -4.0165,
+          "AVG_FREE_SHARES": 23589,
+          "AVG_FREESHARES_RATIO": 4.1846184947,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 10.6509198544,
+          "AVG_HOLD_AMT": 251244.739133066,
+          "HOLD_RATIO_TOTAL": 72.67143465,
+          "FREEHOLD_RATIO_TOTAL": 72.67143465
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2017-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2016-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2016-08-09 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2016-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "END_DATE": "2014-06-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "HOLDER_NAME": "中国电影集团公司",
+          "HOLD_RATIO": 67.36
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中国电影集团公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1257682500,
+          "FREE_HOLDNUM_RATIO": 67.3638189609,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 19897347,
+          "FREE_HOLDNUM_RATIO": 1.065738993037,
+          "HOLD_NUM_CHANGE": "11129851",
+          "CHANGE_RATIO": 126.94446624
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "长影集团有限责任公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13523500,
+          "FREE_HOLDNUM_RATIO": 0.724343867167,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国联合网络通信集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13523500,
+          "FREE_HOLDNUM_RATIO": 0.724343867167,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国国际电视总公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13523500,
+          "FREE_HOLDNUM_RATIO": 0.724343867167,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "陈栗",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 10530000,
+          "FREE_HOLDNUM_RATIO": 0.564006427424,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "央广传媒集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 8768500,
+          "FREE_HOLDNUM_RATIO": 0.469657204071,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "高盛国际-自有资金",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5205921,
+          "FREE_HOLDNUM_RATIO": 0.278838832351,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "招商银行股份有限公司-东方红京东大数据灵活配置混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5004400,
+          "FREE_HOLDNUM_RATIO": 0.268044991966,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国工商银行股份有限公司-广发中证传媒交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4970581,
+          "FREE_HOLDNUM_RATIO": 0.266233583289,
+          "HOLD_NUM_CHANGE": "1462797",
+          "CHANGE_RATIO": 41.70145596
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 1352629749,
+          "LIMITED_SHARES": null,
+          "OTHER_UNLIMITED_SHARES": 514370251,
+          "HOLD_NUM_RATIO": 72.45,
+          "LIMITED_SHARES_RATIO": null,
+          "UNLIMITED_SHARES_RATIO": 27.55
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中国电影集团公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1257682500,
+          "HOLD_NUM_RATIO": 67.36,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 19897347,
+          "HOLD_NUM_RATIO": 1.07,
+          "HOLD_NUM_CHANGE": "11129851",
+          "CHANGE_RATIO": 126.94446624
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "长影集团有限责任公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13523500,
+          "HOLD_NUM_RATIO": 0.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国国际电视总公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13523500,
+          "HOLD_NUM_RATIO": 0.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国联合网络通信集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13523500,
+          "HOLD_NUM_RATIO": 0.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "陈栗",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 10530000,
+          "HOLD_NUM_RATIO": 0.56,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "央广传媒集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 8768500,
+          "HOLD_NUM_RATIO": 0.47,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "高盛国际-自有资金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5205921,
+          "HOLD_NUM_RATIO": 0.28,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "招商银行股份有限公司-东方红京东大数据灵活配置混合型证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5004400,
+          "HOLD_NUM_RATIO": 0.27,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国工商银行股份有限公司-广发中证传媒交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4970581,
+          "HOLD_NUM_RATIO": 0.27,
+          "HOLD_NUM_CHANGE": "1462797",
+          "CHANGE_RATIO": 41.70145596
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 12,
+          "TOTAL_FREE_SHARES": 1343733302,
+          "TOTAL_SHARES_RATIO": 71.97286031,
+          "ALL_SHARES_RATIO": 71.97286031
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 11608534,
+          "TOTAL_SHARES_RATIO": 0.62177472,
+          "ALL_SHARES_RATIO": 0.62177472
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 5205921,
+          "TOTAL_SHARES_RATIO": 0.27883883,
+          "ALL_SHARES_RATIO": 0.27883883
+        },
+        {
+          "SECUCODE": "600977.SH",
+          "SECURITY_CODE": "600977",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 1326918847,
+          "TOTAL_SHARES_RATIO": 71.07224676,
+          "ALL_SHARES_RATIO": 71.07224676
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "001564",
+          "HOLDER_NAME": "东方红京东大数据混合A",
+          "TOTAL_SHARES": 5004400,
+          "HOLD_VALUE": 64506716,
+          "TOTALSHARES_RATIO": 0.26804499,
+          "FREESHARES_RATIO": 0.26804499,
+          "FREE_MARKET_CAP": 64506716,
+          "FREE_SHARES": 5004400,
+          "SECURITY_CODE": "600977",
+          "FUND_CODE": "001564",
+          "FUND_DERIVECODE": "001564.OF",
+          "NETVALUE_RATIO": 1.99
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "512980",
+          "HOLDER_NAME": "广发中证传媒ETF",
+          "TOTAL_SHARES": 4970581,
+          "HOLD_VALUE": 64070789.09,
+          "TOTALSHARES_RATIO": 0.26623358,
+          "FREESHARES_RATIO": 0.26623358,
+          "FREE_MARKET_CAP": 64070789.09,
+          "FREE_SHARES": 4970581,
+          "SECURITY_CODE": "600977",
+          "FUND_CODE": "512980",
+          "FUND_DERIVECODE": "512980.SH",
+          "NETVALUE_RATIO": 1.37
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "516620",
+          "HOLDER_NAME": "国泰中证影视主题ETF",
+          "TOTAL_SHARES": 702553,
+          "HOLD_VALUE": 9055908.17,
+          "TOTALSHARES_RATIO": 0.03763005,
+          "FREESHARES_RATIO": 0.03763005,
+          "FREE_MARKET_CAP": 9055908.17,
+          "FREE_SHARES": 702553,
+          "SECURITY_CODE": "600977",
+          "FUND_CODE": "516620",
+          "FUND_DERIVECODE": "516620.SH",
+          "NETVALUE_RATIO": 4.84
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159855",
+          "HOLDER_NAME": "银华中证影视主题ETF",
+          "TOTAL_SHARES": 496200,
+          "HOLD_VALUE": 6396018,
+          "TOTALSHARES_RATIO": 0.0265774,
+          "FREESHARES_RATIO": 0.0265774,
+          "FREE_MARKET_CAP": 6396018,
+          "FREE_SHARES": 496200,
+          "SECURITY_CODE": "600977",
+          "FUND_CODE": "159855",
+          "FUND_DERIVECODE": "159855.SZ",
+          "NETVALUE_RATIO": 4.9
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600977.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "005585",
+          "HOLDER_NAME": "银河文体娱乐混合A",
+          "TOTAL_SHARES": 434800,
+          "HOLD_VALUE": 5604572,
+          "TOTALSHARES_RATIO": 0.0232887,
+          "FREESHARES_RATIO": 0.0232887,
+          "FREE_MARKET_CAP": 5604572,
+          "FREE_SHARES": 434800,
+          "SECURITY_CODE": "600977",
+          "FUND_CODE": "005585",
+          "FUND_DERIVECODE": "005585.OF",
+          "NETVALUE_RATIO": 4.28
+        }
+      ]
+    }
+  },
+  "raw_hash": "f2831e471031af58"
+}

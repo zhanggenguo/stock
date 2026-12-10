@@ -1,0 +1,889 @@
+{
+  "company_id": "SZ000420",
+  "code": "000420",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:08:36+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ000420",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ000420"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "SECURITY_NAME_ABBR": "吉林化纤",
+          "ORG_CODE": "10634815",
+          "ORG_NAME": "吉林化纤股份有限公司",
+          "ORG_NAME_EN": "JILIN CHEMICAL FIBRE CO.,LTD",
+          "FORMERNAME": "吉林化纤→G吉纤→吉林化纤→*ST吉纤",
+          "STR_CODEA": "000420",
+          "STR_NAMEA": "吉林化纤",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "基础化工-合成纤维及树脂-粘胶纤维",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-化学纤维制造业",
+          "PRESIDENT": "金东杰",
+          "LEGAL_PERSON": "金东杰",
+          "SECRETARY": "曲大军",
+          "CHAIRMAN": "金东杰",
+          "SECPRESENT": "徐鹏",
+          "INDEDIRECTORS": "祝成炎,王丹丹,林刚,付雪莲",
+          "ORG_TEL": "0432-63502452,0432-63502331,0432-63503660",
+          "ORG_EMAIL": "jlhx@jlhxjt.com",
+          "ORG_FAX": "0432-63502329",
+          "ORG_WEB": "www.jlhxjt.com",
+          "ADDRESS": "吉林市经济技术开发区昆仑街216号",
+          "REG_ADDRESS": "吉林市经济技术开发区昆仑街216号",
+          "PROVINCE": "吉林",
+          "ADDRESS_POSTCODE": "132115",
+          "REG_CAPITAL": 245886.8343,
+          "REG_NUM": "91220201124496079Q",
+          "EMP_NUM": 6032,
+          "TATOLNUMBER": 12,
+          "LAW_FIRM": "吉林琴明世兴律师事务所",
+          "ACCOUNTFIRM_NAME": "北京德皓国际会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    吉林化纤股份有限公司始建于1959年,1964年建成投产,下辖及管理两家上市公司、2家外埠公司等40余家企业,是以传统纤维产业、战略新兴产业为主的大型国有企业,主导产品包括人造丝、腈纶纤维、竹纤维、碳纤维及复材制品,客户广布于国内20多个省、市及亚、欧、美、非30多个国家和地区;公司现有人造丝产能9万吨/年,占全球的30%;腈纶纤维产能53万吨/年,占全球的40%;竹纤维产能15万吨/年;碳纤维产业链产能24万吨。公司先后荣获全国重合同守信用单位、全国先进基层党组织、全国纺织工业先进集体、全国文明单位、全国企业管理现代化创新成果一等奖,成功入选“创建世界一流专精特新示范企业”等多项荣誉。",
+          "BUSINESS_SCOPE": "纤维素纤维原料及纤维制造;化工产品销售(不含许可类化工产品);石墨及碳素制品制造;石墨及碳素制品销售;高性能纤维及复合材料制造;高性能纤维及复合材料销售;货物进出口;新材料技术研发;普通机械设备安装服务;通用零部件制造;劳务服务(不含劳务派遣)。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "FOUND_DATE": "1988-11-09 00:00:00",
+          "LISTING_DATE": "1996-08-02 00:00:00",
+          "AFTER_ISSUE_PE": 12.94,
+          "ONLINE_ISSUE_DATE": "1996-07-23 00:00:00",
+          "ISSUE_WAY": "网下定价发行",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 30976000,
+          "ISSUE_PRICE": 6.99,
+          "DEC_SUMISSUEFEE": 8053740,
+          "TOTAL_FUNDS": 216522240,
+          "NET_RAISE_FUNDS": 208468480,
+          "OPEN_PRICE": 11.88,
+          "CLOSE_PRICE": 9.8,
+          "TURNOVERRATE": 46.9385,
+          "HIGH_PRICE": 11.88,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": 0.42639
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 117808,
+          "TOTAL_NUM_RATIO": -6.007,
+          "AVG_FREE_SHARES": 20871,
+          "AVG_FREESHARES_RATIO": 6.420390847659,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.44,
+          "AVG_HOLD_AMT": 71796.3735902485,
+          "HOLD_RATIO_TOTAL": 26.91798721,
+          "FREEHOLD_RATIO_TOTAL": 26.91900534
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 125337,
+          "TOTAL_NUM_RATIO": -11.3016,
+          "AVG_FREE_SHARES": 19611,
+          "AVG_FREESHARES_RATIO": 12.744331709581,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 4.05,
+          "AVG_HOLD_AMT": 79428.1120431317,
+          "HOLD_RATIO_TOTAL": 27.27943295,
+          "FREEHOLD_RATIO_TOTAL": 27.27849875
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 141307,
+          "TOTAL_NUM_RATIO": -0.7885,
+          "AVG_FREE_SHARES": 17395,
+          "AVG_FREESHARES_RATIO": 0.794723545189,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 4.73,
+          "AVG_HOLD_AMT": 82278.3626528764,
+          "HOLD_RATIO_TOTAL": 27.98990678,
+          "FREEHOLD_RATIO_TOTAL": 27.98986247
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 142430,
+          "TOTAL_NUM_RATIO": 32.7561,
+          "AVG_FREE_SHARES": 17257,
+          "AVG_FREESHARES_RATIO": -24.673736983847,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 4.53,
+          "AVG_HOLD_AMT": 78178.0626468441,
+          "HOLD_RATIO_TOTAL": 29.57530736,
+          "FREEHOLD_RATIO_TOTAL": 29.58532648
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 107287,
+          "TOTAL_NUM_RATIO": -5.0843,
+          "AVG_FREE_SHARES": 22910,
+          "AVG_FREESHARES_RATIO": 5.35666017318,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 4.22,
+          "AVG_HOLD_AMT": 96683.5816404597,
+          "HOLD_RATIO_TOTAL": 31.11456692,
+          "FREEHOLD_RATIO_TOTAL": 31.12516447
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 113034,
+          "TOTAL_NUM_RATIO": 27.4499,
+          "AVG_FREE_SHARES": 21745,
+          "AVG_FREESHARES_RATIO": -21.537671635011,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.9,
+          "AVG_HOLD_AMT": 84809.185357503,
+          "HOLD_RATIO_TOTAL": 32.01355417,
+          "FREEHOLD_RATIO_TOTAL": 32.02445792
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 88689,
+          "TOTAL_NUM_RATIO": -0.2463,
+          "AVG_FREE_SHARES": 27715,
+          "AVG_FREESHARES_RATIO": 0.246930284477,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.73,
+          "AVG_HOLD_AMT": 103377.476049905,
+          "HOLD_RATIO_TOTAL": 33.51764133,
+          "FREEHOLD_RATIO_TOTAL": 33.52909829
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 88908,
+          "TOTAL_NUM_RATIO": 18.6357,
+          "AVG_FREE_SHARES": 27646,
+          "AVG_FREESHARES_RATIO": -15.708029774706,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.61,
+          "AVG_HOLD_AMT": 99805.2098374725,
+          "HOLD_RATIO_TOTAL": 32.49032964,
+          "FREEHOLD_RATIO_TOTAL": 32.50143544
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 74942,
+          "TOTAL_NUM_RATIO": -12.1451,
+          "AVG_FREE_SHARES": 32798,
+          "AVG_FREESHARES_RATIO": 13.824023911825,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.42,
+          "AVG_HOLD_AMT": 112172.37395666,
+          "HOLD_RATIO_TOTAL": 34.39541529,
+          "FREEHOLD_RATIO_TOTAL": 34.40731227
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 85302,
+          "TOTAL_NUM_RATIO": 4.4242,
+          "AVG_FREE_SHARES": 28815,
+          "AVG_FREESHARES_RATIO": -4.236809316441,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 3.16,
+          "AVG_HOLD_AMT": 91056.9193205318,
+          "HOLD_RATIO_TOTAL": 32.95931359,
+          "FREEHOLD_RATIO_TOTAL": 32.97071384
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2026-01-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-12-29 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-05-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-12-02 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-11-25 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-11-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-11-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-07-20 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-06-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-05-31 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-12-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-11-22 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-09-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2021-01-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2020-11-30 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2019-06-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2019-06-20 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2019-06-06 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "HOLDER_NAME": "吉林省人民政府国有资产监督管理委员会",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "吉林化纤集团有限责任公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 318301235,
+          "FREE_HOLDNUM_RATIO": 12.945519236078,
+          "HOLD_NUM_CHANGE": "234161",
+          "CHANGE_RATIO": 0.07362001
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "吉林市国有资本发展控股集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 122657545,
+          "FREE_HOLDNUM_RATIO": 4.988562511382,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "上海方大投资管理有限责任公司",
+          "HOLDER_TYPE": "投资公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 115099417,
+          "FREE_HOLDNUM_RATIO": 4.681168506414,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "吉林化纤福润德纺织有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 63556800,
+          "FREE_HOLDNUM_RATIO": 2.584896590123,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中信证券股份有限公司-易方达国证成长100交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 12559865,
+          "FREE_HOLDNUM_RATIO": 0.510817917373,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7433304,
+          "FREE_HOLDNUM_RATIO": 0.302317331315,
+          "HOLD_NUM_CHANGE": "-1755388",
+          "CHANGE_RATIO": -19.10378539
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "娄张钿",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6768800,
+          "FREE_HOLDNUM_RATIO": 0.275291519385,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "李列",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5757300,
+          "FREE_HOLDNUM_RATIO": 0.234153153373,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "陈竽伶",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5000000,
+          "FREE_HOLDNUM_RATIO": 0.203353267481,
+          "HOLD_NUM_CHANGE": "-4900000",
+          "CHANGE_RATIO": -49.49494949
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "招商银行股份有限公司-南方中证1000交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 4743600,
+          "FREE_HOLDNUM_RATIO": 0.192925311924,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 661877866,
+          "LIMITED_SHARES": 93000,
+          "OTHER_UNLIMITED_SHARES": 1796897477,
+          "HOLD_NUM_RATIO": 26.92,
+          "LIMITED_SHARES_RATIO": 0,
+          "UNLIMITED_SHARES_RATIO": 73.08
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "吉林化纤集团有限责任公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 318301235,
+          "HOLD_NUM_RATIO": 12.95,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "吉林市国有资本发展控股集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 122657545,
+          "HOLD_NUM_RATIO": 4.99,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "上海方大投资管理有限责任公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 115099417,
+          "HOLD_NUM_RATIO": 4.68,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "吉林化纤福润德纺织有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 63556800,
+          "HOLD_NUM_RATIO": 2.58,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中信证券股份有限公司-易方达国证成长100交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 12559865,
+          "HOLD_NUM_RATIO": 0.51,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7433304,
+          "HOLD_NUM_RATIO": 0.3,
+          "HOLD_NUM_CHANGE": "-1755388",
+          "CHANGE_RATIO": -19.10378539
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "娄张钿",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 6768800,
+          "HOLD_NUM_RATIO": 0.28,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "李列",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5757300,
+          "HOLD_NUM_RATIO": 0.23,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "陈竽伶",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5000000,
+          "HOLD_NUM_RATIO": 0.2,
+          "HOLD_NUM_CHANGE": "-4900000",
+          "CHANGE_RATIO": -49.49494949
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "招商银行股份有限公司-南方中证1000交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 4743600,
+          "HOLD_NUM_RATIO": 0.19,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 7,
+          "TOTAL_FREE_SHARES": 644351766,
+          "TOTAL_SHARES_RATIO": 26.20620741,
+          "ALL_SHARES_RATIO": 26.20521623
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 2,
+          "TOTAL_FREE_SHARES": 17303465,
+          "TOTAL_SHARES_RATIO": 0.70374323,
+          "ALL_SHARES_RATIO": 0.70371662
+        },
+        {
+          "SECUCODE": "000420.SZ",
+          "SECURITY_CODE": "000420",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 5,
+          "TOTAL_FREE_SHARES": 627048301,
+          "TOTAL_SHARES_RATIO": 25.50246418,
+          "ALL_SHARES_RATIO": 25.50149961
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159259",
+          "HOLDER_NAME": "易方达国证成长100ETF",
+          "TOTAL_SHARES": 12559865,
+          "HOLD_VALUE": 43205935.6,
+          "TOTALSHARES_RATIO": 0.5107986,
+          "FREESHARES_RATIO": 0.51081792,
+          "FREE_MARKET_CAP": 43205935.6,
+          "FREE_SHARES": 12559865,
+          "SECURITY_CODE": "000420",
+          "FUND_CODE": "159259",
+          "FUND_DERIVECODE": "159259.SZ",
+          "NETVALUE_RATIO": 0.49
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000420.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "512100",
+          "HOLDER_NAME": "南方中证1000ETF",
+          "TOTAL_SHARES": 4743600,
+          "HOLD_VALUE": 16317984,
+          "TOTALSHARES_RATIO": 0.19291802,
+          "FREESHARES_RATIO": 0.19292531,
+          "FREE_MARKET_CAP": 16317984,
+          "FREE_SHARES": 4743600,
+          "SECURITY_CODE": "000420",
+          "FUND_CODE": "512100",
+          "FUND_DERIVECODE": "512100.SH",
+          "NETVALUE_RATIO": 0.08
+        }
+      ]
+    }
+  },
+  "raw_hash": "9074057fa9899a9e"
+}

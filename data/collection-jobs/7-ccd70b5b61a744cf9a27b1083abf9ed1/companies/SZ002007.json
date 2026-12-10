@@ -1,0 +1,1001 @@
+{
+  "company_id": "SZ002007",
+  "code": "002007",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:16+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ002007",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ002007"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "SECURITY_NAME_ABBR": "华兰生物",
+          "ORG_CODE": "10007239",
+          "ORG_NAME": "华兰生物工程股份有限公司",
+          "ORG_NAME_EN": "Hualan Biological Engineering,Inc.",
+          "FORMERNAME": "华兰生物→G华兰",
+          "STR_CODEA": "002007",
+          "STR_NAMEA": "华兰生物",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "医药生物-生物医药-生物医药",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-医药制造业",
+          "PRESIDENT": "范蓓",
+          "LEGAL_PERSON": "安康",
+          "SECRETARY": "娄源成",
+          "CHAIRMAN": "安康",
+          "SECPRESENT": "娄源成",
+          "INDEDIRECTORS": "苏志国,张志谦,刘永丽",
+          "ORG_TEL": "0373-3559989",
+          "ORG_EMAIL": "hualan@hualanbio.com",
+          "ORG_FAX": "0373-3559991",
+          "ORG_WEB": "www.hualanbio.com",
+          "ADDRESS": "河南省新乡市华兰大道甲1号",
+          "REG_ADDRESS": "河南省新乡市华兰大道甲1号",
+          "PROVINCE": "河南",
+          "ADDRESS_POSTCODE": "453003",
+          "REG_CAPITAL": 182569.0986,
+          "REG_NUM": "91410000614914114G",
+          "EMP_NUM": 4117,
+          "TATOLNUMBER": 13,
+          "LAW_FIRM": "安徽承义律师事务所",
+          "ACCOUNTFIRM_NAME": "立信会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    华兰生物工程股份有限公司始建于1992年,是一家从事血液制品、疫苗、重组蛋白等生物制品研发、生产和销售的国家级高新技术企业、国家创新型试点企业。血液制品领域拥有人血白蛋白、静注人免疫球蛋白、人免疫球蛋白、人凝血酶原复合物、外科用冻干人纤维蛋白胶等众多以“华兰”为品牌的血液制品。是我国血液制品行业中血浆综合利用率高、品种多、规格全的企业之一。在疫苗领域,公司建有国内规模较大的疫苗产业化平台及应急研发体系,能快速反应、有效应对新发传染病。目前已上市的疫苗产品有9种,是我国首家获批生产的四价流感疫苗企业。在重组蛋白领域,公司积极布局单抗的研发,目前华兰多个单克隆抗体药物已进入临床试验阶段。“感恩、服务、爱心回报”,华兰生物长期捐助福利院、敬老院、血友病患者、贫困大学生,面对突发重大灾害、疫情,无论从药品还是资金都积极投入救助,以实际行动践行着企业的社会责任,被民政部授予中华慈善奖。",
+          "BUSINESS_SCOPE": "生产、销售自产的生物制品、血液制品。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "FOUND_DATE": "1992-03-30 00:00:00",
+          "LISTING_DATE": "2004-06-25 00:00:00",
+          "AFTER_ISSUE_PE": 19.95,
+          "ONLINE_ISSUE_DATE": "2004-06-10 00:00:00",
+          "ISSUE_WAY": "定向配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 22000000,
+          "ISSUE_PRICE": 15.74,
+          "DEC_SUMISSUEFEE": 16427700,
+          "TOTAL_FUNDS": 346280000,
+          "NET_RAISE_FUNDS": 329852300,
+          "OPEN_PRICE": 29.2,
+          "CLOSE_PRICE": 26.7,
+          "TURNOVERRATE": 65.4006,
+          "HIGH_PRICE": 31.48,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": null
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-11-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 137000,
+          "TOTAL_NUM_RATIO": -0.7246,
+          "AVG_FREE_SHARES": 11485,
+          "AVG_FREESHARES_RATIO": 0.729927007299,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 11.43,
+          "AVG_HOLD_AMT": 131281.730709635,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-11-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 138000,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": 11402,
+          "AVG_FREESHARES_RATIO": 0,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 11.9651178066,
+          "AVG_HOLD_AMT": 136432.087064255,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-10-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 138000,
+          "TOTAL_NUM_RATIO": -0.7194,
+          "AVG_FREE_SHARES": 11402,
+          "AVG_FREESHARES_RATIO": 0.724637681159,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 11.8176430596,
+          "AVG_HOLD_AMT": 134750.508341195,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-10-20 00:00:00",
+          "HOLDER_TOTAL_NUM": 139000,
+          "TOTAL_NUM_RATIO": -1.1162,
+          "AVG_FREE_SHARES": 11320,
+          "AVG_FREESHARES_RATIO": 1.128776978417,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 12.99,
+          "AVG_HOLD_AMT": 147052.692600432,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 140569,
+          "TOTAL_NUM_RATIO": 0.4064,
+          "AVG_FREE_SHARES": 11194,
+          "AVG_FREESHARES_RATIO": -0.404783415974,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 13.34,
+          "AVG_HOLD_AMT": 149329.257093385,
+          "HOLD_RATIO_TOTAL": 51.66627054,
+          "FREEHOLD_RATIO_TOTAL": 44.32200874
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 140000,
+          "TOTAL_NUM_RATIO": -0.7092,
+          "AVG_FREE_SHARES": 11239,
+          "AVG_FREESHARES_RATIO": 0.714285714286,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 13.16,
+          "AVG_HOLD_AMT": 147913.047076,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-08-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 141000,
+          "TOTAL_NUM_RATIO": 0.7143,
+          "AVG_FREE_SHARES": 11159,
+          "AVG_FREESHARES_RATIO": -0.709219858156,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 13.08,
+          "AVG_HOLD_AMT": 145971.227988085,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-07-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 140000,
+          "TOTAL_NUM_RATIO": -1.2401,
+          "AVG_FREE_SHARES": 11239,
+          "AVG_FREESHARES_RATIO": 1.255714285714,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 13.44,
+          "AVG_HOLD_AMT": 151060.133184,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 141758,
+          "TOTAL_NUM_RATIO": -2.9055,
+          "AVG_FREE_SHARES": 11100,
+          "AVG_FREESHARES_RATIO": 3.013919214738,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 12.19,
+          "AVG_HOLD_AMT": 135311.515598837,
+          "HOLD_RATIO_TOTAL": 51.62279571,
+          "FREEHOLD_RATIO_TOTAL": 44.27156742
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-04-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 146000,
+          "TOTAL_NUM_RATIO": -0.6803,
+          "AVG_FREE_SHARES": 10775,
+          "AVG_FREESHARES_RATIO": 0.684931506849,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 13.8827422356,
+          "AVG_HOLD_AMT": 149592.700591106,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-19 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-18 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-16 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-12 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-11 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-10 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-09 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-07-08 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2021-09-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2021-08-30 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2018-01-31 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2018-01-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "END_DATE": "2018-01-22 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "HOLDER_NAME": "安康",
+          "HOLD_RATIO": 17.95
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "重庆市晟康生物科技开发有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 274438679,
+          "FREE_HOLDNUM_RATIO": 17.440811568668,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "CYBER CREATOR LIMITED科康有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 239893954,
+          "FREE_HOLDNUM_RATIO": 15.24546490102,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "安康",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 81946852,
+          "FREE_HOLDNUM_RATIO": 5.207792172682,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "上海银行股份有限公司-银华中证创新药产业交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 16969111,
+          "FREE_HOLDNUM_RATIO": 1.078401442964,
+          "HOLD_NUM_CHANGE": "-1056448",
+          "CHANGE_RATIO": -5.8608335
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "首创证券股份有限公司",
+          "HOLDER_TYPE": "证券公司",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 15700000,
+          "FREE_HOLDNUM_RATIO": 0.997748359035,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 14761927,
+          "FREE_HOLDNUM_RATIO": 0.938133021685,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国银行股份有限公司-招商国证生物医药指数分级证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 14285322,
+          "FREE_HOLDNUM_RATIO": 0.907844368394,
+          "HOLD_NUM_CHANGE": "-1011300",
+          "CHANGE_RATIO": -6.61126358
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "南昌晟康新开企业管理中心(有限合伙)",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13502045,
+          "FREE_HOLDNUM_RATIO": 0.858066448559,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "何艳",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13378000,
+          "FREE_HOLDNUM_RATIO": 0.85018328326,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "石雯",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 12550000,
+          "FREE_HOLDNUM_RATIO": 0.797563178719,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 697425890,
+          "LIMITED_SHARES": 252147932,
+          "OTHER_UNLIMITED_SHARES": 876117164,
+          "HOLD_NUM_RATIO": 38.2,
+          "LIMITED_SHARES_RATIO": 13.81,
+          "UNLIMITED_SHARES_RATIO": 47.99
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "安康",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 327787406,
+          "HOLD_NUM_RATIO": 17.95,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "重庆市晟康生物科技开发有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 274438679,
+          "HOLD_NUM_RATIO": 15.03,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "CYBER CREATOR LIMITED科康有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 239893954,
+          "HOLD_NUM_RATIO": 13.14,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "上海银行股份有限公司-银华中证创新药产业交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 16969111,
+          "HOLD_NUM_RATIO": 0.93,
+          "HOLD_NUM_CHANGE": "-1056448",
+          "CHANGE_RATIO": -5.8608335
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "首创证券股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 15700000,
+          "HOLD_NUM_RATIO": 0.86,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 14761927,
+          "HOLD_NUM_RATIO": 0.81,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国银行股份有限公司-招商国证生物医药指数分级证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 14285322,
+          "HOLD_NUM_RATIO": 0.78,
+          "HOLD_NUM_CHANGE": "-1011300",
+          "CHANGE_RATIO": -6.61126358
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "南昌晟康新开企业管理中心(有限合伙)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13502045,
+          "HOLD_NUM_RATIO": 0.74,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "何艳",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13378000,
+          "HOLD_NUM_RATIO": 0.73,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "石雯",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 12550000,
+          "HOLD_NUM_RATIO": 0.69,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 13,
+          "TOTAL_FREE_SHARES": 591444605,
+          "TOTAL_SHARES_RATIO": 37.5868079,
+          "ALL_SHARES_RATIO": 32.39565785
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 8,
+          "TOTAL_FREE_SHARES": 33148000,
+          "TOTAL_SHARES_RATIO": 2.1065836,
+          "ALL_SHARES_RATIO": 1.81564133
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "04",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 15700000,
+          "TOTAL_SHARES_RATIO": 0.99774836,
+          "ALL_SHARES_RATIO": 0.85994838
+        },
+        {
+          "SECUCODE": "002007.SZ",
+          "SECURITY_CODE": "002007",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 542596605,
+          "TOTAL_SHARES_RATIO": 34.48247594,
+          "ALL_SHARES_RATIO": 29.72006814
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159992",
+          "HOLDER_NAME": "银华中证创新药产业ETF",
+          "TOTAL_SHARES": 16969111,
+          "HOLD_VALUE": 226367940.74,
+          "TOTALSHARES_RATIO": 0.92946239,
+          "FREESHARES_RATIO": 1.07840144,
+          "FREE_MARKET_CAP": 226367940.74,
+          "FREE_SHARES": 16969111,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "159992",
+          "FUND_DERIVECODE": "159992.SZ",
+          "NETVALUE_RATIO": 1.38
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "161726",
+          "HOLDER_NAME": "招商国证生物医药指数(LOF)A",
+          "TOTAL_SHARES": 14285322,
+          "HOLD_VALUE": 190566195.48,
+          "TOTALSHARES_RATIO": 0.78246111,
+          "FREESHARES_RATIO": 0.90784437,
+          "FREE_MARKET_CAP": 190566195.48,
+          "FREE_SHARES": 14285322,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "161726",
+          "FUND_DERIVECODE": "161726.SZ",
+          "NETVALUE_RATIO": 2.87
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "016355",
+          "HOLDER_NAME": "华夏国证疫苗与生物科技指数发起式A",
+          "TOTAL_SHARES": 604290,
+          "HOLD_VALUE": 8061228.6,
+          "TOTALSHARES_RATIO": 0.03309925,
+          "FREESHARES_RATIO": 0.03840314,
+          "FREE_MARKET_CAP": 8061228.6,
+          "FREE_SHARES": 604290,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "016355",
+          "FUND_DERIVECODE": "016355.OF",
+          "NETVALUE_RATIO": 5.04
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159643",
+          "HOLDER_NAME": "国泰国证疫苗与生物科技ETF",
+          "TOTAL_SHARES": 584254,
+          "HOLD_VALUE": 7793948.36,
+          "TOTALSHARES_RATIO": 0.0320018,
+          "FREESHARES_RATIO": 0.03712984,
+          "FREE_MARKET_CAP": 7793948.36,
+          "FREE_SHARES": 584254,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "159643",
+          "FUND_DERIVECODE": "159643.SZ",
+          "NETVALUE_RATIO": 5.29
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159657",
+          "HOLDER_NAME": "鹏华国证疫苗与生物科技ETF",
+          "TOTAL_SHARES": 375090,
+          "HOLD_VALUE": 5003700.6,
+          "TOTALSHARES_RATIO": 0.0205451,
+          "FREESHARES_RATIO": 0.02383729,
+          "FREE_MARKET_CAP": 5003700.6,
+          "FREE_SHARES": 375090,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "159657",
+          "FUND_DERIVECODE": "159657.SZ",
+          "NETVALUE_RATIO": 5.27
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159645",
+          "HOLDER_NAME": "富国国证疫苗与生物科技ETF",
+          "TOTAL_SHARES": 155833,
+          "HOLD_VALUE": 2078812.22,
+          "TOTALSHARES_RATIO": 0.00853556,
+          "FREESHARES_RATIO": 0.00990332,
+          "FREE_MARKET_CAP": 2078812.22,
+          "FREE_SHARES": 155833,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "159645",
+          "FUND_DERIVECODE": "159645.SZ",
+          "NETVALUE_RATIO": 5.25
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "011040",
+          "HOLDER_NAME": "天弘国证生物医药ETF发起式联接A",
+          "TOTAL_SHARES": 151200,
+          "HOLD_VALUE": 2017008,
+          "TOTALSHARES_RATIO": 0.0082818,
+          "FREESHARES_RATIO": 0.00960889,
+          "FREE_MARKET_CAP": 2017008,
+          "FREE_SHARES": 151200,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "011040",
+          "FUND_DERIVECODE": "011040.OF",
+          "NETVALUE_RATIO": 0.16
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "002007.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "023979",
+          "HOLDER_NAME": "诺德华证价值优选50指数发起式A",
+          "TOTAL_SHARES": 22900,
+          "HOLD_VALUE": 305486,
+          "TOTALSHARES_RATIO": 0.00125432,
+          "FREESHARES_RATIO": 0.00145531,
+          "FREE_MARKET_CAP": 305486,
+          "FREE_SHARES": 22900,
+          "SECURITY_CODE": "002007",
+          "FUND_CODE": "023979",
+          "FUND_DERIVECODE": "023979.OF",
+          "NETVALUE_RATIO": 1.96
+        }
+      ]
+    }
+  },
+  "raw_hash": "535aa77860479cbc"
+}

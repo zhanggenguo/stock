@@ -1,0 +1,943 @@
+{
+  "company_id": "SH600511",
+  "code": "600511",
+  "exchange": "SSE",
+  "fetched_at": "2026-11-30T22:05:32+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SH600511",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SH600511"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "SECURITY_NAME_ABBR": "国药股份",
+          "ORG_CODE": "10002597",
+          "ORG_NAME": "国药集团药业股份有限公司",
+          "ORG_NAME_EN": "China National Medicines Corporation Ltd.",
+          "FORMERNAME": "国药股份→G中国药",
+          "STR_CODEA": "600511",
+          "STR_NAMEA": "国药股份",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "上交所主板A股",
+          "EM2016": "医药生物-医药商业-医药商业",
+          "TRADE_MARKET": "上海证券交易所",
+          "INDUSTRYCSRC1": "批发和零售业-批发业",
+          "PRESIDENT": "刘月涛(代)",
+          "LEGAL_PERSON": "刘月涛",
+          "SECRETARY": "罗丽春",
+          "CHAIRMAN": "刘月涛",
+          "SECPRESENT": null,
+          "INDEDIRECTORS": "刘燊,余兴喜,陈明宇(Chen Mingyu),史录文(SHI Luwen)",
+          "ORG_TEL": "010-67271828",
+          "ORG_EMAIL": "gygfzqb@sinopharm.com",
+          "ORG_FAX": "010-67262919",
+          "ORG_WEB": "www.cncm.com.cn",
+          "ADDRESS": "北京市东城区永定门西滨河路8号院7楼西塔6-9层",
+          "REG_ADDRESS": "北京市东城区永定门西滨河路8号院7楼西塔6-9层",
+          "PROVINCE": "北京",
+          "ADDRESS_POSTCODE": "100077",
+          "REG_CAPITAL": 75450.2998,
+          "REG_NUM": "91110000710925737B",
+          "EMP_NUM": 3024,
+          "TATOLNUMBER": 14,
+          "LAW_FIRM": "北京国枫律师事务所",
+          "ACCOUNTFIRM_NAME": "天健会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    国药集团药业股份有限公司的前身是中国医药公司,于1999年12月21日由中国医药集团总公司发起并组建成立,2002年在上海证券交易所成功上市。国药集团药业股份有限公司是世界500强企业。国药股份公司秉承其前身中国医药公司半个多世纪的光荣传统,是国家疾病防控体系的重要组成部分!在抗击非典、抗震救灾及防控H1N1流感战役中受到了国家发改委、卫生部等政府部门的高度赞扬!",
+          "BUSINESS_SCOPE": "药品批发;第二类增值电信业务;互联网信息服务;药品生产;第三类医疗器械经营;药品互联网信息服务;医疗器械互联网信息服务;药品进出口。第一类医疗器械销售;第二类医疗器械销售;食品销售(仅销售预包装食品);保健食品(预包装)销售;特殊医学用途配方食品销售;婴幼儿配方乳粉及其他婴幼儿配方食品销售;日用百货销售;化妆品批发;汽车销售;电子产品销售;计算机软硬件及辅助设备零售;计算机软硬件及辅助设备批发;家用电器销售;卫生用品和一次性使用医疗用品销售;电子元器件与机电组件设备销售;机械设备销售;消毒剂销售(不含危险化学品);实验分析仪器销售;塑料制品销售;专用化学产品销售(不含危险化学品);货物进出口;进出口代理;信息咨询服务(不含许可类信息咨询服务);会议及展览服务(出国办展须经相关部门审批);技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广;计算机系统服务;机械设备租赁;供应链管理服务。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "FOUND_DATE": "1999-12-21 00:00:00",
+          "LISTING_DATE": "2002-11-27 00:00:00",
+          "AFTER_ISSUE_PE": 20,
+          "ONLINE_ISSUE_DATE": "2002-11-12 00:00:00",
+          "ISSUE_WAY": "定向配售",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 53000000,
+          "ISSUE_PRICE": 5,
+          "DEC_SUMISSUEFEE": 12750000,
+          "TOTAL_FUNDS": 265000000,
+          "NET_RAISE_FUNDS": 252250000,
+          "OPEN_PRICE": 10.89,
+          "CLOSE_PRICE": 11.55,
+          "TURNOVERRATE": 56.0307,
+          "HIGH_PRICE": 11.59,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": null
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 48411,
+          "TOTAL_NUM_RATIO": 2.4658,
+          "AVG_FREE_SHARES": 11430,
+          "AVG_FREESHARES_RATIO": -2.406477866601,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 26.1,
+          "AVG_HOLD_AMT": 298327.687228109,
+          "HOLD_RATIO_TOTAL": 71.68660091,
+          "FREEHOLD_RATIO_TOTAL": 61.3939052
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 47246,
+          "TOTAL_NUM_RATIO": -1.1362,
+          "AVG_FREE_SHARES": 11712,
+          "AVG_FREESHARES_RATIO": 1.149303644753,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 26.04,
+          "AVG_HOLD_AMT": 304981.181072683,
+          "HOLD_RATIO_TOTAL": 71.65656034,
+          "FREEHOLD_RATIO_TOTAL": 61.35294406
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 47789,
+          "TOTAL_NUM_RATIO": -5.2294,
+          "AVG_FREE_SHARES": 11578,
+          "AVG_FREESHARES_RATIO": 5.518006235745,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 28.461059546,
+          "AVG_HOLD_AMT": 329549.174978137,
+          "HOLD_RATIO_TOTAL": 70.60305412,
+          "FREEHOLD_RATIO_TOTAL": 59.91645949
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-02-28 00:00:00",
+          "HOLDER_TOTAL_NUM": 50426,
+          "TOTAL_NUM_RATIO": -1.5386,
+          "AVG_FREE_SHARES": 10973,
+          "AVG_FREESHARES_RATIO": 1.562685915996,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 28.4416322016,
+          "AVG_HOLD_AMT": 312102.397007072,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 51214,
+          "TOTAL_NUM_RATIO": 3.2874,
+          "AVG_FREE_SHARES": 10804,
+          "AVG_FREESHARES_RATIO": -3.18272347405,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 28.75,
+          "AVG_HOLD_AMT": 310632.047682274,
+          "HOLD_RATIO_TOTAL": 69.85621732,
+          "FREEHOLD_RATIO_TOTAL": 58.89812708
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 49584,
+          "TOTAL_NUM_RATIO": 4.6761,
+          "AVG_FREE_SHARES": 11159,
+          "AVG_FREESHARES_RATIO": -4.467166828009,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 28.6,
+          "AVG_HOLD_AMT": 319169.645982575,
+          "HOLD_RATIO_TOTAL": 69.63055169,
+          "FREEHOLD_RATIO_TOTAL": 58.59042581
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 47369,
+          "TOTAL_NUM_RATIO": -2.332,
+          "AVG_FREE_SHARES": 11681,
+          "AVG_FREESHARES_RATIO": 2.387637484431,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 29.16,
+          "AVG_HOLD_AMT": 340635.895286791,
+          "HOLD_RATIO_TOTAL": 69.24697508,
+          "FREEHOLD_RATIO_TOTAL": 58.0674086
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 48500,
+          "TOTAL_NUM_RATIO": 3.7012,
+          "AVG_FREE_SHARES": 11409,
+          "AVG_FREESHARES_RATIO": -3.569072164948,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 29.015684523,
+          "AVG_HOLD_AMT": 331045.881870396,
+          "HOLD_RATIO_TOTAL": 67.11193466,
+          "FREEHOLD_RATIO_TOTAL": 55.15622253
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2025-02-28 00:00:00",
+          "HOLDER_TOTAL_NUM": 46769,
+          "TOTAL_NUM_RATIO": 4.9244,
+          "AVG_FREE_SHARES": 11831,
+          "AVG_FREESHARES_RATIO": -4.693279736578,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 28.9864936935,
+          "AVG_HOLD_AMT": 342953.080664474,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 44574,
+          "TOTAL_NUM_RATIO": 2.7809,
+          "AVG_FREE_SHARES": 12414,
+          "AVG_FREESHARES_RATIO": -2.705613137704,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 33.297006183,
+          "AVG_HOLD_AMT": 413352.611416273,
+          "HOLD_RATIO_TOTAL": 67.05811075,
+          "FREEHOLD_RATIO_TOTAL": 55.08283216
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2017-06-05 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2017-05-31 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2017-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2016-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2016-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2016-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2015-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2015-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2015-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2015-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "END_DATE": "2014-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "HOLDER_NAME": "中国医药集团有限公司",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "国药控股股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 211685171,
+          "FREE_HOLDNUM_RATIO": 38.255451163808,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "全国社保基金一一三组合",
+          "HOLDER_TYPE": "全国社保基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 22876101,
+          "FREE_HOLDNUM_RATIO": 4.134137315759,
+          "HOLD_NUM_CHANGE": "-222500",
+          "CHANGE_RATIO": -0.9632618
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "新华人寿保险股份有限公司-传统-普通保险产品-018L-CT001沪",
+          "HOLDER_TYPE": "保险产品",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 20331997,
+          "FREE_HOLDNUM_RATIO": 3.674370361522,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "基本养老保险基金八零二组合",
+          "HOLDER_TYPE": "基本养老基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 20154775,
+          "FREE_HOLDNUM_RATIO": 3.64234304693,
+          "HOLD_NUM_CHANGE": "-861200",
+          "CHANGE_RATIO": -4.0978351
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国诚通控股集团有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 19430067,
+          "FREE_HOLDNUM_RATIO": 3.511374820053,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "新华人寿保险股份有限公司-分红-个人分红-018L-FH002沪",
+          "HOLDER_TYPE": "保险产品",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 13332955,
+          "FREE_HOLDNUM_RATIO": 2.409513176867,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "北京康辰药业股份有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 10236189,
+          "FREE_HOLDNUM_RATIO": 1.849869910788,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 8645324,
+          "FREE_HOLDNUM_RATIO": 1.562370989498,
+          "HOLD_NUM_CHANGE": "1310357",
+          "CHANGE_RATIO": 17.86452482
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "北京畅新易达投资顾问有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7190000,
+          "FREE_HOLDNUM_RATIO": 1.29936685016,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "新华人寿保险股份有限公司-分红-团体分红-018L-FH001沪",
+          "HOLDER_TYPE": "保险产品",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 5838400,
+          "FREE_HOLDNUM_RATIO": 1.055107568564,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 339720979,
+          "LIMITED_SHARES": 201156574,
+          "OTHER_UNLIMITED_SHARES": 213625445,
+          "HOLD_NUM_RATIO": 45.03,
+          "LIMITED_SHARES_RATIO": 26.66,
+          "UNLIMITED_SHARES_RATIO": 28.31
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "国药控股股份有限公司",
+          "SHARES_TYPE": "流通A股,限售流通A股",
+          "HOLD_NUM": 412841745,
+          "HOLD_NUM_RATIO": 54.72,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "全国社保基金一一三组合",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 22876101,
+          "HOLD_NUM_RATIO": 3.03,
+          "HOLD_NUM_CHANGE": "-222500",
+          "CHANGE_RATIO": -0.9632618
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "新华人寿保险股份有限公司-传统-普通保险产品-018L-CT001沪",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 20331997,
+          "HOLD_NUM_RATIO": 2.69,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "基本养老保险基金八零二组合",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 20154775,
+          "HOLD_NUM_RATIO": 2.67,
+          "HOLD_NUM_CHANGE": "-861200",
+          "CHANGE_RATIO": -4.0978351
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "中国诚通控股集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 19430067,
+          "HOLD_NUM_RATIO": 2.58,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "新华人寿保险股份有限公司-分红-个人分红-018L-FH002沪",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 13332955,
+          "HOLD_NUM_RATIO": 1.77,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "北京康辰药业股份有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 10236189,
+          "HOLD_NUM_RATIO": 1.36,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 8645324,
+          "HOLD_NUM_RATIO": 1.15,
+          "HOLD_NUM_CHANGE": "1310357",
+          "CHANGE_RATIO": 17.86452482
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "北京畅新易达投资顾问有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7190000,
+          "HOLD_NUM_RATIO": 0.95,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "新华人寿保险股份有限公司-分红-团体分红-018L-FH001沪",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 5838400,
+          "HOLD_NUM_RATIO": 0.77,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 14,
+          "TOTAL_FREE_SHARES": 541450760,
+          "TOTAL_SHARES_RATIO": 61.49749438,
+          "ALL_SHARES_RATIO": 45.10176725
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 4,
+          "TOTAL_FREE_SHARES": 573207,
+          "TOTAL_SHARES_RATIO": 0.10358917,
+          "ALL_SHARES_RATIO": 0.07597147
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "03",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 22876101,
+          "TOTAL_SHARES_RATIO": 4.13413732,
+          "ALL_SHARES_RATIO": 3.03194302
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "05",
+          "TOTAL_ORG_NUM": 3,
+          "TOTAL_FREE_SHARES": 39503352,
+          "TOTAL_SHARES_RATIO": 7.13899111,
+          "ALL_SHARES_RATIO": 5.2356786
+        },
+        {
+          "SECUCODE": "600511.SH",
+          "SECURITY_CODE": "600511",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 478498100,
+          "TOTAL_SHARES_RATIO": 50.12077678,
+          "ALL_SHARES_RATIO": 36.75817416
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "290006",
+          "HOLDER_NAME": "泰信蓝筹精选混合",
+          "TOTAL_SHARES": 290200,
+          "HOLD_VALUE": 7574220,
+          "TOTALSHARES_RATIO": 0.03846241,
+          "FREESHARES_RATIO": 0.05244454,
+          "FREE_MARKET_CAP": 7574220,
+          "FREE_SHARES": 290200,
+          "SECURITY_CODE": "600511",
+          "FUND_CODE": "290006",
+          "FUND_DERIVECODE": "290006.OF",
+          "NETVALUE_RATIO": 5.16
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "005535",
+          "HOLDER_NAME": "泰信竞争优选混合",
+          "TOTAL_SHARES": 133700,
+          "HOLD_VALUE": 3489570,
+          "TOTALSHARES_RATIO": 0.01772027,
+          "FREESHARES_RATIO": 0.02416208,
+          "FREE_MARKET_CAP": 3489570,
+          "FREE_SHARES": 133700,
+          "SECURITY_CODE": "600511",
+          "FUND_CODE": "005535",
+          "FUND_DERIVECODE": "005535.OF",
+          "NETVALUE_RATIO": 5.29
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "023186",
+          "HOLDER_NAME": "国联安红利慧选混合发起式A",
+          "TOTAL_SHARES": 128107,
+          "HOLD_VALUE": 3343592.7,
+          "TOTALSHARES_RATIO": 0.01697899,
+          "FREESHARES_RATIO": 0.02315132,
+          "FREE_MARKET_CAP": 3343592.7,
+          "FREE_SHARES": 128107,
+          "SECURITY_CODE": "600511",
+          "FUND_CODE": "023186",
+          "FUND_DERIVECODE": "023186.OF",
+          "NETVALUE_RATIO": 1.56
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "600511.SH",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159617",
+          "HOLDER_NAME": "华夏中证智选500价值稳健策略ETF",
+          "TOTAL_SHARES": 21200,
+          "HOLD_VALUE": 553320,
+          "TOTALSHARES_RATIO": 0.0028098,
+          "FREESHARES_RATIO": 0.00383123,
+          "FREE_MARKET_CAP": 553320,
+          "FREE_SHARES": 21200,
+          "SECURITY_CODE": "600511",
+          "FUND_CODE": "159617",
+          "FUND_DERIVECODE": "159617.SZ",
+          "NETVALUE_RATIO": 1.35
+        }
+      ]
+    }
+  },
+  "raw_hash": "6d02ba09f01978c3"
+}

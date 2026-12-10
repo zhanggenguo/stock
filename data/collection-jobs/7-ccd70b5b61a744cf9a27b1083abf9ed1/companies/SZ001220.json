@@ -1,0 +1,697 @@
+{
+  "company_id": "SZ001220",
+  "code": "001220",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:09:07+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ001220",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ001220"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "SECURITY_NAME_ABBR": "世盟股份",
+          "ORG_CODE": "10000063248",
+          "ORG_NAME": "世盟供应链管理股份有限公司",
+          "ORG_NAME_EN": "Shimeng Supply Chain Management Co., Ltd.",
+          "FORMERNAME": null,
+          "STR_CODEA": "001220",
+          "STR_NAMEA": "世盟股份",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "交通运输-物流-物流",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "交通运输、仓储和邮政业-道路运输业",
+          "PRESIDENT": "张经纬",
+          "LEGAL_PERSON": "张经纬",
+          "SECRETARY": "王丽琦",
+          "CHAIRMAN": "张经纬",
+          "SECPRESENT": "汤爱静",
+          "INDEDIRECTORS": "翟昕,彭和平,杨丹",
+          "ORG_TEL": "010-67871866",
+          "ORG_EMAIL": "contact@smi-scm.com",
+          "ORG_FAX": "010-67871881",
+          "ORG_WEB": "www.smi-scm.com",
+          "ADDRESS": "北京市通州区马驹桥镇环宇路1号",
+          "REG_ADDRESS": "北京市经济技术开发区西环南路36号院8号楼508",
+          "PROVINCE": "北京",
+          "ADDRESS_POSTCODE": "101102",
+          "REG_CAPITAL": 9229,
+          "REG_NUM": "911101135658030704",
+          "EMP_NUM": 602,
+          "TATOLNUMBER": 9,
+          "LAW_FIRM": "北京市康达律师事务所",
+          "ACCOUNTFIRM_NAME": "立信会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    世盟供应链管理股份有限公司成立于2010年,是一家有着多年合同物流经验的综合服务承包商,在全国设有多家分/子公司,以实体物流与管理标准输出相结合的经营模式为大中型企业客户提供多维度、高效率的现代化供应链物流服务。",
+          "BUSINESS_SCOPE": "一般项目:供应链管理服务;企业管理;市场营销策划;货物进出口;技术服务、技术开发、技术咨询、技术交流、技术转让、技术推广;信息咨询服务(不含许可类信息咨询服务);社会经济咨询服务;报关业务;装卸搬运;集装箱租赁服务;机械设备租赁;国际货物运输代理;普通货物仓储服务(不含危险化学品等需许可审批的项目)。(除依法须经批准的项目外,凭营业执照依法自主开展经营活动)许可项目:道路货物运输(不含危险货物)。(依法须经批准的项目,经相关部门批准后方可开展经营活动,具体经营项目以相关部门批准文件或许可证件为准)(不得从事国家和本市产业政策禁止和限制类项目的经营活动。)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "FOUND_DATE": "2010-11-25 00:00:00",
+          "LISTING_DATE": "2026-02-03 00:00:00",
+          "AFTER_ISSUE_PE": 15.29,
+          "ONLINE_ISSUE_DATE": "2026-01-23 00:00:00",
+          "ISSUE_WAY": "网下询价配售,网上定价发行,市值申购",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 23072500,
+          "ISSUE_PRICE": 28,
+          "DEC_SUMISSUEFEE": 87986900,
+          "TOTAL_FUNDS": 646030000,
+          "NET_RAISE_FUNDS": 558043100,
+          "OPEN_PRICE": 60,
+          "CLOSE_PRICE": 57.73,
+          "TURNOVERRATE": 76.6783,
+          "HIGH_PRICE": 70,
+          "OFFLINE_VAP_RATIO": 0.00738338,
+          "ONLINE_ISSUE_LWR": 0.01650747
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 11126,
+          "TOTAL_NUM_RATIO": -39.2818,
+          "AVG_FREE_SHARES": 2073,
+          "AVG_FREESHARES_RATIO": 68.074291768769,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": 30.0238652672,
+          "AVG_HOLD_AMT": 62261.8759102527,
+          "HOLD_RATIO_TOTAL": 76.3341543,
+          "FREEHOLD_RATIO_TOTAL": 12.7509806
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 18324,
+          "TOTAL_NUM_RATIO": -16.7772,
+          "AVG_FREE_SHARES": 1233,
+          "AVG_FREESHARES_RATIO": 20.159353852871,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 27.1731338144,
+          "AVG_HOLD_AMT": 33526.9492177836,
+          "HOLD_RATIO_TOTAL": 75.49978329,
+          "FREEHOLD_RATIO_TOTAL": 7.14906526
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 22018,
+          "TOTAL_NUM_RATIO": -50.1042,
+          "AVG_FREE_SHARES": 1026,
+          "AVG_FREESHARES_RATIO": 100.417839949133,
+          "HOLD_FOCUS": "较集中",
+          "PRICE": 38.2319156674,
+          "AVG_HOLD_AMT": 39257.513111542,
+          "HOLD_RATIO_TOTAL": 75.78599198,
+          "FREEHOLD_RATIO_TOTAL": 7.77729832
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-02-03 00:00:00",
+          "HOLDER_TOTAL_NUM": 44128,
+          "TOTAL_NUM_RATIO": 441180,
+          "AVG_FREE_SHARES": 512,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 56.9140920959,
+          "AVG_HOLD_AMT": 29159.5058565035,
+          "HOLD_RATIO_TOTAL": 75.07833351,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-01-15 00:00:00",
+          "HOLDER_TOTAL_NUM": 10,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 99.99,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 10,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 100,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2025-11-17 00:00:00",
+          "HOLDER_TOTAL_NUM": 10,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 99.99,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2023-10-18 00:00:00",
+          "HOLDER_TOTAL_NUM": 10,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 99.99,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2023-08-15 00:00:00",
+          "HOLDER_TOTAL_NUM": 10,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 99.99,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2023-08-01 00:00:00",
+          "HOLDER_TOTAL_NUM": 10,
+          "TOTAL_NUM_RATIO": 0,
+          "AVG_FREE_SHARES": null,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常集中",
+          "PRICE": null,
+          "AVG_HOLD_AMT": null,
+          "HOLD_RATIO_TOTAL": 99.99,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-02-03 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2026-01-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2025-11-17 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2023-10-18 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2023-08-15 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2023-08-01 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2023-03-23 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2023-02-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2022-11-07 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "END_DATE": "2022-06-02 00:00:00",
+          "IS_REPORTDATE": "0"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "HOLDER_NAME": "张经纬",
+          "HOLD_RATIO": 37.38
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "001220.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "001220.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        }
+      ],
+      "xsjj": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "LIFT_DATE": "2027-02-03 00:00:00",
+          "LIFT_NUM": 19217500,
+          "LIFT_TYPE": "首发原股东限售股份",
+          "TOTAL_SHARES_RATIO": 20.82,
+          "UNLIMITED_A_SHARES_RATIO": 83.29
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "LIFT_DATE": "2029-02-05 00:00:00",
+          "LIFT_NUM": 50000000,
+          "LIFT_TYPE": "首发原股东限售股份",
+          "TOTAL_SHARES_RATIO": 54.18,
+          "UNLIMITED_A_SHARES_RATIO": 216.71
+        }
+      ],
+      "sdltgd": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中华联合财产保险股份有限公司-传统保险产品",
+          "HOLDER_TYPE": "保险产品",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 999977,
+          "FREE_HOLDNUM_RATIO": 4.334064362336,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "黄爱红",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 325064,
+          "FREE_HOLDNUM_RATIO": 1.408880702135,
+          "HOLD_NUM_CHANGE": "19064",
+          "CHANGE_RATIO": 6.23006536
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "高盛公司有限责任公司",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 278664,
+          "FREE_HOLDNUM_RATIO": 1.207775490302,
+          "HOLD_NUM_CHANGE": "151549",
+          "CHANGE_RATIO": 119.22196436
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "张李露",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 251200,
+          "FREE_HOLDNUM_RATIO": 1.088742008885,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "姚颖",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 235342,
+          "FREE_HOLDNUM_RATIO": 1.02001083541,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "范延新",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 220000,
+          "FREE_HOLDNUM_RATIO": 0.953516090584,
+          "HOLD_NUM_CHANGE": "-29000",
+          "CHANGE_RATIO": -11.64658635
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "陈巧隆",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 178526,
+          "FREE_HOLDNUM_RATIO": 0.773760970853,
+          "HOLD_NUM_CHANGE": "5100",
+          "CHANGE_RATIO": 2.94073553
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "朱治国",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 166513,
+          "FREE_HOLDNUM_RATIO": 0.721694658143,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "张斌",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 148500,
+          "FREE_HOLDNUM_RATIO": 0.643623361144,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "中国银行股份有限公司-易方达易百智能量化策略灵活配置混合型证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 138184,
+          "FREE_HOLDNUM_RATIO": 0.598912124824,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 2941970,
+          "LIMITED_SHARES": 69217500,
+          "OTHER_UNLIMITED_SHARES": 20130530,
+          "HOLD_NUM_RATIO": 3.19,
+          "LIMITED_SHARES_RATIO": 75,
+          "UNLIMITED_SHARES_RATIO": 21.81
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "张经纬",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 34500000,
+          "HOLD_NUM_RATIO": 37.38,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "天津海天汇荣科技咨询合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 12500000,
+          "HOLD_NUM_RATIO": 13.54,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "北京首元新能投资管理有限公司-北京首新晋元管理咨询中心(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 5937500,
+          "HOLD_NUM_RATIO": 6.43,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "北京世盟投资有限责任公司",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 5000000,
+          "HOLD_NUM_RATIO": 5.42,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "天津世盟经纬科技咨询合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 5000000,
+          "HOLD_NUM_RATIO": 5.42,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "张潇冉",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 3000000,
+          "HOLD_NUM_RATIO": 3.25,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "天津经纬和君科技咨询合伙企业(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 2500000,
+          "HOLD_NUM_RATIO": 2.71,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中华联合财产保险股份有限公司-传统保险产品",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 999977,
+          "HOLD_NUM_RATIO": 1.08,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "北京兴承经纬管理咨询服务中心(有限合伙)",
+          "SHARES_TYPE": "限售流通A股",
+          "HOLD_NUM": 686250,
+          "HOLD_NUM_RATIO": 0.74,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "黄爱红",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 325064,
+          "HOLD_NUM_RATIO": 0.35,
+          "HOLD_NUM_CHANGE": "19064",
+          "CHANGE_RATIO": 6.23006536
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 3,
+          "TOTAL_FREE_SHARES": 1416825,
+          "TOTAL_SHARES_RATIO": 6.14075197,
+          "ALL_SHARES_RATIO": 1.53518799
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 138184,
+          "TOTAL_SHARES_RATIO": 0.59891212,
+          "ALL_SHARES_RATIO": 0.14972803
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 278664,
+          "TOTAL_SHARES_RATIO": 1.20777549,
+          "ALL_SHARES_RATIO": 0.30194387
+        },
+        {
+          "SECUCODE": "001220.SZ",
+          "SECURITY_CODE": "001220",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "05",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 999977,
+          "TOTAL_SHARES_RATIO": 4.33406436,
+          "ALL_SHARES_RATIO": 1.08351609
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "001220.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "005437",
+          "HOLDER_NAME": "易方达易百智能量化策略混合A",
+          "TOTAL_SHARES": 138184,
+          "HOLD_VALUE": 4322395.52,
+          "TOTALSHARES_RATIO": 0.14972803,
+          "FREESHARES_RATIO": 0.59891212,
+          "FREE_MARKET_CAP": 4322395.52,
+          "FREE_SHARES": 138184,
+          "SECURITY_CODE": "001220",
+          "FUND_CODE": "005437",
+          "FUND_DERIVECODE": "005437.OF",
+          "NETVALUE_RATIO": null
+        }
+      ]
+    }
+  },
+  "raw_hash": "6190934cad983f51"
+}

@@ -123,6 +123,31 @@ namespace StockQuery.WinForms
             return Get<Stats>("/api/company/stats");
         }
 
+        public List<CompanyCollectionRun> GetCompanyCollectionRuns()
+        {
+            return Get<List<CompanyCollectionRun>>("/api/collection/company-runs");
+        }
+
+        public List<MarketCollectionDay> GetMarketCollectionDays()
+        {
+            return Get<List<MarketCollectionDay>>("/api/market/status");
+        }
+
+        public List<CollectionJob> GetCollectionJobs(string type)
+        {
+            return Get<List<CollectionJob>>("/api/collection/jobs?type=" + Uri.EscapeDataString(type));
+        }
+
+        public void StartCollection(string type, DateTime? startDate, DateTime? endDate)
+        {
+            Send<JObject>("POST", "/api/collection/jobs", new
+            {
+                type,
+                startDate = startDate.HasValue ? startDate.Value.ToString("yyyy-MM-dd") : null,
+                endDate = endDate.HasValue ? endDate.Value.ToString("yyyy-MM-dd") : null
+            });
+        }
+
         public List<MigrationInfo> GetMigrations()
         {
             return Get<List<MigrationInfo>>("/api/migrate/status");

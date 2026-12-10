@@ -1,0 +1,957 @@
+{
+  "company_id": "SZ000799",
+  "code": "000799",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:08:54+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ000799",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ000799"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "SECURITY_NAME_ABBR": "酒鬼酒",
+          "ORG_CODE": "10005699",
+          "ORG_NAME": "酒鬼酒股份有限公司",
+          "ORG_NAME_EN": "Jiugui Liquor Co.,Ltd.",
+          "FORMERNAME": "湘酒鬼→*ST酒鬼→酒鬼酒→S酒鬼酒→S*ST酒鬼→*ST酒鬼→酒鬼酒→*ST酒鬼",
+          "STR_CODEA": "000799",
+          "STR_NAMEA": "酒鬼酒",
+          "STR_CODEB": null,
+          "STR_NAMEB": null,
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "食品饮料-饮料-白酒",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-酒、饮料和精制茶制造业",
+          "PRESIDENT": "程军",
+          "LEGAL_PERSON": "程军",
+          "SECRETARY": "汤振羽",
+          "CHAIRMAN": "高峰",
+          "SECPRESENT": "宋家麒",
+          "INDEDIRECTORS": "李世辉,张海岸,邓镝",
+          "ORG_TEL": "0731-88186030",
+          "ORG_EMAIL": "jgj000799@126.com",
+          "ORG_FAX": "0731-88186005",
+          "ORG_WEB": "www.jiuguijiu000799.com",
+          "ADDRESS": "湖南省吉首市振武营酒鬼工业园",
+          "REG_ADDRESS": "湖南省吉首市峒河街道振武营村",
+          "PROVINCE": "湖南",
+          "ADDRESS_POSTCODE": "416000",
+          "REG_CAPITAL": 32492.898,
+          "REG_NUM": "91433100183806380W",
+          "EMP_NUM": 1725,
+          "TATOLNUMBER": 15,
+          "LAW_FIRM": "湖南启元律师事务所",
+          "ACCOUNTFIRM_NAME": "致同会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    酒鬼酒股份有限公司前身为始建于1956年的吉首酒厂,1997年在深圳证券交易所上市,2016年成为中粮集团成员企业。公司是湘西州最大的工业企业,湖南省农业产业化龙头企业,湖南省唯一央企酒类上市公司,中国白酒陶瓷包装时代的开创者,中国白酒文化营销的先行者,中国洞藏文化酒的首创者,中国馥郁香型白酒的始创者、标准制定者,中国文化酒的引领者,拥有\"湘泉\"\"酒鬼\"\"内参\"三大品牌,\"湘泉\"\"酒鬼\"为\"中国驰名商标\",酒鬼酒为\"中国国家地理标志产品\"。酒鬼酒生态文化产业园位于湘西州府吉首市北郊,为世界文化遗产预备名录\"苗疆边墙\"振武营营盘遗址所在地。地处大湘西南北旅游线枢纽、湘西世界地质公园腹地,是全国首批工业旅游示范点、中国馥郁香型白酒核心产区示范园。",
+          "BUSINESS_SCOPE": "酒制品生产;酒类经营;饲料生产;饲料原料销售;畜牧渔业饲料销售;货物进出口;食品进出口;旅游业务;游览景区管理;休闲观光活动;包装材料及制品销售;日用陶瓷制品制造;日用陶瓷制品销售。",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "FOUND_DATE": "1997-07-14 00:00:00",
+          "LISTING_DATE": "1997-07-18 00:00:00",
+          "AFTER_ISSUE_PE": 16.23,
+          "ONLINE_ISSUE_DATE": "1997-06-24 00:00:00",
+          "ISSUE_WAY": "其他发行方式",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 55000000,
+          "ISSUE_PRICE": 8,
+          "DEC_SUMISSUEFEE": 15950000,
+          "TOTAL_FUNDS": 440000000,
+          "NET_RAISE_FUNDS": 424050000,
+          "OPEN_PRICE": 23,
+          "CLOSE_PRICE": 30.49,
+          "TURNOVERRATE": 57.6125,
+          "HIGH_PRICE": 31.37,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": 2.83
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 119667,
+          "TOTAL_NUM_RATIO": 0.4272,
+          "AVG_FREE_SHARES": 2715,
+          "AVG_FREESHARES_RATIO": -0.425347004604,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 36.67,
+          "AVG_HOLD_AMT": 99559.5479547411,
+          "HOLD_RATIO_TOTAL": 40.87379341,
+          "FREEHOLD_RATIO_TOTAL": 40.87774998
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 119158,
+          "TOTAL_NUM_RATIO": -7.8366,
+          "AVG_FREE_SHARES": 2726,
+          "AVG_FREESHARES_RATIO": 8.502762250125,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 43.37796596,
+          "AVG_HOLD_AMT": 118274.845136945,
+          "HOLD_RATIO_TOTAL": 41.25597569,
+          "FREEHOLD_RATIO_TOTAL": 41.25996926
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 129290,
+          "TOTAL_NUM_RATIO": -3.4075,
+          "AVG_FREE_SHARES": 2512,
+          "AVG_FREESHARES_RATIO": 3.527728362596,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 42.464745624,
+          "AVG_HOLD_AMT": 106711.429272472,
+          "HOLD_RATIO_TOTAL": 41.07333978,
+          "FREEHOLD_RATIO_TOTAL": 41.07722717
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2025-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 133851,
+          "TOTAL_NUM_RATIO": -1.2978,
+          "AVG_FREE_SHARES": 2427,
+          "AVG_FREESHARES_RATIO": 1.314193294812,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 54.177789064,
+          "AVG_HOLD_AMT": 131506.434559375,
+          "HOLD_RATIO_TOTAL": 41.34436393,
+          "FREEHOLD_RATIO_TOTAL": 41.34827697
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2025-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 135611,
+          "TOTAL_NUM_RATIO": -0.3146,
+          "AVG_FREE_SHARES": 2395,
+          "AVG_FREESHARES_RATIO": 0.31560861582,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 61.850825148,
+          "AVG_HOLD_AMT": 148183.869885048,
+          "HOLD_RATIO_TOTAL": 41.27658696,
+          "FREEHOLD_RATIO_TOTAL": 41.28020771
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2025-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 136039,
+          "TOTAL_NUM_RATIO": -4.4032,
+          "AVG_FREE_SHARES": 2388,
+          "AVG_FREESHARES_RATIO": 4.606032093738,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 43.1308176731,
+          "AVG_HOLD_AMT": 103008.867786316,
+          "HOLD_RATIO_TOTAL": 39.8578791,
+          "FREEHOLD_RATIO_TOTAL": 39.8613754
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2025-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 142305,
+          "TOTAL_NUM_RATIO": -5.262,
+          "AVG_FREE_SHARES": 2283,
+          "AVG_FREESHARES_RATIO": 5.554267242894,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 45.1799972352,
+          "AVG_HOLD_AMT": 103151.700840555,
+          "HOLD_RATIO_TOTAL": 39.75294263,
+          "FREEHOLD_RATIO_TOTAL": 39.75642972
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2024-12-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 150209,
+          "TOTAL_NUM_RATIO": 4.6709,
+          "AVG_FREE_SHARES": 2162,
+          "AVG_FREESHARES_RATIO": -4.47082872723,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 54.5336685378,
+          "AVG_HOLD_AMT": 117955.748883836,
+          "HOLD_RATIO_TOTAL": 39.74031064,
+          "FREEHOLD_RATIO_TOTAL": 39.74379662
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2024-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 143506,
+          "TOTAL_NUM_RATIO": -0.0655,
+          "AVG_FREE_SHARES": 2264,
+          "AVG_FREESHARES_RATIO": 0.065502487701,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 50.6804265861,
+          "AVG_HOLD_AMT": 114751.573568954,
+          "HOLD_RATIO_TOTAL": 40.22311583,
+          "FREEHOLD_RATIO_TOTAL": 40.22311583
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2024-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 143600,
+          "TOTAL_NUM_RATIO": -0.4161,
+          "AVG_FREE_SHARES": 2262,
+          "AVG_FREESHARES_RATIO": 0.41782729805,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 41.958917512,
+          "AVG_HOLD_AMT": 94941.9795896817,
+          "HOLD_RATIO_TOTAL": 39.6233737,
+          "FREEHOLD_RATIO_TOTAL": 39.6233737
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2017-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2016-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2016-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2016-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2016-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2015-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2015-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2015-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2015-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2014-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2014-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "END_DATE": "2014-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "HOLDER_NAME": "中粮集团有限公司",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中皇有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 100727291,
+          "FREE_HOLDNUM_RATIO": 31.002787555818,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "中国银行股份有限公司-招商中证白酒指数分级证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 15947453,
+          "FREE_HOLDNUM_RATIO": 4.908456213871,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国建设银行股份有限公司-鹏华中证酒交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 7315743,
+          "FREE_HOLDNUM_RATIO": 2.2517077923,
+          "HOLD_NUM_CHANGE": "-284512",
+          "CHANGE_RATIO": -3.74345334
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "张寿清",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2050000,
+          "FREE_HOLDNUM_RATIO": 0.63096817018,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1702097,
+          "FREE_HOLDNUM_RATIO": 0.523887331492,
+          "HOLD_NUM_CHANGE": "-898562",
+          "CHANGE_RATIO": -34.55131949
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "韦芳",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1468367,
+          "FREE_HOLDNUM_RATIO": 0.451947726411,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国建设银行股份有限公司-鹏华中证酒指数证券投资基金(LOF)",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1199792,
+          "FREE_HOLDNUM_RATIO": 0.369283201384,
+          "HOLD_NUM_CHANGE": "23500",
+          "CHANGE_RATIO": 1.99780327
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中信证券股份有限公司-天弘中证食品饮料交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 915160,
+          "FREE_HOLDNUM_RATIO": 0.281676502742,
+          "HOLD_NUM_CHANGE": "24200",
+          "CHANGE_RATIO": 2.71617132
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "中国银行股份有限公司-华夏中证细分食品饮料产业主题交易型开放式指数证券投资基金",
+          "HOLDER_TYPE": "证券投资基金",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 854897,
+          "FREE_HOLDNUM_RATIO": 0.263128193064,
+          "HOLD_NUM_CHANGE": "-34000",
+          "CHANGE_RATIO": -3.8249651
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "张振武",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 630000,
+          "FREE_HOLDNUM_RATIO": 0.193907291324,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 132810800,
+          "LIMITED_SHARES": 31450,
+          "OTHER_UNLIMITED_SHARES": 192086730,
+          "HOLD_NUM_RATIO": 40.87,
+          "LIMITED_SHARES_RATIO": 0.01,
+          "UNLIMITED_SHARES_RATIO": 59.12
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "中皇有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 100727291,
+          "HOLD_NUM_RATIO": 31,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "中国银行股份有限公司-招商中证白酒指数分级证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 15947453,
+          "HOLD_NUM_RATIO": 4.91,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "中国建设银行股份有限公司-鹏华中证酒交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 7315743,
+          "HOLD_NUM_RATIO": 2.25,
+          "HOLD_NUM_CHANGE": "-284512",
+          "CHANGE_RATIO": -3.74345334
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "张寿清",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 2050000,
+          "HOLD_NUM_RATIO": 0.63,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "香港中央结算有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1702097,
+          "HOLD_NUM_RATIO": 0.52,
+          "HOLD_NUM_CHANGE": "-898562",
+          "CHANGE_RATIO": -34.55131949
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "韦芳",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1468367,
+          "HOLD_NUM_RATIO": 0.45,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "中国建设银行股份有限公司-鹏华中证酒指数证券投资基金(LOF)",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 1199792,
+          "HOLD_NUM_RATIO": 0.37,
+          "HOLD_NUM_CHANGE": "23500",
+          "CHANGE_RATIO": 1.99780327
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "中信证券股份有限公司-天弘中证食品饮料交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 915160,
+          "HOLD_NUM_RATIO": 0.28,
+          "HOLD_NUM_CHANGE": "24200",
+          "CHANGE_RATIO": 2.71617132
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "中国银行股份有限公司-华夏中证细分食品饮料产业主题交易型开放式指数证券投资基金",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 854897,
+          "HOLD_NUM_RATIO": 0.26,
+          "HOLD_NUM_CHANGE": "-34000",
+          "CHANGE_RATIO": -3.8249651
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "张振武",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 630000,
+          "HOLD_NUM_RATIO": 0.19,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 8,
+          "TOTAL_FREE_SHARES": 128803533,
+          "TOTAL_SHARES_RATIO": 39.64435586,
+          "ALL_SHARES_RATIO": 39.64051866
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 26374145,
+          "TOTAL_SHARES_RATIO": 8.11768097,
+          "ALL_SHARES_RATIO": 8.11689526
+        },
+        {
+          "SECUCODE": "000799.SZ",
+          "SECURITY_CODE": "000799",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 2,
+          "TOTAL_FREE_SHARES": 102429388,
+          "TOTAL_SHARES_RATIO": 31.52667489,
+          "ALL_SHARES_RATIO": 31.5236234
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "161725",
+          "HOLDER_NAME": "招商中证白酒指数A",
+          "TOTAL_SHARES": 15947453,
+          "HOLD_VALUE": 584793101.51,
+          "TOTALSHARES_RATIO": 4.90798112,
+          "FREESHARES_RATIO": 4.90845621,
+          "FREE_MARKET_CAP": 584793101.51,
+          "FREE_SHARES": 15947453,
+          "SECURITY_CODE": "000799",
+          "FUND_CODE": "161725",
+          "FUND_DERIVECODE": "161725.SZ",
+          "NETVALUE_RATIO": 1.75
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "512690",
+          "HOLDER_NAME": "鹏华中证酒ETF",
+          "TOTAL_SHARES": 7315743,
+          "HOLD_VALUE": 268268295.81,
+          "TOTALSHARES_RATIO": 2.25148985,
+          "FREESHARES_RATIO": 2.25170779,
+          "FREE_MARKET_CAP": 268268295.81,
+          "FREE_SHARES": 7315743,
+          "SECURITY_CODE": "000799",
+          "FUND_CODE": "512690",
+          "FUND_DERIVECODE": "512690.SH",
+          "NETVALUE_RATIO": 2.03
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "160632",
+          "HOLDER_NAME": "鹏华中证酒指数(LOF)A",
+          "TOTAL_SHARES": 1199792,
+          "HOLD_VALUE": 43996372.64,
+          "TOTALSHARES_RATIO": 0.36924746,
+          "FREESHARES_RATIO": 0.3692832,
+          "FREE_MARKET_CAP": 43996372.64,
+          "FREE_SHARES": 1199792,
+          "SECURITY_CODE": "000799",
+          "FUND_CODE": "160632",
+          "FUND_DERIVECODE": "160632.SZ",
+          "NETVALUE_RATIO": 3.22
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "159736",
+          "HOLDER_NAME": "天弘中证食品饮料ETF",
+          "TOTAL_SHARES": 915160,
+          "HOLD_VALUE": 33558917.2,
+          "TOTALSHARES_RATIO": 0.28164924,
+          "FREESHARES_RATIO": 0.2816765,
+          "FREE_MARKET_CAP": 33558917.2,
+          "FREE_SHARES": 915160,
+          "SECURITY_CODE": "000799",
+          "FUND_CODE": "159736",
+          "FUND_DERIVECODE": "159736.SZ",
+          "NETVALUE_RATIO": 0.77
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "515170",
+          "HOLDER_NAME": "华夏中证细分食品饮料产业主题ETF",
+          "TOTAL_SHARES": 854897,
+          "HOLD_VALUE": 31349072.99,
+          "TOTALSHARES_RATIO": 0.26310272,
+          "FREESHARES_RATIO": 0.26312819,
+          "FREE_MARKET_CAP": 31349072.99,
+          "FREE_SHARES": 854897,
+          "SECURITY_CODE": "000799",
+          "FUND_CODE": "515170",
+          "FUND_DERIVECODE": "515170.SH",
+          "NETVALUE_RATIO": 0.8
+        },
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000799.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "009940",
+          "HOLDER_NAME": "格林稳健价值混合A",
+          "TOTAL_SHARES": 141100,
+          "HOLD_VALUE": 5174137,
+          "TOTALSHARES_RATIO": 0.04342487,
+          "FREESHARES_RATIO": 0.04342908,
+          "FREE_MARKET_CAP": 5174137,
+          "FREE_SHARES": 141100,
+          "SECURITY_CODE": "000799",
+          "FUND_CODE": "009940",
+          "FUND_DERIVECODE": "009940.OF",
+          "NETVALUE_RATIO": 6.38
+        }
+      ]
+    }
+  },
+  "raw_hash": "4d844a8eb7ec796e"
+}

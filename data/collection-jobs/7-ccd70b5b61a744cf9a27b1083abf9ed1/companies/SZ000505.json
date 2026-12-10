@@ -1,0 +1,786 @@
+{
+  "company_id": "SZ000505",
+  "code": "000505",
+  "exchange": "SZSE",
+  "fetched_at": "2026-11-30T22:08:37+08:00",
+  "source_urls": [
+    "https://emweb.securities.eastmoney.com/PC_HSF10/CompanySurvey/PageAjax?code=SZ000505",
+    "https://emweb.securities.eastmoney.com/PC_HSF10/ShareholderResearch/PageAjax?code=SZ000505"
+  ],
+  "payload": {
+    "survey": {
+      "jbzl": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "SECURITY_NAME_ABBR": "京粮控股",
+          "ORG_CODE": "10004342",
+          "ORG_NAME": "海南京粮控股股份有限公司",
+          "ORG_NAME_EN": "Hainan Jingliang Holdings Co., Ltd.",
+          "FORMERNAME": "琼珠江A→珠江控股→ST珠江→*ST珠江→ST珠江→*ST珠江→G*ST珠江→*ST珠江→珠江控股→*ST珠江→ST珠江→*ST珠江→珠江控股→*ST珠江→珠江控股",
+          "STR_CODEA": "000505",
+          "STR_NAMEA": "京粮控股",
+          "STR_CODEB": "200505",
+          "STR_NAMEB": "京粮B",
+          "STR_CODEH": null,
+          "STR_NAMEH": null,
+          "SECURITY_TYPE": "深交所主板A股",
+          "EM2016": "农林牧渔-农业-农产品加工",
+          "TRADE_MARKET": "深圳证券交易所",
+          "INDUSTRYCSRC1": "制造业-农副食品加工业",
+          "PRESIDENT": "张存亮",
+          "LEGAL_PERSON": "王春立",
+          "SECRETARY": "关颖",
+          "CHAIRMAN": "王春立",
+          "SECPRESENT": "高德秋",
+          "INDEDIRECTORS": "程秉洲,张宏亮,王旭",
+          "ORG_TEL": "010-81219989",
+          "ORG_EMAIL": "JLKG@vip.163.com",
+          "ORG_FAX": "010-81219987",
+          "ORG_WEB": null,
+          "ADDRESS": "海南省海口市滨海大道珠江广场帝豪大厦29层",
+          "REG_ADDRESS": "海口市滨海大道珠江广场帝豪大厦29层",
+          "PROVINCE": "海南",
+          "ADDRESS_POSTCODE": "570125",
+          "REG_CAPITAL": 72695.0251,
+          "REG_NUM": "914600002012845568",
+          "EMP_NUM": 2391,
+          "TATOLNUMBER": 12,
+          "LAW_FIRM": "北京市中伦律师事务所",
+          "ACCOUNTFIRM_NAME": "致同会计师事务所(特殊普通合伙)",
+          "ORG_PROFILE": "    海南京粮控股股份有限公司成立于1988年03月22日,注册地位于海口市滨海大道珠江广场帝豪大厦29层,经营范围包括食品、饮料、油脂、油料及其副产品、植物蛋白及其制品、有机肥料、微生物肥料、农业肥料的生产销售;土地整理、土壤修复;农业综合种植开发、畜牧及水产养殖业,农业器械的生产和销售;计算机网络技术、通讯项目投资,高新技术产品研制和开发应用;环保项目投资及咨询;动漫、平面设计;货物及技术进出口贸易;自有房屋的租赁。",
+          "BUSINESS_SCOPE": "食品、饮料、油脂、油料及其副产品、植物蛋白及其制品、有机肥料、微生物肥料、农业肥料的生产销售;土地整理、土壤修复;农业综合种植开发、畜牧及水产养殖业,农业器械的生产和销售;计算机网络技术、通讯项目投资,高新技术产品研制和开发应用;环保项目投资及咨询;动漫、平面设计;货物及技术进出口贸易;自有房屋的租赁。(一般经营项目自主经营,许可经营项目凭相关许可证或者批准文件经营)(依法须经批准的项目,经相关部门批准后方可开展经营活动。)",
+          "EXPAND_NAME_ABBR": null
+        }
+      ],
+      "fxxg": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "FOUND_DATE": "1988-03-22 00:00:00",
+          "LISTING_DATE": "1992-12-21 00:00:00",
+          "AFTER_ISSUE_PE": null,
+          "ONLINE_ISSUE_DATE": "1992-01-16 00:00:00",
+          "ISSUE_WAY": "其他发行方式",
+          "PAR_VALUE": 1,
+          "TOTAL_ISSUE_NUM": 21086400,
+          "ISSUE_PRICE": 1,
+          "DEC_SUMISSUEFEE": null,
+          "TOTAL_FUNDS": 21086400,
+          "NET_RAISE_FUNDS": null,
+          "OPEN_PRICE": 17.2,
+          "CLOSE_PRICE": 19,
+          "TURNOVERRATE": 0.166,
+          "HIGH_PRICE": 19,
+          "OFFLINE_VAP_RATIO": null,
+          "ONLINE_ISSUE_LWR": null
+        }
+      ]
+    },
+    "holder": {
+      "gdrs": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-10-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 58800,
+          "TOTAL_NUM_RATIO": 2.1294,
+          "AVG_FREE_SHARES": 12363,
+          "AVG_FREESHARES_RATIO": -2.085034013605,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.7,
+          "AVG_HOLD_AMT": 82832.7666955782,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 57574,
+          "TOTAL_NUM_RATIO": 9.4563,
+          "AVG_FREE_SHARES": 12626,
+          "AVG_FREESHARES_RATIO": -8.639316358078,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 6.28,
+          "AVG_HOLD_AMT": 79293.5626546705,
+          "HOLD_RATIO_TOTAL": 49.38946255,
+          "FREEHOLD_RATIO_TOTAL": 49.38946255
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-08-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 52600,
+          "TOTAL_NUM_RATIO": null,
+          "AVG_FREE_SHARES": 13820,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 5.84,
+          "AVG_HOLD_AMT": 80710.8263467681,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-06-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 51588,
+          "TOTAL_NUM_RATIO": -2.9443,
+          "AVG_FREE_SHARES": 14091,
+          "AVG_FREESHARES_RATIO": 7.406274479244,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 5.03,
+          "AVG_HOLD_AMT": 70880.0450207413,
+          "HOLD_RATIO_TOTAL": 53.1725876,
+          "FREEHOLD_RATIO_TOTAL": 53.1725876
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-06-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 53153,
+          "TOTAL_NUM_RATIO": -3.5336,
+          "AVG_FREE_SHARES": 13119,
+          "AVG_FREESHARES_RATIO": 3.663010554437,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 5.49,
+          "AVG_HOLD_AMT": 72027.5580802589,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-04-30 00:00:00",
+          "HOLDER_TOTAL_NUM": 55100,
+          "TOTAL_NUM_RATIO": -2.7601,
+          "AVG_FREE_SHARES": 12656,
+          "AVG_FREESHARES_RATIO": 2.838475499093,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 6.61,
+          "AVG_HOLD_AMT": 83657.3279666062,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-03-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 56664,
+          "TOTAL_NUM_RATIO": -5.56,
+          "AVG_FREE_SHARES": 12306,
+          "AVG_FREESHARES_RATIO": 5.887335874629,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 6.93,
+          "AVG_HOLD_AMT": 85286.4689834816,
+          "HOLD_RATIO_TOTAL": 53.66912364,
+          "FREEHOLD_RATIO_TOTAL": 55.94677618
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-03-10 00:00:00",
+          "HOLDER_TOTAL_NUM": 60000,
+          "TOTAL_NUM_RATIO": 6.4509,
+          "AVG_FREE_SHARES": 11622,
+          "AVG_FREESHARES_RATIO": -6.06,
+          "HOLD_FOCUS": "较分散",
+          "PRICE": 7.22,
+          "AVG_HOLD_AMT": 83915.0920986667,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-02-28 00:00:00",
+          "HOLDER_TOTAL_NUM": 56364,
+          "TOTAL_NUM_RATIO": null,
+          "AVG_FREE_SHARES": 12372,
+          "AVG_FREESHARES_RATIO": null,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 7.09,
+          "AVG_HOLD_AMT": 87719.9867333759,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-01-31 00:00:00",
+          "HOLDER_TOTAL_NUM": 62700,
+          "TOTAL_NUM_RATIO": 8.1034,
+          "AVG_FREE_SHARES": 11122,
+          "AVG_FREESHARES_RATIO": -7.496012759171,
+          "HOLD_FOCUS": "非常分散",
+          "PRICE": 7.79,
+          "AVG_HOLD_AMT": 86641.1175030303,
+          "HOLD_RATIO_TOTAL": null,
+          "FREEHOLD_RATIO_TOTAL": null
+        }
+      ],
+      "sdltgd_date": [
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgd_date": [
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2026-11-27 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2026-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2026-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2026-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2025-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2025-12-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2025-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2025-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2025-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2024-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2024-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2024-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2024-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-08-30 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-08-29 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-08-28 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-07-24 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-07-21 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-07-20 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2023-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2022-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2022-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2022-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2022-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2021-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2021-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2021-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2021-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2020-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2020-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2020-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2020-06-04 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2020-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2019-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2019-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2019-07-12 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2019-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2019-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2018-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2018-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2018-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2018-03-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2017-12-31 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2017-11-14 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2017-10-31 00:00:00",
+          "IS_REPORTDATE": "0"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2017-09-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "END_DATE": "2017-06-30 00:00:00",
+          "IS_REPORTDATE": "1"
+        }
+      ],
+      "sjkzr": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "HOLDER_NAME": "北京市人民政府国有资产监督管理委员会",
+          "HOLD_RATIO": null
+        }
+      ],
+      "jgcc_date": [
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2026-03-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        }
+      ],
+      "sdgdcgbd": [],
+      "jjcg_date": [
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2026-06-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2025-12-31 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2025-09-30 00:00:00"
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2025-06-30 00:00:00"
+        }
+      ],
+      "xsjj": [],
+      "sdltgd": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "北京粮食集团有限责任公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 288439561,
+          "FREE_HOLDNUM_RATIO": 39.678033070794,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "北京国有资本运营管理有限公司",
+          "HOLDER_TYPE": "其它",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 48510460,
+          "FREE_HOLDNUM_RATIO": 6.673147155981,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 3,
+          "HOLDER_NAME": "高盛公司有限责任公司",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 6779792,
+          "FREE_HOLDNUM_RATIO": 0.932634934877,
+          "HOLD_NUM_CHANGE": "5167191",
+          "CHANGE_RATIO": 320.4258834
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 4,
+          "HOLDER_NAME": "UBS AG",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3239865,
+          "FREE_HOLDNUM_RATIO": 0.445679053765,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 5,
+          "HOLDER_NAME": "BARCLAYS BANK PLC",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 3172704,
+          "FREE_HOLDNUM_RATIO": 0.436440319765,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 6,
+          "HOLDER_NAME": "MORGAN STANLEY & CO.INTERNATIONAL PLC.",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 2251855,
+          "FREE_HOLDNUM_RATIO": 0.309767414882,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 7,
+          "HOLDER_NAME": "张晓霞",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "B股",
+          "HOLD_NUM": 1949250,
+          "FREE_HOLDNUM_RATIO": 0.268140769925,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 8,
+          "HOLDER_NAME": "姜雪",
+          "HOLDER_TYPE": "个人",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1654100,
+          "FREE_HOLDNUM_RATIO": 0.227539642187,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 9,
+          "HOLDER_NAME": "MERRILL LYNCH INTERNATIONAL",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1520510,
+          "FREE_HOLDNUM_RATIO": 0.209162868836,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLDER_RANK": 10,
+          "HOLDER_NAME": "J.P.Morgan Securities PLC-自有资金",
+          "HOLDER_TYPE": "QFII",
+          "SHARES_TYPE": "A股",
+          "HOLD_NUM": 1518725,
+          "FREE_HOLDNUM_RATIO": 0.208917322459,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "ltgf": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-09-30 00:00:00",
+          "HOLD_NUM_COUNT": 359036822,
+          "LIMITED_SHARES": null,
+          "OTHER_UNLIMITED_SHARES": 367913429,
+          "HOLD_NUM_RATIO": 49.39,
+          "LIMITED_SHARES_RATIO": null,
+          "UNLIMITED_SHARES_RATIO": 50.61
+        }
+      ],
+      "sdgd": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-11-27 00:00:00",
+          "HOLDER_RANK": 1,
+          "HOLDER_NAME": "北京首农食品集团有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 288439561,
+          "HOLD_NUM_RATIO": 39.68,
+          "HOLD_NUM_CHANGE": "新进",
+          "CHANGE_RATIO": null
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "END_DATE": "2026-11-27 00:00:00",
+          "HOLDER_RANK": 2,
+          "HOLDER_NAME": "北京国有资本运营管理有限公司",
+          "SHARES_TYPE": "流通A股",
+          "HOLD_NUM": 48510460,
+          "HOLD_NUM_RATIO": 6.67,
+          "HOLD_NUM_CHANGE": "不变",
+          "CHANGE_RATIO": null
+        }
+      ],
+      "jgcc": [
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "00",
+          "TOTAL_ORG_NUM": 9,
+          "TOTAL_FREE_SHARES": 355477072,
+          "TOTAL_SHARES_RATIO": 53.69945046,
+          "ALL_SHARES_RATIO": 48.89977979
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "01",
+          "TOTAL_ORG_NUM": 1,
+          "TOTAL_FREE_SHARES": 43600,
+          "TOTAL_SHARES_RATIO": 0.00658635,
+          "ALL_SHARES_RATIO": 0.00599766
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "02",
+          "TOTAL_ORG_NUM": 6,
+          "TOTAL_FREE_SHARES": 18483451,
+          "TOTAL_SHARES_RATIO": 2.79216647,
+          "ALL_SHARES_RATIO": 2.5426019
+        },
+        {
+          "SECUCODE": "000505.SZ",
+          "SECURITY_CODE": "000505",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "ORG_TYPE": "07",
+          "TOTAL_ORG_NUM": 2,
+          "TOTAL_FREE_SHARES": 336950021,
+          "TOTAL_SHARES_RATIO": 50.90069764,
+          "ALL_SHARES_RATIO": 46.35118023
+        }
+      ],
+      "jjcg": [
+        {
+          "ORG_TYPE": "01",
+          "SECUCODE": "000505.SZ",
+          "REPORT_DATE": "2026-09-30 00:00:00",
+          "HOLDER_CODE": "021333",
+          "HOLDER_NAME": "信澳国企智选混合A",
+          "TOTAL_SHARES": 43600,
+          "HOLD_VALUE": 273808,
+          "TOTALSHARES_RATIO": 0.00599766,
+          "FREESHARES_RATIO": 0.00658635,
+          "FREE_MARKET_CAP": 273808,
+          "FREE_SHARES": 43600,
+          "SECURITY_CODE": "000505",
+          "FUND_CODE": "021333",
+          "FUND_DERIVECODE": "021333.OF",
+          "NETVALUE_RATIO": 1.26
+        }
+      ]
+    }
+  },
+  "raw_hash": "f2ed1f5249386da6"
+}

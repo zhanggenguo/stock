@@ -20,6 +20,7 @@ namespace StockQuery.WinForms
         {
             this._topPanel = new System.Windows.Forms.Panel();
             this._btnInfoSources = new System.Windows.Forms.Button();
+            this._btnCollection = new System.Windows.Forms.Button();
             this._btnVersions = new System.Windows.Forms.Button();
             this._btnRefresh = new System.Windows.Forms.Button();
             this._btnReset = new System.Windows.Forms.Button();
@@ -52,6 +53,7 @@ namespace StockQuery.WinForms
             // _topPanel
             // 
             this._topPanel.Controls.Add(this._btnInfoSources);
+            this._topPanel.Controls.Add(this._btnCollection);
             this._topPanel.Controls.Add(this._btnVersions);
             this._topPanel.Controls.Add(this._btnRefresh);
             this._topPanel.Controls.Add(this._btnReset);
@@ -71,13 +73,22 @@ namespace StockQuery.WinForms
             // 
             // _btnInfoSources
             // 
-            this._btnInfoSources.Location = new System.Drawing.Point(1064, 10);
+            this._btnInfoSources.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this._btnInfoSources.Location = new System.Drawing.Point(954, 10);
             this._btnInfoSources.Name = "_btnInfoSources";
             this._btnInfoSources.Size = new System.Drawing.Size(104, 28);
             this._btnInfoSources.TabIndex = 10;
             this._btnInfoSources.Text = "信息来源";
             this._btnInfoSources.UseVisualStyleBackColor = true;
             this._btnInfoSources.Click += new System.EventHandler(this.InfoSources_Click);
+            this._btnCollection.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this._btnCollection.Location = new System.Drawing.Point(1064, 10);
+            this._btnCollection.Name = "_btnCollection";
+            this._btnCollection.Size = new System.Drawing.Size(104, 28);
+            this._btnCollection.TabIndex = 11;
+            this._btnCollection.Text = "采集管理";
+            this._btnCollection.UseVisualStyleBackColor = true;
+            this._btnCollection.Click += new System.EventHandler(this.Collection_Click);
             // 
             // _btnVersions
             // 
@@ -308,7 +319,7 @@ namespace StockQuery.WinForms
             this.Controls.Add(this._treePanel);
             this.Controls.Add(this._topPanel);
             this.Controls.Add(this._status);
-            this.MinimumSize = new System.Drawing.Size(1100, 620);
+            this.MinimumSize = new System.Drawing.Size(1170, 620);
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "上市公司基础数据查询（Framework 4.6）";
@@ -339,6 +350,7 @@ namespace StockQuery.WinForms
         private System.Windows.Forms.Button _btnReset;
         private System.Windows.Forms.Button _btnRefresh;
         private System.Windows.Forms.Button _btnInfoSources;
+        private System.Windows.Forms.Button _btnCollection;
         private System.Windows.Forms.Button _btnVersions;
         private System.Windows.Forms.Panel _treePanel;
         private System.Windows.Forms.Label _lblTreeTitle;
