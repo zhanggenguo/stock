@@ -15,7 +15,7 @@
 
 ## 阶段文档
 
-- Phase 1（已完成）：[docs/phase1-公司基本信息.md](docs/phase1-公司基本信息.md) — 基础档案采集、建库、查询与 WinForms 客户端。
+- Phase 1（已完成）：[docs/phase1-公司基本信息.md](docs/phase1-公司基本信息.md) — 基础档案采集、建库、查询与客户端（现为 .NET 10 WPF）。
 - Phase 2（已实施）：[docs/phase2-市值数据.md](docs/phase2-市值数据.md) — 每日市值、股本、估值与交易快照；单宽事实表 `fact_market_cap_daily`（V004）；已入库 2026-11-23/24/25 三日共 14985 行。
 - 配套功能：[docs/info-source-信息来源目录.md](docs/info-source-信息来源目录.md) — 右上角“信息来源”按钮、清单增删改查（V005+V006 + CRUD API），并已按《投资研究信息来源网站清单》文档完成改造：95 条信息（46 站点+12 最小包+组合/模板/方法论）自动录入数据库，支持分类筛选与文档幂等导入。
 - 更早的多阶段总体设想：`docs/_archive/`（仅作参考，不实施）。
@@ -79,27 +79,26 @@ curl -X DELETE http://localhost:5000/api/info-source/1
 - 行业维度（V003）：EM2016 三级拆分，374 个节点（一级 27 / 二级 103 / 三级 244），5108 条公司映射；树节点计数合计 5108；叶子筛选（股份制与城商行）与重建幂等均验证通过。
 - 北交所 920 号段待东财清单恢复后补齐：新浪清单只有 43/83/87 旧号段，东财 F10 返回"股票代码不合法"。
 
-## WinForms 查询客户端（Framework 4.6）
+## WPF 查询客户端（.NET 10）
 
-- 项目：`src/winforms/StockQuery.WinForms/`；编译：`dotnet build src/winforms/StockQuery.WinForms/StockQuery.WinForms.csproj`
-- 数据访问：**调用现有 .NET 10 API，不直连 MySQL**，决策依据见 [ADR-001](docs/winforms/ADR-001-数据访问方式.md)
-- 功能：左侧三级行业树筛选（节点显示公司数）、树与列表之间可拖动分隔条（树最小 180px / 列表最小 420px）、关键字/交易所筛选、公司列表、双击或右键“详情”、Tab 详情窗口（历史股价表格+折线图、公司资料）、右上角“信息来源”按钮（分类筛选 + 站点/组合/模板/笔记增删改查）、统计与迁移版本查看
-- 界面可在 VS 设计器中可视化调整：`MainForm.cs` / `DetailForm.cs` / `InfoSourceForm.cs` 均配 `.Designer.cs`（`InitializeComponent()` + 无参构造 + `SubType=Form`），改动界面请切到"设计"视图拖动控件
-- 一键重建：`python tools/rebuild_winforms.py`（幂等，11 个源码文件内置基准）
-- 完整留痕：[开发日志](docs/winforms/02-开发日志.md) · [复现手册](docs/winforms/03-复现手册.md)
-- 实测：编译 0 错误 0 警告；API 联调通过（5108 家、详情 35 字段、行业树 374 节点、市值 3 日 14985 行、信息来源 CRUD 全链路）；客户端源码无数据库凭据与 SQL
-- 运行前先启动 API（端口 5000），WinForms 在 `src/winforms/StockQuery.WinForms/appsettings.json` 配置地址
+- 项目：`src/wpf/StockQuery.Wpf/`；编译：`dotnet build src/wpf/StockQuery.Wpf/StockQuery.Wpf.csproj`
+- 数据访问：**调用现有 .NET 10 API，不直连 MySQL**，决策依据见 [ADR-001](docs/winforms/ADR-001-数据访问方式.md)；UI 框架迁移决策见 [ADR-002](docs/wpf/ADR-002-UI框架迁移.md)
+- 架构：MVVM（ViewModel + ICommand + 数据绑定），XAML + 极薄 code-behind；全 async API 调用，不阻塞 UI 线程
+- 功能：左侧三级行业树筛选（节点显示公司数，根节点计数动态取自 stats）、树与列表之间可拖动分隔条（树最小 180px / 列表最小 420px）、关键字/交易所筛选、公司列表（10 个中文列）、双击或右键“详情”、Tab 详情窗口（历史股价 12 列表格 + ScottPlot.WPF 双轴折线图/成交量柱、35 字段公司资料）、右上角“信息来源”按钮（分类筛选 + 站点/组合/模板/笔记增删改查，提交全 6 字段）、统计与迁移版本查看
+- 一键重建：`python tools/rebuild_wpf.py`（幂等，内置 32 个源码文件基准）；只读校验：`python tools/rebuild_wpf.py --check`（不一致返回退出码 1）
+- 完整留痕：[开发日志](docs/wpf/02-开发日志.md) · [复现手册](docs/wpf/03-复现手册.md)
+- 实测：编译 0 错误；重建 32/32 SKIP；GUI 26 项验收待带图形界面的机器人工确认（见开发日志待办）
+- 运行前先启动 API（端口 5000），WPF 在 `src/wpf/StockQuery.Wpf/appsettings.json` 配置地址
+- 注：ScottPlot.WPF 依赖的 SkiaSharp.Views.WPF 仅有 .NET Framework 资产，还原时有 NU1701 警告，详见 ADR-002 与复现手册 §8
 
 ## 采集管理
 
-WinForms 主界面右上角的「采集管理」提供「基础信息」和「股价行情」两个页签。基础信息显示最近采集时间、入库公司数和采集批次。股价行情按数据库实际入库结果显示交易日及记录数，可选择起止日期。开始前会提示范围内已入库的交易日，确认后重新采集并按公司和交易日更新记录。
+WPF 主界面右上角的「采集管理」提供「基础信息」和「股价行情」两个页签。基础信息显示最近采集时间、入库公司数和采集批次。股价行情按数据库实际入库结果显示交易日及记录数，可选择起止日期。开始前会提示范围内已入库的交易日，确认后重新采集并按公司和交易日更新记录。
 
 API 启动后自动应用 V007 和 V008，并标记上次服务中断的任务。服务端需能调用 Python 3。将 Python 安装目录加入 PATH，或在启动 API 前用环境变量 `Collection__PythonExecutable` 指定 Python 的绝对路径。API 在项目目录内启动时会自动找到采集脚本，从独立发布目录启动时可通过 `Collection__ProjectRoot` 指定包含 `src/phase1` 和 `src/phase2` 的项目根目录。
 
-每个手动任务的原始文件保存在项目根目录的 `data/collection-jobs/<任务 ID>-<唯一后缀>/`。有效结果自动入库，基础信息入库后同步重建 EM 行业映射。关闭采集管理窗口后，后台任务继续运行。升级时请同时重新编译并启动 API 和 WinForms。
+每个手动任务的原始文件保存在项目根目录的 `data/collection-jobs/<任务 ID>-<唯一后缀>/`。有效结果自动入库，基础信息入库后同步重建 EM 行业映射。关闭采集管理窗口后，后台任务继续运行。升级时请同时重新编译并启动 API 和 WPF 客户端。
 
 ## 免责声明
 
 以上内容基于公开数据和量化分析，仅供参考，不构成投资建议。市场有风险，投资需谨慎。任何投资决策应结合个人风险承受能力、资金状况和投资目标独立判断，必要时咨询持牌专业机构。过往表现不预示未来收益。
-#   s t o c k  
- 

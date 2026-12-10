@@ -1,0 +1,17 @@
+# 构建产物
+bin/
+obj/
+*.user
+
+# IDE / 编辑器
+.vs/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# 临时文件
+*.tmp
+*.log
