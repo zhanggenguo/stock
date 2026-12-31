@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>统计数据 · 界面原型</title>
+<style>
+  :root{font-family:Inter,"Microsoft YaHei","PingFang SC",sans-serif;color:#18263c;background:#f3f6fb;font-synthesis:none}*{box-sizing:border-box}body{margin:0}.shell{min-height:100vh;display:grid;grid-template-columns:186px minmax(0,1fr)}
+  .sidebar{padding:30px 16px;background:#f8faff;border-right:1px solid #e5edf7}.brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:800;color:#1a2b43;padding:0 10px 40px}.brand-icon{display:grid;place-items:center;width:29px;height:29px;border-radius:8px;background:#e2efff;color:#1478f5;font-size:19px}.nav{display:grid;gap:8px}.nav-item{display:flex;align-items:center;gap:13px;color:#71829b;font-size:15px;font-weight:650;padding:13px 14px;border-radius:10px}.nav-item span:first-child{width:20px;text-align:center;font-size:19px}.nav-item.active{background:#e4f0ff;color:#1676ed}.sidebar-note{margin:44px 14px 0;font-size:12px;color:#a0aec0;line-height:1.7}
+  main{min-width:0;padding:35px 38px 48px;max-width:1600px;width:100%;margin:0 auto}.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border-bottom:1px solid #e4ebf4;padding-bottom:23px}.eyebrow{font-size:12px;letter-spacing:.11em;color:#8294ab;font-weight:700;margin-bottom:7px}h1{font-size:28px;line-height:1.2;margin:0;letter-spacing:.01em}.subtitle{color:#8493a8;margin:9px 0 0;font-size:14px}.demo{font-size:12px;white-space:nowrap;color:#6082ab;background:#eaf2fc;border:1px solid #d8e8fa;border-radius:20px;padding:7px 11px}.filter{display:flex;align-items:end;gap:14px;flex-wrap:wrap;padding:22px 0}.field{display:grid;gap:7px}.field label,.field-label{font-size:12px;font-weight:700;color:#8796aa}.select-wrap{position:relative}.select-wrap:after{content:'⌄';position:absolute;right:14px;top:8px;color:#8ca0ba;pointer-events:none;font-size:18px}select{font:inherit;color:#293d57;font-size:14px;font-weight:650;appearance:none;background:#fff;border:1px solid #dce5f0;border-radius:9px;padding:10px 34px 10px 13px;height:40px;min-width:130px;outline:none}select:focus-visible,button:focus-visible{outline:3px solid #b8d8ff;outline-offset:2px}.period{min-width:170px}.custom{display:flex;align-items:end;gap:9px;flex-wrap:wrap}.custom[hidden]{display:none}.custom select{min-width:83px}.custom .month select{min-width:72px}.separator{color:#9aaac0;padding-bottom:11px}.apply{height:40px;border:0;border-radius:9px;background:#147af3;color:#fff;padding:0 19px;font-size:14px;font-weight:700;cursor:pointer}.apply:hover{background:#0868d9}.filter-note{margin-left:auto;align-self:end;padding-bottom:11px;color:#91a0b3;font-size:12px}.error{color:#d75151;font-size:12px;min-height:0;margin-top:-12px;margin-bottom:12px}.error:empty{display:none}
+  .charts{display:grid;grid-template-columns:1fr 1fr;gap:15px}.card{min-width:0;background:#fff;border:1px solid #edf1f6;border-radius:14px;padding:22px 23px 14px;box-shadow:0 4px 18px rgba(42,75,117,.035)}.card.wide{grid-column:1/-1}.card-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}.title-wrap{display:flex;align-items:center;gap:10px}.icon{display:grid;place-items:center;width:27px;height:27px;border-radius:8px;font-size:15px;font-weight:800}.blue{background:#e9f3ff;color:#167cf5}.purple{background:#f0ebff;color:#8c6af4}.green{background:#e4faf0;color:#10bf78}.card h2{font-size:16px;margin:0;line-height:1.4}.unit{font-size:12px;color:#a2aec0;margin:5px 0 0 37px}.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px;color:#718198;font-size:12px;font-weight:650}.legend span{display:flex;align-items:center;gap:6px}.dot{display:inline-block;width:8px;height:8px;border-radius:50%}.chart{display:block;width:100%;height:222px;overflow:visible;margin-top:14px}.wide .chart{height:252px}.chart text{font-family:inherit;fill:#92a0b3;font-size:11px}.gridline{stroke:#ebf0f6;stroke-width:1}.chart-foot{display:flex;justify-content:space-between;gap:10px;align-items:center;border-top:1px solid #f1f4f8;padding-top:10px;color:#a2afbf;font-size:11px}.foot{margin-top:19px;color:#a3afbf;font-size:12px;line-height:1.6}
+  @media(max-width:900px){.shell{grid-template-columns:72px minmax(0,1fr)}.sidebar{padding:25px 10px}.brand{justify-content:center;padding:0 0 35px}.brand-label,.nav-label,.sidebar-note{display:none}.nav-item{justify-content:center;padding:13px}.nav-item span:first-child{width:auto}.filter-note{margin-left:0}.charts{grid-template-columns:1fr}.card.wide{grid-column:auto}}@media(max-width:560px){main{padding:25px 16px 35px}.shell{grid-template-columns:54px minmax(0,1fr)}.sidebar{padding:22px 5px}.brand-icon{width:27px}.nav-item{padding:12px 5px}.top{flex-wrap:wrap}h1{font-size:24px}.card{padding:18px 14px 12px}.chart,.wide .chart{height:200px}.custom{gap:6px}.custom select{min-width:74px}.custom .month select{min-width:65px}.filter-note{width:100%;padding:0}.legend{gap:10px}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" aria-label="页面导航示意">
+    <div class="brand"><span class="brand-icon">▥</span><span class="brand-label">投资分析</span></div>
+    <nav class="nav" aria-label="导航示意">
+      <div class="nav-item"><span>▧</span><span class="nav-label">市场概览</span></div>
+      <div class="nav-item"><span>◇</span><span class="nav-label">个股分析</span></div>
+      <div class="nav-item"><span>▱</span><span class="nav-label">行业分析</span></div>
+      <div class="nav-item active" aria-current="page"><span>▥</span><span class="nav-label">统计数据</span></div>
+      <div class="nav-item"><span>⚙</span><span class="nav-label">设置</span></div>
+    </nav>
+    <div class="sidebar-note">网页一期<br>界面设计参考</div>
+  </aside>
+  <main>
+    <header class="top"><div><div class="eyebrow">MARKET STATISTICS</div><h1>统计数据</h1><p class="subtitle">关注市场整体规模与流动性变化</p></div><span class="demo">示意数据 · UI 原型</span></header>
+    <section class="filter" aria-label="查询条件">
+      <div class="field"><label for="range">查询区间</label><div class="select-wrap"><select id="range" class="period"><option value="30">最近 30 天</option><option value="60">最近 60 天</option><option value="120">最近 120 天</option><option value="1y">最近 1 年</option><option value="2y">最近 2 年</option><option value="3y" selected>最近 3 年</option><option value="custom">自定义</option></select></div></div>
+      <div class="custom" id="custom" hidden>
+        <div class="field"><label for="startYear">开始年月</label><div class="select-wrap"><select id="startYear" aria-label="开始年份"></select></div></div>
+        <div class="field month"><span class="field-label">&nbsp;</span><div class="select-wrap"><select id="startMonth" aria-label="开始月份"></select></div></div>
+        <span class="separator">至</span>
+        <div class="field"><label for="endYear">结束年月</label><div class="select-wrap"><select id="endYear" aria-label="结束年份"></select></div></div>
+        <div class="field month"><span class="field-label">&nbsp;</span><div class="select-wrap"><select id="endMonth" aria-label="结束月份"></select></div></div>
+        <button class="apply" id="apply" type="button">应用范围</button>
+      </div>
+      <div class="filter-note">三个图表共用同一查询区间</div>
+    </section>
+    <div class="error" id="error" role="alert"></div>
+    <section class="charts" aria-label="统计图表">
+      <article class="card wide"><div class="card-head"><div><div class="title-wrap"><span class="icon blue">▥</span><h2>市场市值走势</h2></div><div class="unit">单位：万亿元</div></div><div class="legend"><span><i class="dot" style="background:#197cf4"></i>总市值</span><span><i class="dot" style="background:#54b5f8"></i>流通市值</span></div></div><svg class="chart" id="marketChart" viewBox="0 0 900 220" role="img" aria-label="示意市场总市值及流通市值趋势图"></svg><div class="chart-foot"><span>市场规模变化</span><span class="periodText"></span></div></article>
+      <article class="card"><div class="card-head"><div><div class="title-wrap"><span class="icon purple">¥</span><h2>成交额走势</h2></div><div class="unit">单位：万亿元</div></div><div class="legend"><span><i class="dot" style="background:#9874f3"></i>成交额</span></div></div><svg class="chart" id="turnoverChart" viewBox="0 0 440 220" role="img" aria-label="示意成交额趋势图"></svg><div class="chart-foot"><span>市场交易活跃度</span><span class="periodText"></span></div></article>
+      <article class="card"><div class="card-head"><div><div class="title-wrap"><span class="icon green">%</span><h2>成交额 / 市值比</h2></div><div class="unit">单位：%</div></div><div class="legend"><span><i class="dot" style="background:#13c987"></i>成交额 / 总市值</span></div></div><svg class="chart" id="ratioChart" viewBox="0 0 440 220" role="img" aria-label="示意成交额与总市值比值趋势图"></svg><div class="chart-foot"><span>流动性相对规模</span><span class="periodText"></span></div></article>
+    </section>
+    <div class="foot">本页为设计演示，图表使用模拟数据，未连接行情接口。成交额 / 市值比示意采用同日成交额 ÷ 总市值，实际数据口径待确认。</div>
+  </main>
+</div>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const ns = 'http://www.w3.org/2000/svg';
+  const now = new Date(); now.setHours(12,0,0,0);
+  const year = now.getFullYear();
+  ['startYear','endYear'].forEach(id => { for(let y=year-15;y<=year;y++) $(id).add(new Option(y+' 年',y)); });
+  ['startMonth','endMonth'].forEach(id => { for(let m=1;m<=12;m++) $(id).add(new Option(String(m).padStart(2,'0')+' 月',m)); });
+  $('startYear').value=year-3; $('startMonth').value=now.getMonth()+1; $('endYear').value=year; $('endMonth').value=now.getMonth()+1;
+  const format = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  const node = (name,attrs,text) => { const el=document.createElementNS(ns,name); for(const [k,v] of Object.entries(attrs)) el.setAttribute(k,v); if(text!==undefined) el.textContent=text; return el; };
+  function plot(id, dates, lines, max, ticks, suffix) {
+    const svg=$(id); svg.replaceChildren(); const width=id==='marketChart'?900:440, left=46, right=12, top=12, bottom=184, plotWidth=width-left-right;
+    const defs=node('defs',{}); svg.append(defs);
+    for(let i=0;i<=4;i++){ const y=top+(bottom-top)*i/4; svg.append(node('line',{x1:left,y1:y,x2:width-right,y2:y,class:'gridline'})); svg.append(node('text',{x:left-8,y:y+4,'text-anchor':'end'},`${(max*(1-i/4)).toFixed(ticks)}${suffix}`)); }
+    for(let i=0;i<5;i++){const x=left+plotWidth*i/4; const d=new Date(dates[0].getTime()+(dates[1]-dates[0])*i/4); svg.append(node('line',{x1:x,y1:top,x2:x,y2:bottom,class:'gridline'})); svg.append(node('text',{x,y:205,'text-anchor':i===0?'start':i===4?'end':'middle'},format(d).slice(0,7)));}
+    lines.forEach((line,idx)=>{const points=line.values.map((v,i)=>[left+plotWidth*i/(line.values.length-1),bottom-(v/max)*(bottom-top)]); const path=points.map((p,i)=>`${i?'L':'M'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(' '); const grad=node('linearGradient',{id:`${id}-g${idx}`,x1:'0',y1:'0',x2:'0',y2:'1'}); grad.append(node('stop',{offset:'0%','stop-color':line.color,'stop-opacity':idx===0?'.18':'.07'}),node('stop',{offset:'100%','stop-color':line.color,'stop-opacity':'0'})); defs.append(grad); svg.append(node('path',{d:`${path} L${points.at(-1)[0]},${bottom} L${left},${bottom} Z`,fill:`url(#${id}-g${idx})`})); svg.append(node('path',{d:path,fill:'none',stroke:line.color,'stroke-width':'2.4','stroke-linecap':'round','stroke-linejoin':'round','vector-effect':'non-scaling-stroke'})); const last=points.at(-1); svg.append(node('circle',{cx:last[0],cy:last[1],r:3,fill:line.color})); });
+  }
+  function draw(start,end) {
+    const cap=[],floatCap=[],turn=[],ratio=[];
+    for(let i=0;i<75;i++){const t=i/74; const market=55+36*t+3*Math.sin(i*.20)+1.2*Math.sin(i*.81); const amount=1.25+.25*Math.sin(i*.08)+.10*Math.sin(i*.48); cap.push(market); floatCap.push(market*.71+1.5*Math.sin(i*.13)); turn.push(amount); ratio.push(amount/market*100);}
+    plot('marketChart',[start,end],[{color:'#197cf4',values:cap},{color:'#54b5f8',values:floatCap}],100,0,'');
+    plot('turnoverChart',[start,end],[{color:'#9874f3',values:turn}],2,1,'');
+    plot('ratioChart',[start,end],[{color:'#13c987',values:ratio}],3,1,'%');
+    document.querySelectorAll('.periodText').forEach(el=>el.textContent=`${format(start)} 至 ${format(end)}`);
+  }
+  function preset(){ const end=new Date(now),start=new Date(now),value=$('range').value; if(value.endsWith('y')) start.setFullYear(start.getFullYear()-parseInt(value)); else start.setDate(start.getDate()-Number(value)); $('error').textContent=''; draw(start,end); }
+  $('range').addEventListener('change',()=>{const custom=$('range').value==='custom'; $('custom').hidden=!custom; $('error').textContent=''; if(!custom) preset();});
+  $('apply').addEventListener('click',()=>{const start=new Date(Number($('startYear').value),Number($('startMonth').value)-1,1,12); const end=new Date(Number($('endYear').value),Number($('endMonth').value),0,12); if(start>end){$('error').textContent='开始年月不能晚于结束年月，请调整后重试。';return;} $('error').textContent=''; draw(start,end);});
+  preset();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<UserControl x:Class="StockQuery.Wpf.Views.MarketDeviationView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:sp="clr-namespace:ScottPlot.WPF;assembly=ScottPlot.WPF">
+    <Grid Margin="4">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+        <WrapPanel Margin="0,0,0,6">
+            <Label x:Name="BaseDateLabel" Content="基准日" Target="{Binding ElementName=BaseDatePicker}" Padding="0,0,6,0" VerticalAlignment="Center" />
+            <DatePicker x:Name="BaseDatePicker" Width="126" SelectedDate="{Binding BaseDate, Mode=TwoWay}"
+                        DisplayDateEnd="{Binding LatestDate, Mode=OneWay}" AutomationProperties.LabeledBy="{Binding ElementName=BaseDateLabel}" />
+            <Label x:Name="PeriodLabel" Content="查询区间" Target="{Binding ElementName=PeriodBox}" Padding="0,0,6,0"
+                   Margin="12,0,0,0" VerticalAlignment="Center" />
+            <ComboBox x:Name="PeriodBox" Width="112" ItemsSource="{Binding Periods}" DisplayMemberPath="Label"
+                      SelectedItem="{Binding SelectedPeriod, Mode=TwoWay}" VerticalAlignment="Center"
+                      AutomationProperties.LabeledBy="{Binding ElementName=PeriodLabel}"
+                      ToolTip="从基准日向后计算，截止日期不晚于今天" />
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center"
+                        Visibility="{Binding IsCustomPeriod, Converter={StaticResource BoolToVisibility}}">
+                <TextBox x:Name="DaysBox" Width="64" Margin="6,0,3,0"
+                         Text="{Binding CustomDays, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                         ToolTip="自然日数量，包含基准日" AutomationProperties.Name="自定义天数" />
+                <TextBlock Text="天" VerticalAlignment="Center" />
+            </StackPanel>
+            <Button Content="查询" Command="{Binding QueryCommand}" Margin="8,0" Padding="10,2" />
+            <TextBlock Text="{Binding RangeText}" Foreground="#526779" VerticalAlignment="Center" />
+        </WrapPanel>
+        <TextBlock Grid.Row="1" Text="{Binding ErrorText}" Foreground="#A45A13" TextWrapping="Wrap" />
+        <Border Grid.Row="2" Background="White" BorderBrush="#DCE6F0" BorderThickness="1" CornerRadius="5" Padding="8">
+            <Grid>
+                <Grid.RowDefinitions><RowDefinition Height="Auto" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Margin="12,0,0,0">
+                        <TextBlock Text="━ 成交额变化率" Foreground="#7751CE" Margin="0,0,12,0" />
+                        <TextBlock Text="━ 成交额 / 市值比变化率" Foreground="#00865E" Margin="0,0,12,0" />
+                        <TextBlock Text="◆" Foreground="#B45309" Margin="0,0,4,0" />
+                        <TextBlock Text="与基准日来源不同" Foreground="#526779" />
+                    </StackPanel>
+                    <TextBlock Text="变化率对比 · %" FontWeight="SemiBold" />
+                </DockPanel>
+                <sp:WpfPlot x:Name="DeviationPlot" Grid.Row="1" MouseMove="PlotMouseMove"
+                            MouseLeave="PlotMouseLeave" />
+                <TextBlock x:Name="ChartMessage" Grid.Row="1" IsHitTestVisible="False" TextWrapping="Wrap"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" Foreground="#526779" />
+                <Canvas x:Name="HoverLayer" Grid.Row="1" IsHitTestVisible="False" ClipToBounds="True" Visibility="Hidden">
+                    <Line x:Name="HoverGuide" Stroke="#64748B" StrokeThickness="1" StrokeDashArray="4,3" />
+                    <Border x:Name="HoverCard" Width="234" Padding="10,7" Background="#FCFFFFFF"
+                            BorderBrush="#CBD5E1" BorderThickness="1" CornerRadius="5">
+                        <StackPanel>
+                            <TextBlock x:Name="HoverDate" FontWeight="SemiBold" Margin="0,0,0,4" />
+                            <TextBlock x:Name="HoverTurnover" Foreground="#7751CE" />
+                            <TextBlock x:Name="HoverRatio" Foreground="#00865E" />
+                            <TextBlock x:Name="HoverDeviation" FontWeight="SemiBold" Foreground="#1677ED" />
+                            <TextBlock x:Name="HoverBaseSource" Foreground="#526779" Margin="0,4,0,0" />
+                            <TextBlock x:Name="HoverDaySource" Foreground="#526779" />
+                            <TextBlock x:Name="HoverSourceWarning" Text="成交额来源与基准日不同" Foreground="#B45309" />
+                        </StackPanel>
+                    </Border>
+                </Canvas>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

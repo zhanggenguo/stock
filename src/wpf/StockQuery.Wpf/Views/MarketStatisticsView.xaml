@@ -1,0 +1,98 @@
+<UserControl x:Class="StockQuery.Wpf.Views.MarketStatisticsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:b="clr-namespace:StockQuery.Wpf.Behaviors"
+             xmlns:sp="clr-namespace:ScottPlot.WPF;assembly=ScottPlot.WPF"
+             b:EventToCommand.LoadedCommand="{Binding LoadedCommand}">
+    <UserControl.Resources>
+        <Style x:Key="ChartCard" TargetType="Border">
+            <Setter Property="Background" Value="White" />
+            <Setter Property="BorderBrush" Value="#DCE6F0" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="5" />
+            <Setter Property="Padding" Value="6" />
+        </Style>
+        <Style x:Key="ChartGuide" TargetType="Line">
+            <Setter Property="Stroke" Value="#64748B" />
+            <Setter Property="StrokeThickness" Value="1" />
+            <Setter Property="StrokeDashArray" Value="4,3" />
+            <Setter Property="Visibility" Value="Hidden" />
+        </Style>
+        <Style x:Key="StatisticsPlotInput" TargetType="sp:WpfPlot">
+            <EventSetter Event="MouseMove" Handler="PlotMouseMove" />
+            <EventSetter Event="MouseLeave" Handler="PlotMouseLeave" />
+        </Style>
+    </UserControl.Resources>
+    <Grid Margin="4">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" /><RowDefinition Height="*" /><RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <StackPanel Margin="0,0,0,6">
+            <WrapPanel VerticalAlignment="Center">
+                <TextBlock Text="查询区间" VerticalAlignment="Center" Margin="0,0,6,0" />
+                <ComboBox Width="115" ItemsSource="{Binding Modes}" SelectedItem="{Binding Mode}" />
+                <StackPanel Orientation="Horizontal" Margin="8,0,0,0">
+                    <StackPanel.Style><Style TargetType="StackPanel">
+                        <Setter Property="Visibility" Value="Collapsed" />
+                        <Style.Triggers><DataTrigger Binding="{Binding IsCustom}" Value="True"><Setter Property="Visibility" Value="Visible" /></DataTrigger></Style.Triggers>
+                    </Style></StackPanel.Style>
+                    <ComboBox Width="70" ItemsSource="{Binding Years}" SelectedItem="{Binding StartYear}" />
+                    <ComboBox Width="48" ItemsSource="{Binding Months}" SelectedItem="{Binding StartMonth}" />
+                    <TextBlock Text=" 至 " VerticalAlignment="Center" />
+                    <ComboBox Width="70" ItemsSource="{Binding Years}" SelectedItem="{Binding EndYear}" />
+                    <ComboBox Width="48" ItemsSource="{Binding Months}" SelectedItem="{Binding EndMonth}" />
+                    <Button Content="应用" Command="{Binding ApplyCommand}" Margin="5,0" />
+                </StackPanel>
+                <TextBlock Text="{Binding RangeText}" Foreground="DimGray" Margin="12,0" VerticalAlignment="Center" />
+            </WrapPanel>
+            <TextBlock Text="{Binding ErrorText}" Foreground="#A45A13" TextWrapping="Wrap" />
+        </StackPanel>
+        <Grid Grid.Row="1" Margin="0,0,0,6">
+            <Grid.RowDefinitions><RowDefinition Height="1.15*" /><RowDefinition Height="*" /></Grid.RowDefinitions>
+            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+            <Border Grid.ColumnSpan="2" Style="{StaticResource ChartCard}" Margin="0,0,0,6">
+                <DockPanel>
+                    <DockPanel DockPanel.Dock="Top" LastChildFill="True">
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+                            <TextBlock Text="总市值" Foreground="#1677ED" Margin="0,0,10,0" />
+                            <TextBlock Text="流通市值" Foreground="#258CC8" />
+                        </StackPanel>
+                        <TextBlock Text="市场市值走势 · 万亿元" FontWeight="SemiBold" />
+                    </DockPanel>
+                    <sp:WpfPlot x:Name="CapPlot" Style="{StaticResource StatisticsPlotInput}" />
+                </DockPanel>
+            </Border>
+            <Border Grid.Row="1" Style="{StaticResource ChartCard}" Margin="0,0,3,0">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Text="成交额走势 · 万亿元" FontWeight="SemiBold" />
+                    <sp:WpfPlot x:Name="TurnoverPlot" Style="{StaticResource StatisticsPlotInput}" />
+                </DockPanel>
+            </Border>
+            <Border Grid.Row="1" Grid.Column="1" Style="{StaticResource ChartCard}" Margin="3,0,0,0">
+                <DockPanel>
+                    <TextBlock DockPanel.Dock="Top" Text="成交额 / 市值比 · %" FontWeight="SemiBold" />
+                    <sp:WpfPlot x:Name="RatioPlot" Style="{StaticResource StatisticsPlotInput}" />
+                </DockPanel>
+            </Border>
+            <Canvas x:Name="HoverLayer" Grid.RowSpan="2" Grid.ColumnSpan="2" IsHitTestVisible="False"
+                    ClipToBounds="True" Visibility="Hidden">
+                <Line x:Name="CapGuide" Style="{StaticResource ChartGuide}" />
+                <Line x:Name="TurnoverGuide" Style="{StaticResource ChartGuide}" />
+                <Line x:Name="RatioGuide" Style="{StaticResource ChartGuide}" />
+                <Border x:Name="HoverCard" Width="192" Background="#FCFFFFFF" BorderBrush="#CBD5E1"
+                        BorderThickness="1" CornerRadius="5" Padding="10,7">
+                    <StackPanel>
+                        <TextBlock x:Name="HoverDate" FontWeight="SemiBold" Foreground="#172B46" Margin="0,0,0,4" />
+                        <TextBlock x:Name="HoverTotalCap" Foreground="#1677ED" />
+                        <TextBlock x:Name="HoverFloatCap" Foreground="#258CC8" />
+                        <TextBlock x:Name="HoverTurnover" Foreground="#7751CE" />
+                        <TextBlock x:Name="HoverRatio" Foreground="#00865E" />
+                        <TextBlock x:Name="HoverSource" Foreground="#526779" Margin="0,4,0,0" />
+                    </StackPanel>
+                </Border>
+            </Canvas>
+        </Grid>
+        <TextBlock Grid.Row="2" Foreground="DimGray" TextWrapping="Wrap"
+                   Text="悬停任一图表可查看同一交易日的各项数值。" />
+    </Grid>
+</UserControl>

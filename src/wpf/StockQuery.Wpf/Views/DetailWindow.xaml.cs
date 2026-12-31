@@ -17,6 +17,10 @@ public partial class DetailWindow : Window, IChartHost
     public DetailWindow()
     {
         InitializeComponent();
+        ChartWheelZoom.Attach(PricePlot, afterZoom: zoomX =>
+        {
+            if (zoomX) ViewModel?.ChartMouseWheelCommand.Execute(null);
+        });
         Loaded += OnLoaded;
     }
 
@@ -43,12 +47,6 @@ public partial class DetailWindow : Window, IChartHost
         var pixel = new Pixel((float)(p.X * PricePlot.DisplayScale),
                               (float)(p.Y * PricePlot.DisplayScale));
         ViewModel?.ChartMouseMoveCommand.Execute(pixel);
-    }
-
-    private void PricePlot_MouseWheel(object sender, MouseWheelEventArgs e)
-    {
-        // 滚轮高频触发：Dispatcher.BeginInvoke 合并到后台优先级，等价旧版 BeginInvoke 去抖。
-        Dispatcher.BeginInvoke(new Action(() => ViewModel?.ChartMouseWheelCommand.Execute(null)));
     }
 
     private void PricePlot_MouseUp(object sender, MouseButtonEventArgs e) =>

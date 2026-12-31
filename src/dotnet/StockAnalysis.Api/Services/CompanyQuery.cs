@@ -1,4 +1,5 @@
 using Dapper;
+using System.Data;
 using StockAnalysis.Api.Data;
 using StockAnalysis.Api.Models;
 
@@ -6,6 +7,58 @@ namespace StockAnalysis.Api.Services;
 
 public sealed class CompanyQuery(Db db)
 {
+    public async Task<object> SearchPageAsync(string? keyword, string? exchange, string? industryId,
+        int page = 1, int pageSize = 100)
+    {
+        page = Math.Max(1, page);
+        pageSize = Math.Clamp(pageSize, 1, 500);
+        var parameters = new DynamicParameters();
+        string cte = "";
+        string where = " WHERE 1=1";
+        if (!string.IsNullOrWhiteSpace(industryId))
+        {
+            cte = """
+                WITH RECURSIVE sub AS (
+                  SELECT industry_id FROM dim_industry WHERE industry_id = @industryId AND scheme = 'EM'
+                  UNION ALL
+                  SELECT d.industry_id FROM dim_industry d JOIN sub ON d.parent_id = sub.industry_id
+                  WHERE d.scheme = 'EM'
+                )
+                """;
+            where += " AND EXISTS (SELECT 1 FROM company_industry_map m WHERE m.company_id = c.company_id AND m.scheme = 'EM' AND m.industry_id IN (SELECT industry_id FROM sub))";
+            parameters.Add("industryId", industryId.Trim());
+        }
+        if (!string.IsNullOrWhiteSpace(keyword))
+        {
+            where += " AND (c.name LIKE @kw OR c.code LIKE @kw OR c.name_full LIKE @kw)";
+            parameters.Add("kw", $"%{keyword.Trim()}%");
+        }
+        if (!string.IsNullOrWhiteSpace(exchange))
+        {
+            where += " AND c.exchange = @exchange";
+            parameters.Add("exchange", exchange);
+        }
+
+        await using var conn = db.Open();
+        await using var transaction = await conn.BeginTransactionAsync(IsolationLevel.RepeatableRead);
+        var total = await conn.ExecuteScalarAsync<int>(
+            cte + " SELECT COUNT(*) FROM company c" + where, parameters, transaction);
+        var totalPages = Math.Max(1, (int)(((long)total + pageSize - 1) / pageSize));
+        page = Math.Min(page, totalPages);
+        parameters.Add("pageSize", pageSize);
+        parameters.Add("offset", ((long)page - 1) * pageSize);
+        var rows = (await conn.QueryAsync<Company>(cte + """
+            SELECT c.company_id AS CompanyId, c.code AS Code, c.exchange AS Exchange, c.board AS Board,
+                   c.name AS Name, c.name_full AS NameFull, c.industry_em AS IndustryEm,
+                   c.industry_csrc AS IndustryCsrc, c.province AS Province, c.list_date AS ListDate,
+                   c.legal_person AS LegalPerson, c.reg_capital_wan AS RegCapitalWan,
+                   c.actual_controller AS ActualController, c.emp_num AS EmpNum, c.fetched_at AS FetchedAt
+            FROM company c
+            """ + where + " ORDER BY c.company_id LIMIT @pageSize OFFSET @offset", parameters, transaction)).ToList();
+        await transaction.CommitAsync();
+        return new { items = rows, total, page, pageSize, totalPages };
+    }
+
     public async Task<IReadOnlyList<Company>> SearchAsync(
         string? keyword, string? exchange, int limit = 50, string? industryId = null, int? level = null)
     {

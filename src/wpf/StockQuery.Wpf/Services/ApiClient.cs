@@ -36,8 +36,39 @@ public sealed class ApiClient : IApiClient
     public Task<List<IndustryNode>> GetIndustryTreeAsync(string scheme = "EM", CancellationToken ct = default) =>
         GetAsync<List<IndustryNode>>("/api/industry/tree?scheme=" + Uri.EscapeDataString(scheme ?? "EM"), ct);
 
+    public Task<CompanyPage> SearchCompanyPageAsync(string keyword, string exchange, int page, int pageSize,
+        string? industryId = null, CancellationToken ct = default)
+    {
+        string url = "/api/company/paged?keyword=" + Uri.EscapeDataString(keyword ?? "")
+            + "&exchange=" + Uri.EscapeDataString(exchange ?? "")
+            + "&page=" + page + "&pageSize=" + pageSize;
+        if (!string.IsNullOrEmpty(industryId))
+            url += "&industryId=" + Uri.EscapeDataString(industryId);
+        return GetAsync<CompanyPage>(url, ct);
+    }
+
     public Task<Company> GetCompanyAsync(string companyId, CancellationToken ct = default) =>
         GetAsync<Company>("/api/company/" + Uri.EscapeDataString(companyId ?? ""), ct);
+
+    public Task<ShareholderBundle?> GetShareholdersAsync(string companyId, string? reportDate = null, CancellationToken ct = default) =>
+        GetAsync<ShareholderBundle?>("/api/company/" + Uri.EscapeDataString(companyId ?? "") + "/shareholders"
+            + (string.IsNullOrEmpty(reportDate) ? "" : "?reportDate=" + Uri.EscapeDataString(reportDate)), ct);
+
+    public Task<HolderPerspectiveResult> GetHolderPerspectiveAsync(string keyword, string holderType, string reportDate,
+        int page, int pageSize, CancellationToken ct = default)
+    {
+        string url = "/api/holder-perspective?keyword=" + Uri.EscapeDataString(keyword ?? "")
+            + "&holderType=" + Uri.EscapeDataString(holderType ?? "")
+            + "&reportDate=" + Uri.EscapeDataString(reportDate ?? "")
+            + "&page=" + page + "&pageSize=" + pageSize;
+        return GetAsync<HolderPerspectiveResult>(url, ct);
+    }
+
+    public Task<HolderHoldingsResult?> GetHolderHoldingsAsync(string holderKey, string? reportDate = null,
+        CancellationToken ct = default) =>
+        GetAsync<HolderHoldingsResult?>("/api/holder-perspective/holdings?holderKey="
+            + Uri.EscapeDataString(holderKey ?? "")
+            + (string.IsNullOrEmpty(reportDate) ? "" : "&reportDate=" + Uri.EscapeDataString(reportDate)), ct);
 
     /// <summary>历史日行情，API 按交易日倒序返回；limit 默认取最近 500 条。</summary>
     public Task<List<MarketHistory>> GetMarketDailyAsync(string companyId, int limit = 500, CancellationToken ct = default)
@@ -45,6 +76,23 @@ public sealed class ApiClient : IApiClient
         string url = "/api/market/daily?companyId=" + Uri.EscapeDataString(companyId ?? "")
             + "&limit=" + limit;
         return GetAsync<List<MarketHistory>>(url, ct);
+    }
+
+    /// <summary>股价统计：取某个交易日区间的全市场明细，API 端 limit 上限 20000。</summary>
+    public Task<List<MarketHistory>> GetMarketDailyRangeAsync(string? from, string? to, int limit, CancellationToken ct = default)
+    {
+        string url = "/api/market/daily?limit=" + limit;
+        if (!string.IsNullOrEmpty(from)) url += "&from=" + Uri.EscapeDataString(from);
+        if (!string.IsNullOrEmpty(to)) url += "&to=" + Uri.EscapeDataString(to);
+        return GetAsync<List<MarketHistory>>(url, ct);
+    }
+
+    public Task<MarketStats> GetMarketStatsAsync(string? tradeDate = null, CancellationToken ct = default)
+    {
+        string url = "/api/market/stats";
+        if (!string.IsNullOrEmpty(tradeDate))
+            url += "?tradeDate=" + Uri.EscapeDataString(tradeDate);
+        return GetAsync<MarketStats>(url, ct);
     }
 
     // ---- 信息来源目录 CRUD ----
@@ -87,13 +135,65 @@ public sealed class ApiClient : IApiClient
     public Task<List<CollectionJob>> GetCollectionJobsAsync(string type, CancellationToken ct = default) =>
         GetAsync<List<CollectionJob>>("/api/collection/jobs?type=" + Uri.EscapeDataString(type), ct);
 
-    public Task StartCollectionAsync(string type, DateTime? startDate, DateTime? endDate, CancellationToken ct = default) =>
+    public Task<CollectionDebugLog> GetCollectionDebugLogAsync(CancellationToken ct = default) =>
+        GetAsync<CollectionDebugLog>("/api/collection/debug-log", ct);
+
+    public Task<CollectionDebugLog> SetCollectionDebugLogAsync(bool enabled, CancellationToken ct = default) =>
+        SendAsync<CollectionDebugLog>(HttpMethod.Put, "/api/collection/debug-log", new { enabled }, ct);
+
+    public Task StartCollectionAsync(string type, DateTime? startDate, DateTime? endDate,
+        double intervalSeconds, CancellationToken ct = default, string? source = null) =>
         SendAsync<JObject>(HttpMethod.Post, "/api/collection/jobs", new
         {
             type,
             startDate = startDate.HasValue ? startDate.Value.ToString("yyyy-MM-dd") : null,
-            endDate = endDate.HasValue ? endDate.Value.ToString("yyyy-MM-dd") : null
+            endDate = endDate.HasValue ? endDate.Value.ToString("yyyy-MM-dd") : null,
+            intervalSeconds,
+            source
         }, ct);
+
+    public Task<TurnoverTrendResult> GetTurnoverTrendAsync(string? from = null, string? to = null,
+        string? exchange = null, CancellationToken ct = default)
+    {
+        string url = "/api/market/turnover";
+        if (!string.IsNullOrEmpty(from)) url += "?from=" + Uri.EscapeDataString(from);
+        if (!string.IsNullOrEmpty(to)) url += (url.Contains('?') ? "&" : "?") + "to=" + Uri.EscapeDataString(to);
+        if (!string.IsNullOrEmpty(exchange)) url += (url.Contains('?') ? "&" : "?") + "exchange=" + Uri.EscapeDataString(exchange);
+        return GetAsync<TurnoverTrendResult>(url, ct);
+    }
+
+    public Task<MarketCapTrendResult> GetMarketCapTrendAsync(string? from = null, string? to = null,
+        string? exchange = null, CancellationToken ct = default)
+    {
+        var parts = new List<string>();
+        if (!string.IsNullOrEmpty(from)) parts.Add("from=" + Uri.EscapeDataString(from));
+        if (!string.IsNullOrEmpty(to)) parts.Add("to=" + Uri.EscapeDataString(to));
+        if (!string.IsNullOrEmpty(exchange)) parts.Add("exchange=" + Uri.EscapeDataString(exchange));
+        string url = "/api/market/cap-trend" + (parts.Count > 0 ? "?" + string.Join("&", parts) : "");
+        return GetAsync<MarketCapTrendResult>(url, ct);
+    }
+
+    public Task<FundListResult> GetFundsAsync(string keyword, string fundType, string reportDate,
+        int page, int pageSize, CancellationToken ct = default)
+    {
+        string url = "/api/fund?keyword=" + Uri.EscapeDataString(keyword ?? "")
+            + "&fundType=" + Uri.EscapeDataString(fundType ?? "")
+            + "&reportDate=" + Uri.EscapeDataString(reportDate ?? "")
+            + "&page=" + page + "&pageSize=" + pageSize;
+        return GetAsync<FundListResult>(url, ct);
+    }
+
+    public Task<FundDetail?> GetFundDetailAsync(string fundCode, CancellationToken ct = default) =>
+        GetAsync<FundDetail?>("/api/fund/" + Uri.EscapeDataString(fundCode ?? ""), ct);
+
+    public Task<FundHoldingsResult?> GetFundHoldingsAsync(string fundCode, string? reportDate = null,
+        CancellationToken ct = default) =>
+        GetAsync<FundHoldingsResult?>("/api/fund/" + Uri.EscapeDataString(fundCode ?? "") + "/holdings"
+            + (string.IsNullOrEmpty(reportDate) ? "" : "?reportDate=" + Uri.EscapeDataString(reportDate)), ct);
+
+    public Task<List<FundNavPoint>> GetFundNavAsync(string fundCode, int limit = 120, CancellationToken ct = default) =>
+        GetAsync<List<FundNavPoint>>("/api/fund/" + Uri.EscapeDataString(fundCode ?? "")
+            + "/nav?limit=" + limit, ct);
 
     public Task<List<MigrationInfo>> GetMigrationsAsync(CancellationToken ct = default) =>
         GetAsync<List<MigrationInfo>>("/api/migrate/status", ct);

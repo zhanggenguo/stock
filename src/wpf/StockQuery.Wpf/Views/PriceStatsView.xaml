@@ -1,0 +1,93 @@
+<UserControl x:Class="StockQuery.Wpf.Views.PriceStatsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:b="clr-namespace:StockQuery.Wpf.Behaviors"
+             b:EventToCommand.LoadedCommand="{Binding LoadedCommand}">
+    <Grid Margin="6">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="38" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Orientation="Horizontal" VerticalAlignment="Center">
+            <TextBlock Text="行情日" Style="{StaticResource HintText}" Margin="0,0,4,0" />
+            <ComboBox Width="150" ItemsSource="{Binding TradeDays}" SelectedItem="{Binding SelectedDay}"
+                      DisplayMemberPath="DateText" ToolTip="已入库交易日，来自 GET /api/market/status" />
+            <Button Content="刷新" Command="{Binding RefreshCommand}" Style="{StaticResource ToolBarButton}" />
+            <TextBlock Text="统计口径：当日全市场行情明细（/api/market/daily + /api/market/stats）"
+                       Style="{StaticResource HintText}" Margin="12,0,0,0" />
+        </StackPanel>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="280" MinWidth="230" />
+                <ColumnDefinition Width="4" />
+                <ColumnDefinition Width="*" MinWidth="420" />
+            </Grid.ColumnDefinitions>
+
+            <Grid Grid.Column="0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+
+                <Border Grid.Row="0" BorderBrush="LightGray" BorderThickness="1" Padding="8,6" Margin="0,0,0,6" Background="#FFF7F9FC">
+                    <TextBlock Text="{Binding SummaryText}" FontSize="12" LineHeight="20" />
+                </Border>
+
+                <DockPanel Grid.Row="1" Margin="0,0,0,6">
+                    <TextBlock DockPanel.Dock="Top" Text="涨跌分布" Foreground="DimGray" Margin="0,0,0,3" />
+                    <DataGrid ItemsSource="{Binding ChangeBuckets}" Style="{StaticResource DataGridBase}">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="区间" Binding="{Binding Label}" Width="*" />
+                            <DataGridTextColumn Header="家数" Binding="{Binding Count}" Width="65" />
+                            <DataGridTextColumn Header="占比" Binding="{Binding PercentText}" Width="70" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+
+                <DockPanel Grid.Row="2">
+                    <TextBlock DockPanel.Dock="Top" Text="总市值区间分布" Foreground="DimGray" Margin="0,0,0,3" />
+                    <DataGrid ItemsSource="{Binding CapBuckets}" Style="{StaticResource DataGridBase}">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="区间" Binding="{Binding Label}" Width="*" />
+                            <DataGridTextColumn Header="家数" Binding="{Binding Count}" Width="65" />
+                            <DataGridTextColumn Header="占比" Binding="{Binding PercentText}" Width="70" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </DockPanel>
+            </Grid>
+
+            <GridSplitter Grid.Column="1" Width="4" HorizontalAlignment="Stretch" VerticalAlignment="Stretch"
+                          ResizeBehavior="PreviousAndNext" Background="Transparent" />
+
+            <Grid Grid.Column="2">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="32" />
+                    <RowDefinition Height="*" />
+                </Grid.RowDefinitions>
+                <DockPanel Grid.Row="0" Margin="2,0,0,4">
+                    <ComboBox DockPanel.Dock="Right" Width="110" ItemsSource="{Binding RankModes}"
+                              SelectedItem="{Binding RankMode}" />
+                    <TextBlock Text="{Binding RankHint}" Style="{StaticResource HintText}"
+                               TextTrimming="CharacterEllipsis" Margin="0,0,8,0" />
+                </DockPanel>
+                <DataGrid Grid.Row="1" ItemsSource="{Binding RankRows}" Style="{StaticResource DataGridBase}">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="代码" Binding="{Binding CompanyId}" Width="110" />
+                        <DataGridTextColumn Header="收盘价" Binding="{Binding CloseText}" SortMemberPath="Close" Width="90" />
+                        <DataGridTextColumn Header="涨跌幅" Binding="{Binding PctChangeText}" SortMemberPath="PctChange" Width="90" />
+                        <DataGridTextColumn Header="总市值(亿)" Binding="{Binding TotalMarketCapText}" SortMemberPath="TotalMarketCapYi" Width="110" />
+                        <DataGridTextColumn Header="成交额(亿)" Binding="{Binding AmountText}" SortMemberPath="AmountYi" Width="110" />
+                        <DataGridTextColumn Header="换手率" Binding="{Binding TurnoverText}" SortMemberPath="TurnoverRate" Width="90" />
+                    </DataGrid.Columns>
+                </DataGrid>
+            </Grid>
+        </Grid>
+
+        <TextBlock Grid.Row="2" Text="{Binding ErrorText}" Foreground="OrangeRed" Margin="2,4,0,0"
+                   TextWrapping="Wrap" Visibility="{Binding ErrorText, Converter={StaticResource BoolToVisibility}}" />
+    </Grid>
+</UserControl>

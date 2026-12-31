@@ -24,6 +24,9 @@ import urllib.parse
 import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "src"))
+from collection_http import RequestPacer, UpstreamLimited
+PACER = RequestPacer(0.5)
 RAW_DIR = pathlib.Path(os.environ.get("STOCK_ANALYSIS_RAW_DIR", ROOT / "data" / "raw"))
 LIST_PATH = RAW_DIR / "security_list.json"
 OUT_DIR = RAW_DIR / "market"
@@ -58,11 +61,7 @@ def get_json(url, params, retries=2):
     full = url + "?" + urllib.parse.urlencode(params)
     for attempt in range(retries + 1):
         try:
-            with _rate_lock:
-                wait = _throttle - (time.monotonic() - _last_call[0])
-                if wait > 0:
-                    time.sleep(wait)
-                _last_call[0] = time.monotonic()
+            PACER.wait()
             req = urllib.request.Request(full, headers={
                 "User-Agent": UA,
                 "Accept": "application/json, text/plain, */*",
@@ -73,7 +72,12 @@ def get_json(url, params, retries=2):
                 if raw[:2] == b"\x1f\x8b":
                     raw = gzip.decompress(raw)
             return json.loads(raw.decode("utf-8", "replace")), full
+        except UpstreamLimited:
+            raise
         except Exception as ex:
+            PACER.handle(ex)
+            print("__TRACE__ 日线请求失败，尝试 %d/%d：%s" %
+                  (attempt + 1, retries + 1, str(ex)[:150]), flush=True)
             if attempt == retries:
                 raise RuntimeError("请求失败 %s: %s" % (full[:100], ex))
             time.sleep(0.6 * (attempt + 1) + random.random() * 0.3)
@@ -83,18 +87,19 @@ def get_text(url, retries=2):
     """腾讯行情返回 GBK 文本，不能用 JSON 解析。"""
     for attempt in range(retries + 1):
         try:
-            with _rate_lock:
-                wait = _throttle - (time.monotonic() - _last_call[0])
-                if wait > 0:
-                    time.sleep(wait)
-                _last_call[0] = time.monotonic()
+            PACER.wait()
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=20) as resp:
                 raw = resp.read()
                 if raw[:2] == b"\x1f\x8b":
                     raw = gzip.decompress(raw)
             return raw.decode("gbk", "replace")
+        except UpstreamLimited:
+            raise
         except Exception as ex:
+            PACER.handle(ex)
+            print("__TRACE__ 行情快照请求失败，尝试 %d/%d：%s" %
+                  (attempt + 1, retries + 1, str(ex)[:150]), flush=True)
             if attempt == retries:
                 raise RuntimeError("请求失败 %s: %s" % (url[:100], ex))
             time.sleep(0.6 * (attempt + 1) + random.random() * 0.3)
@@ -197,6 +202,8 @@ def fetch_kline(symbol, datalen, secid_value=None, start_date=None, end_date=Non
                     (end_date is None or r["day"] <= end_date.isoformat())]
         if rows:
             return rows, data, "SINA", url
+    except UpstreamLimited:
+        raise
     except Exception as ex:
         log("新浪日线失败 %s：%s" % (symbol, ex))
     if secid_value:
@@ -253,6 +260,8 @@ def fetch_quotes(rows, batch_size):
                 if item:
                     quotes[item["f12"]] = item
                     raw_lines[item["f12"]] = raw
+        except UpstreamLimited:
+            raise
         except Exception as ex:
             log("腾讯快照批次失败 %d：%s" % (i // batch_size + 1, ex))
         log("快照批次 %d/%d，累计 %d" % (i // batch_size + 1, total, len(quotes)))
@@ -271,6 +280,8 @@ def fetch_quotes(rows, batch_size):
                 for item in ((data.get("data") or {}).get("diff")) or []:
                     quotes[item.get("f12")] = item
                     raw_lines[item.get("f12")] = json.dumps(item, ensure_ascii=False)
+            except UpstreamLimited:
+                raise
             except Exception as ex:
                 log("东财补齐批次失败：%s" % ex)
     return quotes, raw_lines
@@ -356,6 +367,10 @@ def main():
     parser.add_argument("--limit", type=int, default=0, help="只处理前 N 家，0=全部")
     parser.add_argument("--skip-existing", action="store_true")
     args = parser.parse_args()
+    if args.throttle < 0:
+        parser.error("请求间隔不能小于 0")
+    PACER.configure(args.throttle)
+    print("__TRACE__ 全局请求最小间隔 %.2f 秒" % PACER.interval, flush=True)
 
     if not LIST_PATH.exists():
         print("缺少证券清单：%s" % LIST_PATH, file=sys.stderr)
@@ -394,7 +409,7 @@ def main():
     failures = []
     kline_sources = {}
 
-    def work(row):
+    def _work_item(row):
         nonlocal ok, fail, skipped
         path = OUT_DIR / (row["company_id"] + ".json")
         if args.skip_existing and path.exists():
@@ -431,10 +446,29 @@ def main():
             fail += 1
             failures.append({"company_id": row["company_id"], "reason": str(ex)})
 
+    progress = {"done": 0}
+    progress_lock = threading.Lock()
+
+    def work(row):
+        try:
+            _work_item(row)
+        finally:
+            with progress_lock:
+                progress["done"] += 1
+                done = progress["done"]
+                if done % 100 == 0 or done == len(rows):
+                    print("__PROGRESS__ %d/%d 成功 %d 失败 %d 跳过 %d"
+                          % (done, len(rows), ok, fail, skipped), flush=True)
+
     started = time.monotonic()
+    if rows:
+        print("__PROGRESS__ 0/%d 成功 0 失败 0 跳过 0" % len(rows), flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
         list(pool.map(work, rows))
     log("逐股完成 %d，失败 %d，跳过 %d" % (ok, fail, skipped))
+    if rows:
+        print("__PROGRESS__ %d/%d 成功 %d 失败 %d 跳过 %d"
+              % (len(rows), len(rows), ok, fail, skipped), flush=True)
 
     manifest = {
         "task": "market_cap_daily",
@@ -449,7 +483,8 @@ def main():
         json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
     (OUT_DIR / "fetch_log.json").write_text(
         json.dumps({"fetched_at": manifest["fetched_at"], "total": len(rows),
-                    "ok": ok, "fail": fail, "failures": failures[:100]},
+                    "ok": ok, "fail": fail, "failures": failures[:100],
+                    "aborted": bool(PACER.blocked), "abort_reason": PACER.blocked},
                    ensure_ascii=False, indent=2), encoding="utf-8")
     log("完成：%s" % json.dumps(manifest, ensure_ascii=False))
     return 0 if fail == 0 else 2

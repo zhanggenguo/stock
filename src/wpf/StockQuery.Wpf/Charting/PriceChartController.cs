@@ -12,6 +12,7 @@ namespace StockQuery.Wpf.Charting;
 public sealed class PriceChartController
 {
     private readonly IChartHost _host;
+    private readonly HorizontalDataBoundary _boundary = new();
     private List<MarketHistory> _rows = new();
     private Scatter? _pricePlot;
     private BarPlot? _volumePlot;
@@ -21,6 +22,7 @@ public sealed class PriceChartController
     public PriceChartController(IChartHost host)
     {
         _host = host;
+        _host.Plot.Axes.Rules.Add(_boundary);
         SetupPlot();
     }
 
@@ -40,6 +42,7 @@ public sealed class PriceChartController
             .Reverse()
             .ToList();
         _lastTickLeft = _lastTickRight = double.NaN;
+        _boundary.SetCount(_rows.Count);
         Draw();
     }
 
@@ -78,6 +81,7 @@ public sealed class PriceChartController
         _pricePlot.MarkerSize = 4;
 
         _host.Plot.Axes.AutoScale();
+        _host.Plot.Axes.SetLimitsX(-0.5, _rows.Count - 0.5);
         SetVolumeAxisRange();
         UpdateDateTicks(force: true);
         _host.RefreshChart();

@@ -23,14 +23,20 @@ public sealed class DetailViewModel : ViewModelBase
     private double _priceInterval = 1;
     private string _hoverText = PriceChartController.DefaultHoverText;
     private string _priceTabHeader = "历史股价";
+    private string _holderTabHeader = "股东信息";
+    private string _holderHint = "股东信息加载中…";
     private Company? _company;
     private IChartHost? _host;
+    private string _selectedReportDate = "最新期";
+    private bool _reportDatesReady;
+    // 快速连切报告期时只接受最后一次请求结果，避免旧请求后返回覆盖新期数据。
+    private int _shareholderLoadVersion;
 
     public DetailViewModel(IApiClient api)
     {
         _api = api;
 
-        LoadedCommand = new AsyncRelayCommand(_ => LoadMarketAsync(), ex => ReportError(ex.Message));
+        LoadedCommand = new AsyncRelayCommand(_ => LoadAllAsync(), ex => ReportError(ex.Message));
         ApplyAxisCommand = new RelayCommand(_ =>
         {
             if (!ManualPriceAxis || _chart == null) return;
@@ -74,10 +80,34 @@ public sealed class DetailViewModel : ViewModelBase
     public string Title { get => _title; set => SetField(ref _title, value); }
     public string PriceTabHeader { get => _priceTabHeader; set => SetField(ref _priceTabHeader, value); }
     public string PriceHint { get => _priceHint; set => SetField(ref _priceHint, value); }
+    public string HolderTabHeader { get => _holderTabHeader; set => SetField(ref _holderTabHeader, value); }
+    public string HolderHint { get => _holderHint; set => SetField(ref _holderHint, value); }
     public bool HasNoMarketRows => MarketRows.Count == 0;
+    public bool HasNoShareholders => TopHolders.Count == 0 && TopFloatHolders.Count == 0 &&
+                                     HolderCounts.Count == 0 && Institutions.Count == 0 &&
+                                     Funds.Count == 0 && Controller.Count == 0;
 
     public ObservableCollection<CompanyFieldViewModel> CompanyFields { get; } = new();
     public ObservableCollection<MarketHistory> MarketRows { get; } = new();
+    public ObservableCollection<Shareholder> Controller { get; } = new();
+    public ObservableCollection<Shareholder> TopHolders { get; } = new();
+    public ObservableCollection<Shareholder> TopFloatHolders { get; } = new();
+    public ObservableCollection<Shareholder> HolderCounts { get; } = new();
+    public ObservableCollection<Shareholder> Institutions { get; } = new();
+    public ObservableCollection<Shareholder> Funds { get; } = new();
+    /// <summary>股东数据可用报告期；首项「最新期」为各表各自最新一期的默认口径。</summary>
+    public ObservableCollection<string> ReportDates { get; } = new() { "最新期" };
+
+    public string SelectedReportDate
+    {
+        get => _selectedReportDate;
+        set
+        {
+            if (!SetField(ref _selectedReportDate, value)) return;
+            // 填充下拉时也会改选中项，_reportDatesReady 守卫避免重复请求
+            if (_reportDatesReady) _ = LoadShareholdersAsync();
+        }
+    }
 
     public bool ShowVolume
     {
@@ -167,6 +197,56 @@ public sealed class DetailViewModel : ViewModelBase
         Add("来源链接", c.SourceUrl, true);
         Add("简介", c.Profile, true);
         Add("经营范围", c.BusinessScope, true);
+    }
+
+    private async Task LoadAllAsync()
+    {
+        await LoadMarketAsync();
+        await LoadShareholdersAsync();
+    }
+
+    private async Task LoadShareholdersAsync()
+    {
+        if (_company == null || string.IsNullOrEmpty(_company.CompanyId)) return;
+        var version = ++_shareholderLoadVersion;
+        try
+        {
+            _reportDatesReady = false;
+            var requested = SelectedReportDate == "最新期" ? null : SelectedReportDate;
+            var bundle = await _api.GetShareholdersAsync(_company.CompanyId, requested);
+            if (version != _shareholderLoadVersion) return;
+            Controller.Clear(); TopHolders.Clear(); TopFloatHolders.Clear();
+            HolderCounts.Clear(); Institutions.Clear(); Funds.Clear();
+            if (bundle != null)
+            {
+                ReportDates.Clear();
+                ReportDates.Add("最新期");
+                foreach (var d in bundle.ReportDates) ReportDates.Add(d);
+                foreach (var s in bundle.Controller) Controller.Add(s);
+                foreach (var s in bundle.TopHolders) TopHolders.Add(s);
+                foreach (var s in bundle.TopFloatHolders) TopFloatHolders.Add(s);
+                foreach (var s in bundle.HolderCounts) HolderCounts.Add(s);
+                foreach (var s in bundle.Institutions) Institutions.Add(s);
+                foreach (var s in bundle.Funds) Funds.Add(s);
+            }
+            var total = TopHolders.Count + TopFloatHolders.Count + HolderCounts.Count +
+                        Institutions.Count + Funds.Count + Controller.Count;
+            HolderTabHeader = total > 0 ? "股东信息 (" + total + ")" : "股东信息";
+            var scope = requested is null ? "各表按最新报告期" : "报告期 " + requested;
+            HolderHint = total > 0
+                ? scope + " · 采集时间：" + (bundle?.FetchedAt ?? "") + " · 可切换报告期查看历史数据"
+                : "该报告期暂无股东数据，可切换「最新期」或其他报告期。";
+            OnPropertyChanged(nameof(HasNoShareholders));
+        }
+        catch (Exception ex)
+        {
+            HolderHint = "股东信息加载失败：" + ex.Message;
+            OnPropertyChanged(nameof(HasNoShareholders));
+        }
+        finally
+        {
+            if (version == _shareholderLoadVersion) _reportDatesReady = true;
+        }
     }
 
     private async Task LoadMarketAsync()

@@ -1,4 +1,5 @@
 using System.Windows;
+using System.Windows.Controls;
 
 namespace StockQuery.Wpf.Views;
 
@@ -8,5 +9,10 @@ public partial class CollectionWindow : Window
     public CollectionWindow()
     {
         InitializeComponent();
+    }
+
+    private void DebugLog_TextChanged(object sender, TextChangedEventArgs e)
+    {
+        if (sender is TextBox box) box.ScrollToEnd();
     }
 }

@@ -5,7 +5,7 @@ using StockAnalysis.Api.Models;
 
 namespace StockAnalysis.Api.Services;
 
-public sealed class CompanyImporter(Db db, ILogger<CompanyImporter> logger)
+public sealed class CompanyImporter(Db db, ILogger<CompanyImporter> logger, ShareholderImporter shareholders)
 {
     private static readonly JsonSerializerOptions JsonOptions = new()
     {
@@ -19,6 +19,8 @@ public sealed class CompanyImporter(Db db, ILogger<CompanyImporter> logger)
         if (!Directory.Exists(rawDirectory))
             throw new DirectoryNotFoundException($"原始目录不存在：{rawDirectory}");
 
+        // 整个批次复用一个连接：逐家开关连接在 5000+ 家时开销极大。
+        await using var conn = dryRun ? null : db.Open();
         foreach (var file in Directory.EnumerateFiles(rawDirectory, "*.json").OrderBy(x => x))
         {
             ct.ThrowIfCancellationRequested();
@@ -28,7 +30,11 @@ public sealed class CompanyImporter(Db db, ILogger<CompanyImporter> logger)
                 var json = await File.ReadAllTextAsync(file, ct);
                 using var doc = JsonDocument.Parse(json);
                 var company = Map(doc.RootElement);
-                if (!dryRun) await UpsertAsync(company);
+                if (conn is not null)
+                {
+                    await UpsertAsync(conn, company, ct);
+                    await shareholders.ImportOneAsync(conn, doc.RootElement, company.FetchedAt, ct);
+                }
                 result.Imported++;
             }
             catch (Exception ex)
@@ -125,7 +131,7 @@ public sealed class CompanyImporter(Db db, ILogger<CompanyImporter> logger)
     private static string? DatePart(string? value) =>
         value is { Length: >= 10 } ? value[..10] : value;
 
-    private async Task UpsertAsync(Company c)
+    private static async Task UpsertAsync(MySqlConnector.MySqlConnection conn, Company c, CancellationToken ct)
     {
         const string sql = """
             INSERT INTO company (
@@ -155,8 +161,7 @@ public sealed class CompanyImporter(Db db, ILogger<CompanyImporter> logger)
               business_scope=VALUES(business_scope), source_url=VALUES(source_url),
               fetched_at=VALUES(fetched_at), raw_hash=VALUES(raw_hash)
             """;
-        await using var conn = db.Open();
-        await conn.ExecuteAsync(sql, c);
+        await conn.ExecuteAsync(new Dapper.CommandDefinition(sql, c, cancellationToken: ct));
     }
 
     private async Task ImportFetchLogAsync(string rawDirectory, CancellationToken ct)

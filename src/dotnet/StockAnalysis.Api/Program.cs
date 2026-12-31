@@ -2,24 +2,76 @@ using Dapper;
 using StockAnalysis.Api.Data;
 using StockAnalysis.Api.Models;
 using StockAnalysis.Api.Services;
+using StockAnalysis.Collection;
 
 var builder = WebApplication.CreateBuilder(args);
+var statisticsOnly = builder.Configuration.GetValue<bool>("Web:StatisticsOnly");
 
 builder.Services.AddOpenApi();
 builder.Services.AddSingleton<Db>();
 builder.Services.AddSingleton<MigrationRunner>();
 builder.Services.AddSingleton<CompanyImporter>();
+builder.Services.AddSingleton<ShareholderImporter>();
+builder.Services.AddSingleton<ShareholderQuery>();
+builder.Services.AddSingleton<ShareholderHistoryImport>();
+builder.Services.AddSingleton<HolderPerspectiveQuery>();
 builder.Services.AddSingleton<CompanyQuery>();
 builder.Services.AddSingleton<IndustryQuery>();
 builder.Services.AddSingleton<MarketImport>();
 builder.Services.AddSingleton<MarketQuery>();
 builder.Services.AddSingleton<InfoSourceService>();
+builder.Services.AddSingleton<FundImport>();
+builder.Services.AddSingleton<FundHoldingImport>();
+builder.Services.AddSingleton<FundQuery>();
+builder.Services.AddSingleton<TurnoverImport>();
+builder.Services.AddSingleton<MarketCapImport>();
+// 采集器自行重试并报告最终错误，避免每次可恢复的断线都由 HttpClient 输出完整异常堆栈。
+builder.Services.AddHttpClient<MarketTotalsCollector>().RemoveAllLoggers();
+builder.Services.AddSingleton<MarketTurnoverQuery>();
+builder.Services.AddSingleton<MarketCapTrendQuery>();
+builder.Services.AddSingleton<MarketStatisticsQuery>();
 builder.Services.AddSingleton<CollectionJobs>();
-builder.Services.AddHostedService(sp => sp.GetRequiredService<CollectionJobs>());
+if (!statisticsOnly)
+    builder.Services.AddHostedService(sp => sp.GetRequiredService<CollectionJobs>());
 
 var app = builder.Build();
 
-if (builder.Configuration.GetValue<bool>("Database:AutoMigrate"))
+// 网页独立运行时不启动采集任务，也不开放可能写入数据的其他 API。
+if (statisticsOnly)
+{
+    app.Use(async (context, next) =>
+    {
+        var path = context.Request.Path;
+        if ((path.StartsWithSegments("/api") &&
+             !(path.Equals("/api/market/statistics") && HttpMethods.IsGet(context.Request.Method))) ||
+            path.StartsWithSegments("/health") || path.StartsWithSegments("/openapi"))
+        {
+            context.Response.StatusCode = StatusCodes.Status404NotFound;
+            return;
+        }
+        await next(context);
+    });
+}
+
+// 可选的本机网页托管目录。未配置时保持现有 API 行为。
+var webRoot = builder.Configuration["Web:Root"];
+if (!string.IsNullOrWhiteSpace(webRoot))
+{
+    var directory = Path.GetFullPath(webRoot, app.Environment.ContentRootPath);
+    if (!File.Exists(Path.Combine(directory, "index.html")))
+        throw new DirectoryNotFoundException("网页目录缺少 index.html，请先构建网页。");
+    var files = new Microsoft.Extensions.FileProviders.PhysicalFileProvider(directory);
+    app.Lifetime.ApplicationStopped.Register(files.Dispose);
+    app.UseStaticFiles(new StaticFileOptions { FileProvider = files });
+    app.MapFallback("{*path:nonfile}", (HttpContext context) =>
+    {
+        if (context.Request.Path.StartsWithSegments("/api") || context.Request.Path.StartsWithSegments("/health"))
+            return Results.NotFound();
+        return Results.File(Path.Combine(directory, "index.html"), "text/html; charset=utf-8");
+    });
+}
+
+if (!statisticsOnly && builder.Configuration.GetValue<bool>("Database:AutoMigrate"))
 {
     using var scope = app.Services.CreateScope();
     var report = await scope.ServiceProvider.GetRequiredService<MigrationRunner>().MigrateAsync();
@@ -28,7 +80,7 @@ if (builder.Configuration.GetValue<bool>("Database:AutoMigrate"))
             string.Join("; ", report.Results.Where(x => x.Error is not null).Select(x => x.Error)));
 }
 
-if (app.Environment.IsDevelopment())
+if (!statisticsOnly && app.Environment.IsDevelopment())
     app.MapOpenApi();
 
 app.MapGet("/health", async (Db db) =>
@@ -85,11 +137,35 @@ app.MapPost("/api/company/import", async (CompanyImporter importer, MigrationRun
     });
 });
 
+// 历史报告期补导：扫描各采集批次的公司原始 JSON，只写股东表，不动 company 基本信息。
+// POST 只负责启动后台任务，进度用 GET /status 查询，避免长请求被客户端断开掐断。
+app.MapPost("/api/company/import-shareholder-history", async (
+    ShareholderHistoryImport importer, MigrationRunner runner, string? companyIds = null) =>
+{
+    var migration = await runner.MigrateAsync();
+    if (migration.HasError)
+        return Results.Json(new { message = "数据库迁移失败", migration }, statusCode: 500);
+    // companyIds 为逗号分隔的公司 ID，用于定向补导个别失败文件；留空表示全量。
+    IReadOnlySet<string>? only = string.IsNullOrWhiteSpace(companyIds)
+        ? null
+        : companyIds.Split([',', ';', ' '], StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+    var started = importer.Start(only);
+    return Results.Ok(new { started, alreadyRunning = !started, companyCount = only?.Count });
+});
+
+app.MapGet("/api/company/import-shareholder-history/status", (ShareholderHistoryImport importer) =>
+    Results.Ok(importer.Status()));
+
 app.MapGet("/api/company/preview", async (CompanyImporter importer, IConfiguration config, int take = 3) =>
     Results.Ok(await importer.PreviewAsync(RawPath(config), Math.Clamp(take, 1, 50))));
 
 app.MapGet("/api/company", async (CompanyQuery query, string? keyword, string? exchange, int limit = 50, string? industryId = null, int? level = null) =>
     Results.Ok(await query.SearchAsync(keyword, exchange, limit, industryId, level)));
+
+app.MapGet("/api/company/paged", async (CompanyQuery query, string? keyword, string? exchange,
+    string? industryId, int page = 1, int pageSize = 100) =>
+    Results.Ok(await query.SearchPageAsync(keyword, exchange, industryId, page, pageSize)));
 
 app.MapGet("/api/company/{companyId}", async (CompanyQuery query, string companyId) =>
 {
@@ -98,6 +174,70 @@ app.MapGet("/api/company/{companyId}", async (CompanyQuery query, string company
 });
 
 app.MapGet("/api/company/stats", async (CompanyQuery query) => Results.Ok(await query.StatsAsync()));
+
+// 股东信息：十大股东/流通股东/股东户数/机构持股/基金持股/实控人
+// 无数据时返回空聚合（HTTP 200），便于客户端统一处理。
+app.MapGet("/api/company/{companyId}/shareholders", async (ShareholderQuery query, string companyId, string? reportDate = null) =>
+    Results.Ok(await query.GetAsync(companyId, reportDate) ?? new StockAnalysis.Api.Models.ShareholderBundle { CompanyId = companyId }));
+
+// 股东透视：以股东为主体反查投资的企业、比例与估算市值（时点错配估算值）
+app.MapGet("/api/holder-perspective", async (HolderPerspectiveQuery query,
+    string? keyword, string? holderType, string? reportDate, int page = 1, int pageSize = 50) =>
+    Results.Ok(await query.ListAsync(keyword, holderType, reportDate, page, pageSize)));
+
+app.MapGet("/api/holder-perspective/holdings", async (HolderPerspectiveQuery query,
+    string holderKey, string? reportDate = null) =>
+{
+    var result = await query.GetHoldingsAsync(holderKey, reportDate);
+    return result is null ? Results.NotFound() : Results.Ok(result);
+});
+
+// 基金维度：主档、档案、净值序列、持股明细（源自东财基金接口 + jjcg 规范化）
+static string FundRawPath(IConfiguration config)
+{
+    var configured = config["FundData:Directory"];
+    if (!string.IsNullOrWhiteSpace(configured))
+        return Path.IsPathRooted(configured) ? configured : Path.Combine(Directory.GetCurrentDirectory(), configured);
+    var raw = config["RawData:Directory"] ?? "data/raw/companies";
+    var rawFull = Path.IsPathRooted(raw) ? raw : Path.Combine(Directory.GetCurrentDirectory(), raw);
+    return Path.Combine(Directory.GetParent(rawFull)!.FullName, "funds");
+}
+
+app.MapGet("/api/fund/stats", async (FundQuery query) => Results.Ok(await query.StatsAsync()));
+
+app.MapGet("/api/fund", async (FundQuery query, string? keyword, string? fundType, string? reportDate,
+    int page = 1, int pageSize = 50) =>
+    Results.Ok(await query.ListAsync(keyword, fundType, reportDate, page, pageSize)));
+
+app.MapGet("/api/fund/{code}", async (FundQuery query, string code) =>
+{
+    var fund = await query.DetailAsync(code);
+    return fund is null ? Results.NotFound() : Results.Ok(fund);
+});
+
+app.MapGet("/api/fund/{code}/holdings", async (FundQuery query, string code, string? reportDate = null) =>
+{
+    var result = await query.HoldingsAsync(code, reportDate);
+    return result is null ? Results.NotFound() : Results.Ok(result);
+});
+
+app.MapGet("/api/fund/{code}/nav", async (FundQuery query, string code, int limit = 120) =>
+    Results.Ok(await query.NavAsync(code, limit)));
+
+app.MapGet("/api/company/{companyId}/fund-holders", async (FundQuery query, string companyId, string? reportDate = null) =>
+    Results.Ok(await query.CompanyFundHoldersAsync(companyId, reportDate)));
+
+// 采集脚本只写 data/raw/funds/*.json，这里负责解析入库；directory 可指定某个采集批次。
+app.MapPost("/api/fund/import", async (FundImport importer, IConfiguration config, string? directory = null) =>
+{
+    var result = await importer.ImportAsync(
+        string.IsNullOrWhiteSpace(directory) ? FundRawPath(config) : directory);
+    return result.Failed > 0 ? Results.Json(result, statusCode: 500) : Results.Ok(result);
+});
+
+// 从 company_shareholder 的 jjcg payload 规范化基金持股，幂等可重复执行。
+app.MapPost("/api/fund/rebuild-holdings", async (FundHoldingImport importer) =>
+    Results.Ok(await importer.ImportAsync()));
 
 // 行业树：节点带直属数与含后代总数
 app.MapGet("/api/industry/tree", async (IndustryQuery query, string scheme = "EM") =>
@@ -119,6 +259,12 @@ app.MapPost("/api/industry/rebuild", async (IndustryQuery query, string scheme =
 static string MarketRawPath(IConfiguration config)
 {
     var rawDir = config["MarketData:Directory"] ?? "data/raw/market";
+    return Path.IsPathRooted(rawDir) ? rawDir : Path.Combine(Directory.GetCurrentDirectory(), rawDir);
+}
+
+static string TurnoverRawPath(IConfiguration config)
+{
+    var rawDir = config["TurnoverData:Directory"] ?? "data/raw/turnover";
     return Path.IsPathRooted(rawDir) ? rawDir : Path.Combine(Directory.GetCurrentDirectory(), rawDir);
 }
 
@@ -162,21 +308,66 @@ app.MapGet("/api/market/stats", async (MarketQuery query, string? tradeDate) =>
 
 app.MapGet("/api/market/status", async (MarketQuery query) => Results.Ok(await query.StatusAsync()));
 
+// 全市场逐日成交额/成交量趋势：服务端按 trade_date 聚合 V012 表，支持日期区间与交易所筛选。
+app.MapGet("/api/market/turnover", async (MarketTurnoverQuery query, MigrationRunner runner, string? from, string? to, string? exchange) =>
+{
+    var migration = await runner.MigrateAsync();
+    if (migration.HasError)
+        return Results.Json(new { message = "数据库迁移失败", migration }, statusCode: 500);
+    return Results.Ok(await query.TrendAsync(ParseDate(from), ParseDate(to), exchange));
+});
+
+// 运维补导：把某个采集批次目录（默认 data/raw/turnover）的原始 JSON 幂等入库。
+app.MapPost("/api/market/turnover/import", async (TurnoverImport importer, MigrationRunner runner,
+    IConfiguration config, string? directory = null) =>
+{
+    var migration = await runner.MigrateAsync();
+    if (migration.HasError)
+        return Results.Json(new { message = "数据库迁移失败", migration }, statusCode: 500);
+    var result = await importer.ImportAsync(
+        string.IsNullOrWhiteSpace(directory) ? TurnoverRawPath(config) : directory);
+    return result.WriteFailed ? Results.Json(result, statusCode: 500) : Results.Ok(result);
+});
+
+// 官方总市值趋势：直接读取沪深交易所每日汇总，不按个股回算。
+app.MapGet("/api/market/cap-trend", async (MarketCapTrendQuery query, MigrationRunner runner,
+    string? from, string? to, string? exchange) =>
+{
+    var migration = await runner.MigrateAsync();
+    if (migration.HasError)
+        return Results.Json(new { message = "数据库迁移失败", migration }, statusCode: 500);
+    return Results.Ok(await query.TrendAsync(ParseDate(from), ParseDate(to), exchange));
+});
+
 app.MapGet("/api/collection/company-runs", async (CollectionJobs jobs) =>
     Results.Ok(await jobs.CompanyRunsAsync()));
 
+app.MapGet("/api/collection/debug-log", (CollectionJobs jobs) => Results.Ok(jobs.GetDebugLog()));
+app.MapPut("/api/collection/debug-log", (CollectionJobs jobs, CollectionDebugRequest request) =>
+{
+    jobs.SetDebugEnabled(request.Enabled);
+    return Results.Ok(jobs.GetDebugLog());
+});
+
 app.MapGet("/api/collection/jobs", async (CollectionJobs jobs, string type) =>
-    type is "company" or "market"
+    type is "company" or "market" or "fund" or "turnover" or "marketcap"
         ? Results.Ok(await jobs.ListAsync(type))
-        : Results.BadRequest(new { message = "任务类型须为 company 或 market。" }));
+        : Results.BadRequest(new { message = "任务类型须为 company、market、fund、turnover 或 marketcap。" }));
 
 app.MapPost("/api/collection/jobs", async (CollectionJobs jobs, CollectionRequest request) =>
 {
-    if (request.Type is not ("company" or "market") ||
+    if (request.Source is not null && (request.Type != "turnover" || request.Source is not ("official" or "tdx")))
+        return Results.BadRequest(new { message = "不支持的数据源。" });
+    if (request.Type is not ("company" or "market" or "fund" or "turnover" or "marketcap") ||
         (request.Type == "market" && (request.StartDate is null || request.EndDate is null ||
             request.StartDate > request.EndDate || request.EndDate > DateOnly.FromDateTime(DateTime.Today))) ||
-        (request.Type == "company" && (request.StartDate is not null || request.EndDate is not null)))
-        return Results.BadRequest(new { message = "股价采集须提供有效的起止日期，且结束日期不能晚于今天。" });
+        (request.Type is "turnover" or "marketcap" && ((request.StartDate is null) != (request.EndDate is null) ||
+            request.StartDate > request.EndDate || request.EndDate > DateOnly.FromDateTime(DateTime.Today))) ||
+        (request.Type is "company" or "fund" && (request.StartDate is not null || request.EndDate is not null)))
+        return Results.BadRequest(new { message = "股价与成交额、总市值采集日期需成对提供，开始日期不能晚于结束日期，结束日期不能晚于今天。" });
+    if (request.IntervalSeconds.HasValue &&
+        (!double.IsFinite(request.IntervalSeconds.Value) || request.IntervalSeconds.Value < 0 || request.IntervalSeconds.Value > 10))
+        return Results.BadRequest(new { message = "请求间隔须在 0 到 10 秒之间。" });
 
     var job = await jobs.QueueAsync(request);
     return job is null
@@ -234,5 +425,28 @@ app.MapPut("/api/info-source/{id:long}", async (InfoSourceService service, long 
 
 app.MapDelete("/api/info-source/{id:long}", async (InfoSourceService service, long id) =>
     await service.DeleteAsync(id) ? Results.NoContent() : Results.NotFound());
+
+// 统计页面只读查询，不触发迁移或采集。
+app.MapGet("/api/market/statistics", async (IServiceProvider services, string? from, string? to,
+    CancellationToken ct, ILogger<MarketStatisticsQuery> logger) =>
+{
+    const string format = "yyyy-MM-dd";
+    var culture = System.Globalization.CultureInfo.InvariantCulture;
+    if (!DateOnly.TryParseExact(from, format, culture, System.Globalization.DateTimeStyles.None, out var start)
+        || !DateOnly.TryParseExact(to, format, culture, System.Globalization.DateTimeStyles.None, out var end)
+        || start > end)
+        return Results.BadRequest(new { message = "请提供有效的起止日期，格式为 yyyy-MM-dd，且开始日期不能晚于结束日期。" });
+    try
+    {
+        var query = services.GetRequiredService<MarketStatisticsQuery>();
+        return Results.Ok(await query.QueryAsync(start, end, ct));
+    }
+    catch (OperationCanceledException) when (ct.IsCancellationRequested) { throw; }
+    catch (Exception ex)
+    {
+        logger.LogError("统计数据查询失败，异常类型 {ErrorType}", ex.GetType().Name);
+        return Results.Problem("统计数据暂不可用，请检查数据库连接和表结构。", statusCode: 503);
+    }
+});
 
 app.Run();

@@ -5,9 +5,13 @@
         Title="采集管理" Width="1060" Height="610" MinWidth="790" MinHeight="480"
         WindowStartupLocation="CenterOwner"
         b:EventToCommand.LoadedCommand="{Binding LoadedCommand}">
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BooleanToVisibility" />
+    </Window.Resources>
     <Grid Margin="8">
         <Grid.RowDefinitions>
             <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
             <RowDefinition Height="Auto" />
         </Grid.RowDefinitions>
 
@@ -27,6 +31,9 @@
                         <Button Content="更新基础信息" Command="{Binding StartCompanyCommand}"
                                 IsEnabled="{Binding CanStart}" Style="{StaticResource ToolBarButton}" />
                         <Button Content="刷新" Command="{Binding RefreshCommand}" Style="{StaticResource ToolBarButton}" />
+                        <TextBlock Text="请求间隔(秒)" Style="{StaticResource HintText}" Margin="16,0,4,0" />
+                        <TextBox Width="60" Text="{Binding CompanyInterval, UpdateSourceTrigger=PropertyChanged}"
+                                 ToolTip="所有线程共用请求最小间隔，至少 0.5 秒；设置会保存到本机。" />
                     </StackPanel>
 
                     <TextBlock Grid.Row="1" Text="{Binding CompanySummary}" Style="{StaticResource HintText}" />
@@ -50,6 +57,7 @@
                             <DataGridTextColumn Header="结束时间" Binding="{Binding EndedAt, StringFormat=yyyy-MM-dd HH:mm:ss}" Width="150" />
                             <DataGridTextColumn Header="状态" Binding="{Binding StatusText}" Width="80" />
                             <DataGridTextColumn Header="阶段" Binding="{Binding StageText}" Width="110" />
+                            <DataGridTextColumn Header="进度" Binding="{Binding ProgressText}" Width="125" />
                             <DataGridTextColumn Header="采集成功" Binding="{Binding Collected}" Width="90" />
                             <DataGridTextColumn Header="采集失败" Binding="{Binding CollectionFailed}" Width="90" />
                             <DataGridTextColumn Header="入库公司" Binding="{Binding Written}" Width="90" />
@@ -79,6 +87,9 @@
                         <Button Content="采集股价" Command="{Binding StartMarketCommand}"
                                 IsEnabled="{Binding CanStart}" Style="{StaticResource ToolBarButton}" />
                         <Button Content="刷新" Command="{Binding RefreshCommand}" Style="{StaticResource ToolBarButton}" />
+                        <TextBlock Text="请求间隔(秒)" Style="{StaticResource HintText}" Margin="12,0,4,0" />
+                        <TextBox Width="55" Text="{Binding MarketInterval, UpdateSourceTrigger=PropertyChanged}"
+                                 ToolTip="所有线程共用请求最小间隔，至少 0.5 秒；设置会保存到本机。" />
                     </StackPanel>
 
                     <TextBlock Grid.Row="1" Text="{Binding MarketSummary}" Style="{StaticResource HintText}" />
@@ -98,6 +109,7 @@
                             <DataGridTextColumn Header="结束时间" Binding="{Binding EndedAt, StringFormat=yyyy-MM-dd HH:mm:ss}" Width="150" />
                             <DataGridTextColumn Header="状态" Binding="{Binding StatusText}" Width="80" />
                             <DataGridTextColumn Header="阶段" Binding="{Binding StageText}" Width="110" />
+                            <DataGridTextColumn Header="进度" Binding="{Binding ProgressText}" Width="125" />
                             <DataGridTextColumn Header="采集日期范围" Binding="{Binding DateRange}" Width="180" />
                             <DataGridTextColumn Header="采集成功" Binding="{Binding Collected}" Width="90" />
                             <DataGridTextColumn Header="采集失败" Binding="{Binding CollectionFailed}" Width="90" />
@@ -108,8 +120,103 @@
                     </DataGrid>
                 </Grid>
             </TabItem>
+            <!-- 通用采集 -->
+            <TabItem Header="通用采集">
+                <Grid Margin="6">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="28" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+                    <WrapPanel Grid.Row="0" VerticalAlignment="Center">
+                        <TextBlock Text="成交额补采" FontWeight="SemiBold" Style="{StaticResource HintText}" Margin="0,0,12,0" />
+                        <TextBlock Text="开始日期" Style="{StaticResource HintText}" Margin="0,0,5,0" />
+                        <DatePicker Width="115" SelectedDate="{Binding TurnoverStartDate}" DisplayDateEnd="{Binding Today, Mode=OneWay}" IsEnabled="{Binding CanStart}" />
+                        <TextBlock Text="时间长度" Style="{StaticResource HintText}" Margin="12,0,5,0" />
+                        <ComboBox Width="105" ItemsSource="{Binding TurnoverPeriods}" DisplayMemberPath="Label"
+                                  SelectedItem="{Binding TurnoverPeriod}" IsEnabled="{Binding CanStart}" />
+                        <StackPanel Orientation="Horizontal" Visibility="{Binding IsCustomTurnoverPeriod, Converter={StaticResource BooleanToVisibility}}">
+                            <TextBox Width="52" Margin="5,0,3,0" VerticalContentAlignment="Center" IsEnabled="{Binding CanStart}"
+                                     Text="{Binding TurnoverCustomDays, UpdateSourceTrigger=PropertyChanged}" />
+                            <TextBlock Text="天" Style="{StaticResource HintText}" />
+                        </StackPanel>
+                        <TextBlock Text="{Binding TurnoverEndText}" Style="{StaticResource HintText}" Margin="8,0,0,0" />
+                        <TextBlock Text="数据源" Style="{StaticResource HintText}" Margin="12,0,5,0" />
+                        <ComboBox Width="125" ItemsSource="{Binding TurnoverSources}" SelectedItem="{Binding TurnoverSource}"
+                                  IsEnabled="{Binding CanStart}" ToolTip="不同来源的统计口径可能不同，重采会更新已有日期。" />
+                        <Button Content="补采成交额" Command="{Binding StartTurnoverCommand}" IsEnabled="{Binding CanStart}"
+                                Style="{StaticResource ToolBarButton}" Margin="8,0,0,0" />
+                    </WrapPanel>
+                    <TextBlock Grid.Row="1" Text="成交额采集任务（最新 100 条）" Style="{StaticResource HintText}" VerticalAlignment="Center" />
+                    <DataGrid Grid.Row="2" ItemsSource="{Binding TurnoverJobs}" Style="{StaticResource DataGridBase}">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="开始时间" Binding="{Binding StartedAt, StringFormat=yyyy-MM-dd HH:mm:ss}" Width="150" />
+                            <DataGridTextColumn Header="采集日期范围" Binding="{Binding DateRange}" Width="180" />
+                            <DataGridTextColumn Header="状态" Binding="{Binding StatusText}" Width="80" />
+                            <DataGridTextColumn Header="阶段" Binding="{Binding StageText}" Width="110" />
+                            <DataGridTextColumn Header="进度" Binding="{Binding ProgressText}" Width="125" />
+                            <DataGridTextColumn Header="入库行数" Binding="{Binding Written}" Width="90" />
+                            <DataGridTextColumn Header="说明" Binding="{Binding Message}" Width="*" MinWidth="140" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+                </Grid>
+            </TabItem>
+            <!-- 基金 -->
+            <TabItem Header="基金">
+                <Grid Margin="6">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="38" />
+                        <RowDefinition Height="28" />
+                        <RowDefinition Height="30*" />
+                        <RowDefinition Height="28" />
+                        <RowDefinition Height="70*" />
+                    </Grid.RowDefinitions>
+
+                    <StackPanel Grid.Row="0" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button Content="采集基金" Command="{Binding StartFundCommand}"
+                                IsEnabled="{Binding CanStart}" Style="{StaticResource ToolBarButton}" />
+                        <Button Content="刷新" Command="{Binding RefreshCommand}" Style="{StaticResource ToolBarButton}" />
+                        <TextBlock Text="请求间隔(秒)" Style="{StaticResource HintText}" Margin="12,0,4,0" />
+                        <TextBox Width="55" Text="{Binding FundInterval, UpdateSourceTrigger=PropertyChanged}"
+                                 ToolTip="所有线程共用请求最小间隔，至少 0.5 秒；设置会保存到本机。" />
+                        <TextBlock Text="采集东财基金清单/净值/档案，并规范化已有基金持股快照"
+                                   Style="{StaticResource HintText}" Margin="12,0,0,0" />
+                    </StackPanel>
+
+                    <TextBlock Grid.Row="1" Text="{Binding FundSummary}" Style="{StaticResource HintText}" />
+
+                    <DataGrid Grid.Row="2" ItemsSource="{Binding FundJobs}" Style="{StaticResource DataGridBase}">
+                        <DataGrid.Columns>
+                            <DataGridTextColumn Header="开始时间" Binding="{Binding StartedAt, StringFormat=yyyy-MM-dd HH:mm:ss}" Width="150" />
+                            <DataGridTextColumn Header="结束时间" Binding="{Binding EndedAt, StringFormat=yyyy-MM-dd HH:mm:ss}" Width="150" />
+                            <DataGridTextColumn Header="状态" Binding="{Binding StatusText}" Width="80" />
+                            <DataGridTextColumn Header="阶段" Binding="{Binding StageText}" Width="110" />
+                            <DataGridTextColumn Header="进度" Binding="{Binding ProgressText}" Width="125" />
+                            <DataGridTextColumn Header="采集文件" Binding="{Binding Collected}" Width="90" />
+                            <DataGridTextColumn Header="入库行数" Binding="{Binding Written}" Width="90" />
+                            <DataGridTextColumn Header="说明" Binding="{Binding Message}" Width="*" MinWidth="140" />
+                        </DataGrid.Columns>
+                    </DataGrid>
+
+                    <TextBlock Grid.Row="3" Text="基金口径与数据来源" Style="{StaticResource HintText}" VerticalAlignment="Center" />
+
+                    <Border Grid.Row="4" BorderBrush="LightGray" BorderThickness="1" Padding="10" Background="#FFF7F9FC">
+                        <TextBlock FontSize="12" LineHeight="21" TextWrapping="Wrap"
+                                   Text="全市场基金主档、净值与阶段收益来自东财 FundMNewApi；基金持股来自公司 F10 的 jjcg（基金持股）快照，按 (基金代码, 公司, 报告期) 规范化入库。&#x0a;口径提醒：东财每家公司最多返回前 50 名基金股东，因此「可见重仓」是该口径下的持仓下界，不等于基金完整投资组合；持仓市值为报告期末的 HOLD_VALUE（元），不是按最新行情估算。&#x0a;净值序列与基金档案默认采集规模较大的部分基金，可通过 fetch_fund.py 的 --detail-limit 调整（0 表示全部有持仓基金）。" />
+                    </Border>
+                </Grid>
+            </TabItem>
         </TabControl>
 
-        <TextBlock Grid.Row="1" Text="{Binding StatusText}" Style="{StaticResource HintText}" Margin="0,4,0,0" />
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,4,0,0">
+            <CheckBox Content="调试日志" IsChecked="{Binding DebugEnabled, Mode=OneWay}"
+                      Command="{Binding ToggleDebugCommand}" Margin="0,0,14,0" />
+            <TextBlock Text="{Binding StatusText}" Style="{StaticResource HintText}" />
+        </StackPanel>
+        <TextBox Grid.Row="2" Text="{Binding DebugLogText, Mode=OneWay}" Height="140"
+                 IsReadOnly="True" TextWrapping="NoWrap" FontFamily="Consolas"
+                 TextChanged="DebugLog_TextChanged"
+                 HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto"
+                 Visibility="{Binding DebugEnabled, Converter={StaticResource BooleanToVisibility}}" />
     </Grid>
 </Window>

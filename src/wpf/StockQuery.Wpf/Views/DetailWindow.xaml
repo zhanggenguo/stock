@@ -59,7 +59,6 @@
 
                     <ScottPlot:WpfPlot x:Name="PricePlot" Grid.Row="2"
                                        MouseMove="PricePlot_MouseMove"
-                                       MouseWheel="PricePlot_MouseWheel"
                                        MouseUp="PricePlot_MouseUp" />
 
                     <TextBlock Grid.RowSpan="3" Text="{Binding PriceHint}" Foreground="Gray"
@@ -82,7 +81,7 @@
                                     </Grid.ColumnDefinitions>
                                     <TextBlock Text="{Binding Label}" TextAlignment="Right" Margin="0,4,8,0"
                                                Foreground="DimGray" />
-                                    <TextBox Grid.Column="1" Text="{Binding Value}" Style="{StaticResource ReadOnlyTextBox}"
+                                    <TextBox Grid.Column="1" Text="{Binding Value, Mode=OneWay}" Style="{StaticResource ReadOnlyTextBox}"
                                              AcceptsReturn="{Binding IsMultiline}" TextWrapping="Wrap"
                                              Height="{Binding Height}" />
                                 </Grid>
@@ -90,6 +89,102 @@
                         </ItemsControl.ItemTemplate>
                     </ItemsControl>
                 </ScrollViewer>
+            </TabItem>
+
+            <!-- 股东信息 -->
+            <TabItem Header="{Binding HolderTabHeader}">
+                <Grid>
+                    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+                        <StackPanel Margin="12" x:Name="HolderPanel">
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,8">
+                                <TextBlock Text="报告期" Style="{StaticResource HintText}" Margin="0,0,6,0" VerticalAlignment="Center" />
+                                <ComboBox Width="150" ItemsSource="{Binding ReportDates}" SelectedItem="{Binding SelectedReportDate}" />
+                                <TextBlock Text="默认「最新期」= 各表各自最新一期；选具体日期查看该期历史数据"
+                                           Style="{StaticResource HintText}" Margin="12,0,0,0" VerticalAlignment="Center" />
+                            </StackPanel>
+                            <TextBlock Text="{Binding HolderHint}" Style="{StaticResource HintText}" Margin="0,0,0,10" />
+
+                            <!-- 实际控制人 -->
+                            <GroupBox Header="实际控制人" Margin="0,0,0,10" Padding="6">
+                                <DataGrid ItemsSource="{Binding Controller}" Style="{StaticResource DataGridBase}" Height="Auto" MaxHeight="120">
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="股东名称" Binding="{Binding HolderName}" Width="220" />
+                                        <DataGridTextColumn Header="持股占比(%)" Binding="{Binding RatioText}" Width="110" />
+                                        <DataGridTextColumn Header="报告期" Binding="{Binding ReportDate}" Width="110" />
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </GroupBox>
+
+                            <!-- 十大股东 -->
+                            <GroupBox Header="十大股东" Margin="0,0,0,10" Padding="6">
+                                <DataGrid ItemsSource="{Binding TopHolders}" Style="{StaticResource DataGridBase}" MaxHeight="240">
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="排名" Binding="{Binding RankText}" Width="50" />
+                                        <DataGridTextColumn Header="股东名称" Binding="{Binding HolderName}" Width="260" />
+                                        <DataGridTextColumn Header="股份类型" Binding="{Binding SharesType}" Width="100" />
+                                        <DataGridTextColumn Header="持股数量" Binding="{Binding HoldNumText}" Width="130" />
+                                        <DataGridTextColumn Header="占比(%)" Binding="{Binding RatioText}" Width="90" />
+                                        <DataGridTextColumn Header="报告期" Binding="{Binding ReportDate}" Width="100" />
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </GroupBox>
+
+                            <!-- 十大流通股东 -->
+                            <GroupBox Header="十大流通股东" Margin="0,0,0,10" Padding="6">
+                                <DataGrid ItemsSource="{Binding TopFloatHolders}" Style="{StaticResource DataGridBase}" MaxHeight="240">
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="排名" Binding="{Binding RankText}" Width="50" />
+                                        <DataGridTextColumn Header="股东名称" Binding="{Binding HolderName}" Width="260" />
+                                        <DataGridTextColumn Header="股东类型" Binding="{Binding HolderType}" Width="90" />
+                                        <DataGridTextColumn Header="持股数量" Binding="{Binding HoldNumText}" Width="130" />
+                                        <DataGridTextColumn Header="占比(%)" Binding="{Binding RatioText}" Width="90" />
+                                        <DataGridTextColumn Header="报告期" Binding="{Binding ReportDate}" Width="100" />
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </GroupBox>
+
+                            <!-- 股东户数 -->
+                            <GroupBox Header="股东户数" Margin="0,0,0,10" Padding="6">
+                                <DataGrid ItemsSource="{Binding HolderCounts}" Style="{StaticResource DataGridBase}" MaxHeight="200">
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="报告期" Binding="{Binding ReportDate}" Width="110" />
+                                        <DataGridTextColumn Header="股东户数" Binding="{Binding HolderTotalText}" Width="130" />
+                                        <DataGridTextColumn Header="户数环比(%)" Binding="{Binding ChangeText}" Width="120" />
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </GroupBox>
+
+                            <!-- 机构持股 -->
+                            <GroupBox Header="机构持股" Margin="0,0,0,10" Padding="6">
+                                <DataGrid ItemsSource="{Binding Institutions}" Style="{StaticResource DataGridBase}" MaxHeight="200">
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="机构类型" Binding="{Binding HolderType}" Width="90" />
+                                        <DataGridTextColumn Header="持股数量" Binding="{Binding HoldNumText}" Width="140" />
+                                        <DataGridTextColumn Header="占比(%)" Binding="{Binding RatioText}" Width="100" />
+                                        <DataGridTextColumn Header="报告期" Binding="{Binding ReportDate}" Width="110" />
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </GroupBox>
+
+                            <!-- 基金持股 -->
+                            <GroupBox Header="基金持股" Margin="0,0,0,10" Padding="6">
+                                <DataGrid ItemsSource="{Binding Funds}" Style="{StaticResource DataGridBase}" MaxHeight="240">
+                                    <DataGrid.Columns>
+                                        <DataGridTextColumn Header="基金名称" Binding="{Binding HolderName}" Width="260" />
+                                        <DataGridTextColumn Header="持股数量" Binding="{Binding HoldNumText}" Width="140" />
+                                        <DataGridTextColumn Header="占比(%)" Binding="{Binding RatioText}" Width="100" />
+                                        <DataGridTextColumn Header="报告期" Binding="{Binding ReportDate}" Width="110" />
+                                    </DataGrid.Columns>
+                                </DataGrid>
+                            </GroupBox>
+                        </StackPanel>
+                    </ScrollViewer>
+
+                    <TextBlock Text="暂无股东信息，请重新采集基础信息" Foreground="Gray"
+                               HorizontalAlignment="Center" VerticalAlignment="Center"
+                               IsHitTestVisible="False"
+                               Visibility="{Binding HasNoShareholders, Converter={StaticResource BoolToVisibility}}" />
+                </Grid>
             </TabItem>
         </TabControl>
 

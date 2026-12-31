@@ -6,7 +6,7 @@ namespace StockQuery.Wpf.Navigation;
 
 /// <summary>
 /// 窗口导航实现：用工厂创建窗口、注入 ViewModel、设置 Owner 后 ShowDialog。
-/// 4 个固定窗口无需通用 ViewLocator。
+/// 3 个固定弹出窗口无需通用 ViewLocator；股东透视已改为主窗口页签。
 /// </summary>
 public sealed class DialogService : IDialogService
 {

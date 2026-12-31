@@ -10,35 +10,61 @@ namespace StockQuery.Wpf.ViewModels;
 /// <summary>
 /// 主窗口 ViewModel。数据全部经 IApiClient 从 .NET 10 API 获取（ADR-001）。
 /// 旧 MainForm 的业务逻辑在此以命令形式实现，界面无 code-behind 业务代码。
+/// 三个页签：本 VM 负责「基础信息」，另两个子 VM 由主窗口 DataContext 分发给对应 UserControl。
 /// </summary>
 public sealed class MainWindowViewModel : ViewModelBase
 {
     private readonly IApiClient _api;
     private readonly IDialogService _dialogs;
+    private readonly CancellationToken _pageLifetime;
     private Func<Window> _ownerFactory;
 
     private IndustryNodeViewModel? _selectedIndustryNode;
     private string _selectedIndustryName = "全部公司";
     private string _keyword = "";
     private string _selectedExchange = "全部";
-    private int _limit = 500;
+    private int _limit = 100;
+    private int _page = 1;
+    private int _totalPages = 1;
+    private int _totalMatches;
+    private bool _loadingPage;
+    private long _searchVersion;
+    private string _appliedKeyword = "";
+    private string _appliedExchange = "";
+    private string? _appliedIndustryId;
+    private string _appliedIndustryName = "全部公司";
+    private int _appliedPageSize = 100;
     private string _statsText = "";
     private bool _suppressTreeSelection;
 
-    public MainWindowViewModel(IApiClient api, IDialogService dialogs, Func<Window> ownerFactory)
+    public MainWindowViewModel(IApiClient api, IDialogService dialogs, Func<Window> ownerFactory,
+        HolderPerspectiveViewModel holderPerspective, PriceStatsViewModel priceStats, FundViewModel funds,
+        TurnoverViewModel turnover, MarketCapViewModel marketCap, CancellationToken pageLifetime = default)
     {
         _api = api;
         _dialogs = dialogs;
+        _pageLifetime = pageLifetime;
         _ownerFactory = ownerFactory;
+        HolderPerspective = holderPerspective;
+        PriceStats = priceStats;
+        Funds = funds;
+        Turnover = turnover;
+        MarketCap = marketCap;
 
         LoadedCommand = new AsyncRelayCommand(_ => LoadAsync(), ex => ReportError(ex.Message));
         SearchCommand = new AsyncRelayCommand(_ => DoSearchAsync(), ex => ReportError(ex.Message));
+        PreviousPageCommand = new AsyncRelayCommand(_ => GoPageAsync(Page - 1), ex => ReportError(ex.Message));
+        NextPageCommand = new AsyncRelayCommand(_ => GoPageAsync(Page + 1), ex => ReportError(ex.Message));
         ResetCommand = new AsyncRelayCommand(_ => ResetAsync(), ex => ReportError(ex.Message));
         RefreshStatsCommand = new AsyncRelayCommand(_ => RefreshStatsAsync(), ex => ReportError(ex.Message));
         ShowVersionsCommand = new AsyncRelayCommand(_ => ShowVersionsAsync(), ex => ReportError(ex.Message));
         OpenDetailCommand = new AsyncRelayCommand(p => OpenDetailAsync(p as Company), ex => ReportError(ex.Message));
         OpenInfoSourcesCommand = new RelayCommand(_ => _dialogs.ShowInfoSources(_ownerFactory()));
-        OpenCollectionCommand = new RelayCommand(_ => _dialogs.ShowCollection(_ownerFactory()));
+        OpenCollectionCommand = new RelayCommand(_ =>
+        {
+            _dialogs.ShowCollection(_ownerFactory());
+            if (Turnover.HasLoaded) Turnover.RefreshCommand.Execute(null);
+        });
         TreeSelectionChangedCommand = new AsyncRelayCommand(p => OnTreeSelectionChangedAsync(p as IndustryNodeViewModel), ex => ReportError(ex.Message));
         SelectRowCommand = new RelayCommand(p => SelectedCompany = p as Company);
 
@@ -48,6 +74,13 @@ public sealed class MainWindowViewModel : ViewModelBase
     public ObservableCollection<IndustryNodeViewModel> IndustryTree { get; } = new();
     public ObservableCollection<Company> Companies { get; } = new();
     public string[] ExchangeOptions { get; } = { "全部", "SSE", "SZSE", "BSE" };
+
+    /// <summary>三个子页签各自的 ViewModel，由 MainWindow.xaml 绑定为子 View 的 DataContext。</summary>
+    public HolderPerspectiveViewModel HolderPerspective { get; }
+    public PriceStatsViewModel PriceStats { get; }
+    public FundViewModel Funds { get; }
+    public TurnoverViewModel Turnover { get; }
+    public MarketCapViewModel MarketCap { get; }
 
     public IndustryNodeViewModel? SelectedIndustryNode
     {
@@ -62,12 +95,20 @@ public sealed class MainWindowViewModel : ViewModelBase
     public string Keyword { get => _keyword; set => SetField(ref _keyword, value); }
     public string SelectedExchange { get => _selectedExchange; set => SetField(ref _selectedExchange, value); }
 
-    /// <summary>条数：TextBox 中输入，VM 端 clamp 到 10~5000（替代 WinForms NumericUpDown）。</summary>
+    /// <summary>每页条数，服务端上限为 500。</summary>
     public int Limit
     {
         get => _limit;
-        set => SetField(ref _limit, Math.Clamp(value, 10, 5000));
+        set => SetField(ref _limit, Math.Clamp(value, 1, 500));
     }
+
+    public int Page { get => _page; private set => SetField(ref _page, value); }
+    public int TotalPages { get => _totalPages; private set => SetField(ref _totalPages, value); }
+    public int TotalMatches { get => _totalMatches; private set => SetField(ref _totalMatches, value); }
+    public string PageText => TotalMatches == 0 ? "无匹配结果" :
+        $"第 {Page} / {TotalPages} 页 · 共 {TotalMatches:N0} 家";
+    public bool CanPreviousPage => !_loadingPage && Page > 1;
+    public bool CanNextPage => !_loadingPage && TotalMatches > 0 && Page < TotalPages;
 
     public Company? SelectedCompany
     {
@@ -91,6 +132,8 @@ public sealed class MainWindowViewModel : ViewModelBase
 
     public ICommand LoadedCommand { get; }
     public ICommand SearchCommand { get; }
+    public ICommand PreviousPageCommand { get; }
+    public ICommand NextPageCommand { get; }
     public ICommand ResetCommand { get; }
     public ICommand RefreshStatsCommand { get; }
     public ICommand ShowVersionsCommand { get; }
@@ -116,6 +159,7 @@ public sealed class MainWindowViewModel : ViewModelBase
             await RefreshStatsAsync();
             await DoSearchAsync();
         }
+        catch (OperationCanceledException) when (_pageLifetime.IsCancellationRequested) { }
         catch (Exception ex)
         {
             _dialogs.ShowMessage(ex.Message, "无法加载数据", MessageBoxImage.Error);
@@ -197,13 +241,63 @@ public sealed class MainWindowViewModel : ViewModelBase
 
     private async Task DoSearchAsync()
     {
-        string exchange = SelectedExchange == "全部" ? "" : SelectedExchange;
-        var rows = await _api.SearchAsync(Keyword.Trim(), exchange, Limit, SelectedIndustryNode?.IndustryId);
-        Companies.Clear();
-        foreach (var row in rows) Companies.Add(row);
-        OnPropertyChanged(nameof(HasNoRows));
-        OnPropertyChanged(nameof(HintText));
-        StatusText = "行业：" + _selectedIndustryName + " | 本次 " + rows.Count + " 条 | " + _statsText;
+        var keyword = Keyword.Trim();
+        var exchange = SelectedExchange == "全部" ? "" : SelectedExchange;
+        await LoadPageAsync(keyword, exchange, SelectedIndustryNode?.IndustryId,
+            _selectedIndustryName, Limit, 1);
+    }
+
+    private async Task GoPageAsync(int target)
+    {
+        if (_loadingPage || target < 1 || target > TotalPages) return;
+        await LoadPageAsync(_appliedKeyword, _appliedExchange, _appliedIndustryId,
+            _appliedIndustryName, _appliedPageSize, target);
+    }
+
+    private async Task LoadPageAsync(string keyword, string exchange, string? industryId,
+        string industryName, int pageSize, int page)
+    {
+        long version = ++_searchVersion;
+        _loadingPage = true;
+        NotifyPageState();
+        try
+        {
+            var result = await _api.SearchCompanyPageAsync(keyword, exchange, page, pageSize, industryId);
+            if (version != _searchVersion) return;
+            _appliedKeyword = keyword;
+            _appliedExchange = exchange;
+            _appliedIndustryId = industryId;
+            _appliedIndustryName = industryName;
+            _appliedPageSize = result.PageSize;
+            Page = result.Page;
+            TotalPages = result.TotalPages;
+            TotalMatches = result.Total;
+            Companies.Clear();
+            foreach (var row in result.Items) Companies.Add(row);
+            OnPropertyChanged(nameof(HasNoRows));
+            OnPropertyChanged(nameof(HintText));
+            ErrorText = "";
+            StatusText = "行业：" + industryName + " | 本页 " + result.Items.Count + " 条 | " + _statsText;
+        }
+        catch when (version != _searchVersion)
+        {
+            // 后发起的查询已经替代此请求。
+        }
+        finally
+        {
+            if (version == _searchVersion)
+            {
+                _loadingPage = false;
+                NotifyPageState();
+            }
+        }
+    }
+
+    private void NotifyPageState()
+    {
+        OnPropertyChanged(nameof(PageText));
+        OnPropertyChanged(nameof(CanPreviousPage));
+        OnPropertyChanged(nameof(CanNextPage));
     }
 
     private async Task ShowVersionsAsync()

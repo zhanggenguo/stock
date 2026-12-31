@@ -1,0 +1,169 @@
+:root {
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  color: #24344b;
+  background: #f2f5fa;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+.app-shell { min-height: 100vh; background: #f2f5fa; }
+.app-sidebar {
+  position: sticky !important;
+  top: 0;
+  height: 100vh;
+  background: #172b46 !important;
+}
+.app-sidebar .ant-layout-sider-children { background: #172b46; }
+.brand {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+  border-bottom: 1px solid #ffffff16;
+}
+.brand-icon {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border-radius: 6px;
+  background: #1677ed;
+  color: #fff;
+  font-size: 17px;
+}
+.ant-layout-sider-collapsed .brand { justify-content: center; padding: 0; }
+.menu-caption { padding: 12px 14px 4px; color: #8ca1ba; font-size: 11px; }
+.app-sidebar .ant-menu {
+  background: #172b46 !important;
+  border-inline-end: 0 !important;
+  padding-top: 4px;
+}
+.app-sidebar .ant-menu-inline-collapsed { width: 100%; }
+.app-sidebar .ant-menu-item {
+  height: 32px;
+  line-height: 32px;
+  margin: 2px 6px !important;
+  width: calc(100% - 12px) !important;
+  border-radius: 5px;
+}
+.app-sidebar .ant-menu-submenu-title {
+  height: 36px;
+  line-height: 36px;
+  margin: 2px 6px !important;
+  width: calc(100% - 12px) !important;
+  border-radius: 5px;
+}
+.pending-menu-label { display: flex; align-items: center; justify-content: space-between; gap: 5px; }
+.pending-menu-label small { font-size: 10px; color: #8798ae; }
+.workspace { min-width: 0; background: #f2f5fa; }
+.navbar {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  background: white;
+  border-bottom: 1px solid #e2e9f2;
+}
+.breadcrumbs { display: flex; gap: 6px; align-items: center; color: #687b94; font-size: 12px; }
+.breadcrumbs strong { color: #34445c; }
+.workspace-label { margin-left: auto; color: #71819a; font-size: 12px; }
+.tags-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  background: white;
+  border-bottom: 1px solid #e2e9f2;
+}
+.tags-bar .ant-btn { width: 24px; height: 24px; }
+.tags-scroll {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  overflow: auto;
+  flex: 1;
+  min-width: 0;
+  scrollbar-width: thin;
+}
+.page-tag {
+  display: flex;
+  align-items: center;
+  flex: none;
+  border: 1px solid #e0e7f0;
+  border-radius: 4px;
+  background: white;
+  color: #62748e;
+}
+.page-tag.selected { background: #1677ed; color: white; border-color: #1677ed; }
+.page-tag button {
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  line-height: 18px;
+}
+.page-tag button[role=tab] { padding: 2px 8px; }
+.page-tag .close-tag { padding: 2px 6px 2px 0; font-size: 10px; }
+.page-content { padding: 12px 16px; min-width: 0; }
+.page-content [hidden] { display: none !important; }
+.overview-panel { padding: 16px; background: white; border: 1px solid #e5ebf3; border-radius: 6px; }
+.overview-panel h1 { margin: 0; font-size: 22px; line-height: 1.25; color: #1d2c42; }
+.overview-panel p { color: #687b94; margin: 2px 0 0; font-size: 12px; }
+.filter-section { padding: 8px 0; }
+.filters { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+.filters label, .range-caption, .chart-unit { font-size: 12px; color: #687b94; }
+.range-caption { margin-left: auto; }
+.filter-section .ant-alert { margin-top: 6px; }
+.partial-alert.ant-alert { margin: 0 0 8px; padding: 4px 9px; font-size: 12px; }
+.chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.chart-card.ant-card { min-width: 0; border-color: #e1e8f0; border-radius: 6px; box-shadow: none; }
+.chart-wide { grid-column: 1 / -1; }
+.chart-title { display: inline-flex; align-items: center; gap: 6px; }
+.chart-card.ant-card .ant-card-head { min-height: 34px; padding: 0 10px; border-bottom: 0; }
+.chart-card.ant-card .ant-card-head-title { padding: 5px 0; font-size: 14px; line-height: 22px; }
+.chart-card.ant-card .ant-card-extra { padding: 0; }
+.chart-card.ant-card .ant-card-body { padding: 2px 10px 8px; }
+.chart-surface { width: 100%; height: clamp(150px, 25vh, 230px); }
+.chart-wide .chart-surface { height: clamp(200px, 32vh, 300px); }
+.chart-empty, .query-state { min-height: 150px; display: grid; place-items: center; }
+.spin-space { height: 140px; }
+.data-note { font-size: 11px; color: #687b94; margin: 8px 0 0; }
+.research-page { background: white; border: 1px solid #e1e8f0; border-radius: 6px; padding: 12px; min-width: 0; }
+.research-page h2 { margin: 0 0 10px; font-size: 18px; color: #24344b; }
+.research-page h2 small { font-size: 13px; color: #687b94; font-weight: normal; }
+.research-page h3 { font-size: 14px; margin: 8px 0; }
+.research-filters { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.research-filters .ant-input-search { width: 230px; }
+.research-loading { padding: 12px; text-align: center; }
+.industry-layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 12px; }
+.industry-layout aside { border-right: 1px solid #e1e8f0; padding-right: 8px; max-height: 75vh; overflow: auto; }
+@media (max-width: 950px) {
+  .industry-layout { grid-template-columns: 1fr; }
+  .industry-layout aside { max-height: 240px; border-right: 0; border-bottom: 1px solid #e1e8f0; }
+}
+
+@media (max-width: 950px) {
+  .chart-grid { grid-template-columns: 1fr; }
+  .chart-wide { grid-column: auto; }
+  .page-content { padding: 10px 12px; }
+  .range-caption { margin-left: 0; }
+}
+@media (max-width: 600px) {
+  .page-content { padding: 8px; }
+  .navbar { padding: 0 6px; gap: 4px; }
+  .workspace-label { display: none; }
+  .breadcrumbs { font-size: 11px; }
+  .chart-card.ant-card .ant-card-body { padding: 2px 5px 6px; }
+  .chart-surface, .chart-wide .chart-surface { height: 160px; }
+  .tags-bar { padding: 3px 5px; }
+  .range-caption { width: 100%; }
+}
